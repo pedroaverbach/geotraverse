@@ -54,6 +54,9 @@ export function Glyph({ kind }: { kind: 'land' | 'sea' | 'mountain' | 'flag' | '
   }
 }
 
+/** Nota para exibição: inteira, no formato brasileiro. */
+export const fmtScore = (x: number) => Math.round(x).toLocaleString('pt-BR');
+
 /** Acompanha uma media query (ex.: tela estreita) e atualiza quando o aparelho dobra, desdobra ou gira. */
 export function useMedia(query: string): boolean {
   const [match, setMatch] = useState(() => window.matchMedia?.(query).matches ?? false);

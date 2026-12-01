@@ -1,15 +1,28 @@
 // Pontuação (PRD §5.1). Pontuação é feedback pessoal; domínio é tratado à parte (srs.ts).
 
 export const HINT_PENALTY = 15;
-export const LINEAR_WRONG_PENALTY = 5;
+/** Cada palpite descartado (tentado e depois tirado, ou recusado na rota costeira) custa o mesmo em todos os modos. */
+export const WRONG_GUESS_PENALTY = 5;
+export const LINEAR_WRONG_PENALTY = WRONG_GUESS_PENALTY;
 
 const round1 = (x: number) => Math.round(x * 10) / 10;
 const clamp = (x: number) => Math.max(0, Math.min(100, x));
 
-/** Travessia: 100 × d1 / custo do jogador (máx. 100); inválida = 0. Cada dica −15. */
-export function scoreCrossing(valid: boolean, d1: number, playerCost: number, hints: number): number {
+/** Travessia: 100 × d1 / custo do jogador (máx. 100); inválida = 0. Cada dica −15; cada país tentado e descartado −5. */
+export function scoreCrossing(valid: boolean, d1: number, playerCost: number, hints: number, discarded = 0): number {
   if (!valid || playerCost <= 0 || d1 <= 0) return 0;
-  return round1(clamp(Math.min(100, (100 * d1) / playerCost) - HINT_PENALTY * hints));
+  return round1(clamp(Math.min(100, (100 * d1) / playerCost) - HINT_PENALTY * hints - WRONG_GUESS_PENALTY * discarded));
+}
+
+/** Desconta palpites descartados de uma nota já calculada (perguntas). */
+export function withDiscarded(score: number, discarded: number): number {
+  return round1(clamp(score - WRONG_GUESS_PENALTY * discarded));
+}
+
+/** Palpites descartados: tentados em algum momento e ausentes da resposta final (cada um conta uma vez). */
+export function discardedGuesses(tried: string[], final: string[]): string[] {
+  const f = new Set(final);
+  return [...new Set(tried)].filter((x) => !f.has(x));
 }
 
 export function scoreSingle(correct: boolean, hints: number): number {

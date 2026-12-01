@@ -1,5 +1,5 @@
 // Correção determinística de perguntas por ID (PRD §4.2).
-import { scoreOrdered, scoreSet, scoreSingle } from './scoring';
+import { scoreOrdered, scoreSet, scoreSingle, withDiscarded } from './scoring';
 import type { Question } from './types';
 
 export type Outcome = 'correct' | 'partial' | 'wrong' | 'skipped';
@@ -11,9 +11,17 @@ export interface Grade {
   hits: string[];
   extras: string[];
   missing: string[];
+  /** Palpites tentados e tirados antes de confirmar (cada um desconta pontos). */
+  discarded?: number;
 }
 
-export function gradeQuestion(q: Question, answer: { ids?: string[]; number?: number; skipped?: boolean }, hints: number): Grade {
+export function gradeQuestion(q: Question, answer: { ids?: string[]; number?: number; skipped?: boolean }, hints: number, discarded = 0): Grade {
+  const g = gradeRaw(q, answer, hints);
+  if (!discarded || answer.skipped || q.answer_type === 'year') return g;
+  return { ...g, score: withDiscarded(g.score, discarded), discarded };
+}
+
+function gradeRaw(q: Question, answer: { ids?: string[]; number?: number; skipped?: boolean }, hints: number): Grade {
   if (answer.skipped) return { outcome: 'skipped', score: 0, hits: [], extras: [], missing: q.correct_entity_ids ?? [] };
   if (q.answer_type === 'year') {
     const ok = typeof answer.number === 'number' && Math.abs(answer.number - (q.correct_number ?? NaN)) <= (q.number_tolerance ?? 0);

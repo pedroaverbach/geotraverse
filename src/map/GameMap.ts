@@ -74,6 +74,9 @@ export function splitAntimeridian(coords: [number, number][]): [number, number][
 
 const BORDER_OPACITY: Record<Assistance, number> = { assisted: 0.85, semi: 0.32, hard: 0 };
 
+/** Cor das feições físicas pelo estado: resposta do jogador/acerto (magenta), contexto ou faltou (azul), errado (laranja). */
+const physColor = (p: { route: string; blue: string; warn: string }) => ['match', ['get', 's'], 'ctx', p.blue, 'miss', p.blue, 'bad', p.warn, p.route];
+
 export class GameMap {
   map: MLMap;
   ready: Promise<void>;
@@ -122,9 +125,9 @@ export class GameMap {
         { id: 'sel-line', type: 'line', source: 'countries', filter: NONE, paint: { 'line-color': p.route, 'line-width': 1.1 } },
         { id: 'cur-line', type: 'line', source: 'countries', filter: NONE, paint: { 'line-color': p.route, 'line-width': 2 } },
         { id: 'invalid-line', type: 'line', source: 'countries', filter: NONE, paint: { 'line-color': p.warn, 'line-width': 2, 'line-dasharray': [1, 1] } },
-        { id: 'phys-fill', type: 'fill', source: 'phys', filter: ['==', ['geometry-type'], 'Polygon'], paint: { 'fill-color': p.route, 'fill-opacity': 0.35 } },
-        { id: 'phys-line', type: 'line', source: 'phys', filter: ['!=', ['geometry-type'], 'Point'], paint: { 'line-color': p.route, 'line-width': ['case', ['==', ['geometry-type'], 'LineString'], 3, 1.4] } },
-        { id: 'phys-pt', type: 'circle', source: 'phys', filter: ['==', ['geometry-type'], 'Point'], paint: { 'circle-radius': 7, 'circle-color': p.route, 'circle-stroke-color': p.sheet, 'circle-stroke-width': 2 } },
+        { id: 'phys-fill', type: 'fill', source: 'phys', filter: ['==', ['geometry-type'], 'Polygon'], paint: { 'fill-color': physColor(p) as never, 'fill-opacity': ['match', ['get', 's'], 'ctx', 0.2, 0.35] } },
+        { id: 'phys-line', type: 'line', source: 'phys', filter: ['!=', ['geometry-type'], 'Point'], paint: { 'line-color': physColor(p) as never, 'line-width': ['case', ['==', ['geometry-type'], 'LineString'], 3, 1.4] } },
+        { id: 'phys-pt', type: 'circle', source: 'phys', filter: ['==', ['geometry-type'], 'Point'], paint: { 'circle-radius': 7, 'circle-color': physColor(p) as never, 'circle-stroke-color': p.sheet, 'circle-stroke-width': 2 } },
         { id: 'strip-revealed', type: 'line', source: 'strip', filter: ['==', ['get', 's'], 'revealed'], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': p.blue, 'line-width': 4, 'line-dasharray': [1.2, 1.2] } },
         { id: 'strip-casing', type: 'line', source: 'strip', filter: ['!=', ['get', 's'], 'revealed'], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': p.sheet, 'line-width': 8 } },
         { id: 'strip', type: 'line', source: 'strip', filter: ['!=', ['get', 's'], 'revealed'], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': p.route, 'line-width': 5, 'line-opacity': ['case', ['==', ['get', 's'], 'given'], 0.6, 1] } },
@@ -213,9 +216,11 @@ export class GameMap {
       set('excluded', 'fill-color', p.border);
       for (const id of ['origin-fill', 'dest-fill', 'optimal-fill']) set(id, 'fill-color', p.blue);
       for (const id of ['origin-line', 'dest-line', 'optimal-line', 'strip-revealed']) set(id, 'line-color', p.blue);
-      for (const id of ['sel-fill', 'cur-fill', 'phys-fill']) set(id, 'fill-color', p.route);
-      for (const id of ['sel-line', 'cur-line', 'phys-line', 'strip', 'strip-anim']) set(id, 'line-color', p.route);
-      set('phys-pt', 'circle-color', p.route);
+      for (const id of ['sel-fill', 'cur-fill']) set(id, 'fill-color', p.route);
+      for (const id of ['sel-line', 'cur-line', 'strip', 'strip-anim']) set(id, 'line-color', p.route);
+      set('phys-fill', 'fill-color', physColor(p));
+      set('phys-line', 'line-color', physColor(p));
+      set('phys-pt', 'circle-color', physColor(p));
       set('phys-pt', 'circle-stroke-color', p.sheet);
       set('strip-casing', 'line-color', p.sheet);
       for (const id of ['forbid-fill', 'invalid-fill']) set(id, 'fill-color', p.warn);

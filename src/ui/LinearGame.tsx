@@ -7,7 +7,7 @@ import type { GameMap, StripSeg } from '../map/GameMap';
 import { exposures, kvDel, kvGet, kvSet, type Assistance } from '../store/db';
 import { recordCrossing } from '../store/progress';
 import { Combobox } from './Combobox';
-import { TopBar, useMedia } from './common';
+import { TopBar, fmtScore, useMedia } from './common';
 import { useApp } from './context';
 import { MapPanel } from './MapPanel';
 
@@ -243,7 +243,7 @@ export function LinearGame({ routeId, resume }: { routeId?: string; resume?: boo
                 <div className={`verdict ${st.gaveUp ? 'mid' : stats.wrong === 0 ? 'good' : 'mid'}`}>
                   <div className="eyebrow">{st.gaveUp ? 'Rota revelada' : 'Rota concluída'}</div>
                   <div className="row" style={{ alignItems: 'baseline' }}>
-                    <span className="score num">{score}</span>
+                    <span className="score num">{fmtScore(score)}</span>
                     <span className="muted small">pontos · {stats.solved}/{stats.required} etapas suas · {stats.firstTryCount} na primeira tentativa</span>
                   </div>
                   <p className="small" style={{ margin: 0 }}>

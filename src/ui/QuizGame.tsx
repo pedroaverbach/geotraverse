@@ -10,7 +10,9 @@ import type { GameMap, Highlight } from '../map/GameMap';
 import { exposures, getConcepts } from '../store/db';
 import { levelFor, recordQuestion } from '../store/progress';
 import { Combobox } from './Combobox';
-import { Sources, TopBar } from './common';
+import { Sources, TopBar, fmtScore } from './common';
+import { WRONG_GUESS_PENALTY, discardedGuesses } from '../engine/scoring';
+import { addToLayers, boxesOf, emptyLayers, geometryBox, hasAnswerMap, looseUnion, mentionedContext, type BBox } from './answerMap';
 import { MODE_LABEL, useApp } from './context';
 import { MapPanel } from './MapPanel';
 
@@ -21,6 +23,9 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
   const [poolSize, setPoolSize] = useState(0);
   const [empty, setEmpty] = useState(false);
   const [ids, setIds] = useState<string[]>([]);
+  /** Tudo o que o jogador já escolheu nesta pergunta, inclusive o que tirou depois (palpites). */
+  const [tried, setTried] = useState<string[]>([]);
+  const physBoxes = useRef(new Map<string, BBox>());
   const [num, setNum] = useState('');
   const [hints, setHints] = useState(0);
   const [grade, setGrade] = useState<Grade | null>(null);
@@ -58,6 +63,7 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
     setQ(p.question);
     setKind(p.kind);
     setIds([]);
+    setTried([]);
     setNum('');
     setHints(0);
     setGrade(null);
@@ -96,9 +102,78 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
     if (q.map.focus_bbox) m.fit([q.map.focus_bbox], 30);
   }, [q, mapReady, grade, data.entityById]);
 
+  // mapa de resposta: o que o jogador escolhe vai sendo pintado; na correção, acertos, faltas e erros
+  const answerMap = !!q && !q.map && hasAnswerMap(q, data.entityById);
+  const context = useMemo(() => (q ? mentionedContext(q, data.entityById) : []), [q, data.entityById]);
+  useEffect(() => {
+    const m = mapRef.current;
+    if (!m || !q || !answerMap || !mapReady) return;
+    const l = emptyLayers();
+    const origin = emptyLayers();
+    const optimal = emptyLayers();
+    const invalid = emptyLayers();
+    if (!grade) {
+      addToLayers(l, ids, data.entityById, 'sel');
+      addToLayers(origin, context, data.entityById, 'ctx');
+    } else {
+      addToLayers(l, grade.hits, data.entityById, 'sel');
+      addToLayers(optimal, grade.missing, data.entityById, 'miss');
+      addToLayers(invalid, grade.extras, data.entityById, 'bad');
+      // contexto físico (mares, rios citados) continua visível para orientar a leitura
+      addToLayers(origin, context.filter((id) => data.entityById.get(id)?.geometry_ref?.layer === 'physical'), data.entityById, 'ctx');
+      origin.countries = { jurs: [], clusters: [], units: [] };
+    }
+    m.setHighlights({ selected: l.countries, origin: origin.countries, optimal: optimal.countries, invalid: invalid.countries, current: null, dest: null, forbidden: null });
+    const physState = new Map([...origin.phys, ...optimal.phys, ...invalid.phys, ...l.phys]);
+    const points = [...origin.points, ...optimal.points, ...invalid.points, ...l.points];
+    if (!physState.size) {
+      m.setPhysical(points);
+      return;
+    }
+    let alive = true;
+    void loadPhysical().then((p) => {
+      if (!alive) return;
+      const feats = Object.values(p).flatMap((fc) =>
+        fc.features
+          .filter((f) => physState.has(String(f.properties?.id)))
+          .map((f) => ({ ...f, properties: { ...f.properties, s: physState.get(String(f.properties?.id)) } })),
+      );
+      m.setPhysical([...feats, ...points] as Feature<Geometry>[]);
+    });
+    return () => { alive = false; };
+  }, [q, answerMap, ids, grade, context, mapReady, data.entityById]);
+
+  // enquadramento: antes da resposta, uma janela folgada em torno do contexto e das respostas (sem recorte exato);
+  // depois, as respostas certas e as erradas
+  useEffect(() => {
+    const m = mapRef.current;
+    if (!m || !q || !answerMap || !mapReady) return;
+    let alive = true;
+    void loadPhysical().then((p) => {
+      if (!alive) return;
+      if (!physBoxes.current.size) {
+        for (const fc of Object.values(p)) for (const f of fc.features) {
+          const b = f.geometry && geometryBox(f.geometry);
+          if (b) physBoxes.current.set(String(f.properties?.id), b);
+        }
+      }
+      const g = data.graph;
+      if (!grade) {
+        const u = looseUnion(boxesOf([...context, ...(q.correct_entity_ids ?? [])], g, data.entityById, physBoxes.current));
+        if (u) m.fit([u], 10);
+      } else {
+        const bbs = boxesOf([...grade.hits, ...grade.missing, ...grade.extras], g, data.entityById, physBoxes.current);
+        if (bbs.length) m.fit(bbs, 40);
+      }
+    });
+    return () => { alive = false; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [q?.id, answerMap, mapReady, !!grade]);
+
   const confirm = async (skipped = false) => {
     if (!q) return;
-    const g = gradeQuestion(q, skipped ? { skipped: true } : q.answer_type === 'year' ? { number: Number(num) } : { ids }, hints);
+    const discarded = q.answer_type === 'year' ? 0 : discardedGuesses(tried, ids).length;
+    const g = gradeQuestion(q, skipped ? { skipped: true } : q.answer_type === 'year' ? { number: Number(num) } : { ids }, hints, discarded);
     setGrade(g);
     setRound((r) => [...r, g.score]);
     setSeen((s) => new Set(s).add(q.id));
@@ -110,6 +185,12 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
     if (!q) return;
     if (q.answer_type === 'single_entity') setIds([e.id]);
     else if (!ids.includes(e.id)) setIds([...ids, e.id]);
+    if (!tried.includes(e.id)) setTried([...tried, e.id]);
+    // no mapa de resposta, leva a câmera até o item escolhido se ele estiver fora da vista
+    if (answerMap && mapRef.current) {
+      const [bb] = boxesOf([e.id], data.graph, data.entityById, physBoxes.current);
+      if (bb) mapRef.current.ensureVisible(bb);
+    }
   };
   const moveId = (i: number, d: -1 | 1) => {
     const j = i + d;
@@ -141,7 +222,8 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
   }
   if (!q) return <div className="app"><TopBar title={title} /><p className="page muted">Escolhendo pergunta…</p></div>;
 
-  const hasMap = !!q.map && !settings.preferText;
+  const hasMap = (!!q.map || answerMap) && !settings.preferText;
+  const discardedNow = q.answer_type === 'year' ? 0 : discardedGuesses(tried, ids).length;
   const cats = q.answer_categories ?? null;
   const correctIds = q.correct_entity_ids ?? [];
 
@@ -198,6 +280,11 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
                     />
                   </>
                 )}
+                {discardedNow > 0 && (
+                  <p className="small muted" style={{ margin: 0 }}>
+                    Palpites descartados: <b className="num" style={{ color: 'var(--warn)' }}>{discardedNow}</b> (−{WRONG_GUESS_PENALTY} cada)
+                  </p>
+                )}
                 {hints > 0 && <div className="banner small">{q.hints.slice(0, hints).map((h, i) => <div key={i}>Dica {i + 1}: {h}</div>)}</div>}
                 <div className="row">
                   <button type="button" className="btn btn-small" disabled={hints >= 2} onClick={() => setHints(hints + 1)}>
@@ -213,8 +300,11 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
                 <div className={`verdict ${grade.outcome === 'correct' ? 'good' : grade.outcome === 'partial' ? 'mid' : 'bad'}`}>
                   <div className="eyebrow">{{ correct: 'Correto', partial: 'Parcialmente correto', wrong: 'Incorreto', skipped: 'Pulada' }[grade.outcome]}</div>
                   <div className="row" style={{ alignItems: 'baseline' }}>
-                    <span className="score num">{grade.score}</span>
-                    <span className="muted small">pontos{hints ? ` · ${hints} dica(s)` : ''}</span>
+                    <span className="score num">{fmtScore(grade.score)}</span>
+                    <span className="muted small">
+                      pontos{hints ? ` · ${hints} dica(s) −${hints * 15}` : ''}
+                      {grade.discarded ? ` · ${grade.discarded} palpite${grade.discarded > 1 ? 's' : ''} descartado${grade.discarded > 1 ? 's' : ''} −${grade.discarded * WRONG_GUESS_PENALTY}` : ''}
+                    </span>
                   </div>
                   {q.answer_type === 'year' ? (
                     <div className="small">Resposta: <b>{q.correct_number}</b>{q.number_tolerance ? ` (tolerância ±${q.number_tolerance})` : ''}{grade.outcome !== 'skipped' ? ` · você: ${num}` : ''}</div>
@@ -261,7 +351,13 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
             onAssistance={(a) => update({ assistance: a })}
             onReady={(m) => { mapRef.current = m; setMapReady(true); }}
             theme={theme}
-            note={q.format === 'map_locate' ? 'O destaque faz parte do enunciado' : undefined}
+            note={
+              q.format === 'map_locate'
+                ? 'O destaque faz parte do enunciado'
+                : grade
+                  ? 'Magenta: acerto · azul tracejado: faltou · laranja: errado'
+                  : 'Magenta = sua resposta, não confirmação de acerto'
+            }
           />
         )}
       </div>

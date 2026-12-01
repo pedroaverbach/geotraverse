@@ -5,7 +5,7 @@ import { initLinear, linearStats, revealRest, tryStep, undoStep } from '../src/e
 import { gradeQuestion, isExpired, isPlayable } from '../src/engine/questions';
 import { pickQuestion } from '../src/engine/quizSelect';
 import { EntityIndex, normalize } from '../src/engine/search';
-import { scoreCrossing, scoreLinear, scoreSet, expeditionWeights } from '../src/engine/scoring';
+import { discardedGuesses, scoreCrossing, scoreLinear, scoreSet, expeditionWeights } from '../src/engine/scoring';
 import { applyOutcome, emptyConcept, mastery } from '../src/engine/srs';
 import type { Entity, LinearRoute, Question } from '../src/engine/types';
 import { readJSON } from './helpers';
@@ -55,6 +55,18 @@ describe('pontuação (PRD §5.1)', () => {
     expect(scoreCrossing(true, 6, 6, 1)).toBe(85);
     expect(scoreCrossing(false, 6, 6, 0)).toBe(0);
   });
+  it('travessia: país tentado e descartado custa 5 (Portugal → Alemanha com Polônia descartada)', () => {
+    // PRT → ESP → FRA → DEU: 3 fronteiras, ótimo. O jogador tentou Polônia, tirou, e pôs Espanha e França.
+    const tried = ['POL', 'ESP', 'FRA'];
+    const final = ['ESP', 'FRA'];
+    const discarded = discardedGuesses(tried, final);
+    expect(discarded).toEqual(['POL']);
+    expect(scoreCrossing(true, 3, 3, 0, discarded.length)).toBe(95);
+    // tirar e recolocar o mesmo país não é palpite descartado
+    expect(discardedGuesses(['ESP', 'FRA', 'ESP'], ['FRA', 'ESP'])).toEqual([]);
+    // inválida continua 0
+    expect(scoreCrossing(false, 3, 3, 0, 4)).toBe(0);
+  });
   it('conjunto: interseção/união', () => {
     expect(scoreSet(['a', 'b'], ['a', 'b', 'c'], 0)).toBeCloseTo(66.7, 1);
   });
@@ -89,6 +101,13 @@ describe('correção de perguntas', () => {
     const q = { ...baseQ, answer_type: 'ordered_sequence' as const };
     expect(gradeQuestion(q, { ids: ['country:SRB', 'country:HRV', 'country:SVN'] }, 0).outcome).toBe('correct');
     expect(gradeQuestion(q, { ids: ['country:HRV', 'country:SRB', 'country:SVN'] }, 0).outcome).toBe('partial');
+  });
+  it('palpites descartados descontam 5 cada, sem mudar o resultado (acerto continua acerto)', () => {
+    const g = gradeQuestion(baseQ, { ids: ['country:SVN', 'country:SRB', 'country:HRV'] }, 0, 2);
+    expect(g.outcome).toBe('correct');
+    expect(g.score).toBe(90);
+    expect(g.discarded).toBe(2);
+    expect(gradeQuestion(baseQ, { skipped: true }, 0, 3).score).toBe(0);
   });
   it('alternativas aceitas cadastradas contam como acerto', () => {
     const q = { ...baseQ, answer_type: 'single_entity' as const, correct_entity_ids: ['river:parana'], accepted_alternatives: [['river:parana-river']] };

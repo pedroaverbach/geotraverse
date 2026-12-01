@@ -4,13 +4,13 @@ import { describeConstraint, generateLandChallenge } from '../engine/landGenerat
 import { chokepoints, shortestPath } from '../engine/landSearch';
 import { describeIssue, validateLandRoute } from '../engine/landValidate';
 import { newSeed } from '../engine/rng';
-import { scoreCrossing } from '../engine/scoring';
+import { WRONG_GUESS_PENALTY, discardedGuesses, scoreCrossing } from '../engine/scoring';
 import type { Entity, LandChallenge, LandValidation, Selection } from '../engine/types';
 import type { GameMap, Highlight } from '../map/GameMap';
 import { allAttempts, kvDel, kvGet, kvSet, type Assistance } from '../store/db';
 import { levelFor, recordCrossing } from '../store/progress';
 import { Combobox } from './Combobox';
-import { TopBar } from './common';
+import { TopBar, fmtScore } from './common';
 import { useApp } from './context';
 import { Itinerary } from './Itinerary';
 import { MapPanel } from './MapPanel';
@@ -26,6 +26,8 @@ interface Saved {
   assistMax: Assistance;
   feedbackAssist: boolean;
   startedAt: number;
+  /** Jurisdições já colocadas no percurso alguma vez (palpites), inclusive as tiradas depois. */
+  tried?: string[];
 }
 
 type Phase = 'loading' | 'play' | 'result' | 'error';
@@ -37,6 +39,7 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
   const [error, setError] = useState<{ reason: string; region: string } | null>(null);
   const [ch, setCh] = useState<LandChallenge | null>(null);
   const [steps, setSteps] = useState<Selection[]>([]);
+  const [tried, setTried] = useState<string[]>([]);
   const [insertAt, setInsertAt] = useState<number | null>(null);
   const [current, setCurrent] = useState<number | null>(null);
   const [hints, setHints] = useState(0);
@@ -44,7 +47,7 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
   const [feedbackAssist, setFeedbackAssist] = useState(false);
   const [adjacencyOn, setAdjacencyOn] = useState(false);
   const [startedAt, setStartedAt] = useState(Date.now());
-  const [result, setResult] = useState<{ v: LandValidation; score: number; abandoned: boolean } | null>(null);
+  const [result, setResult] = useState<{ v: LandValidation; score: number; abandoned: boolean; discarded: number } | null>(null);
   const [view, setView] = useState<'player' | 'optimal'>('player');
   const mapRef = useRef<GameMap | null>(null);
   const [mapReady, setMapReady] = useState(false);
@@ -55,6 +58,7 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
       setPhase('loading');
       setResult(null);
       setSteps([]);
+      setTried([]);
       setHints(0);
       setInsertAt(null);
       setCurrent(null);
@@ -96,6 +100,7 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
         if (s && s.challenge.graphVersion === g.version) {
           setCh(s.challenge);
           setSteps(s.steps);
+          setTried(s.tried ?? s.steps.map((x) => x.jur));
           setHints(s.hints);
           setAssistMax(s.assistMax);
           setFeedbackAssist(s.feedbackAssist);
@@ -111,8 +116,8 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
 
   // salvar partida em andamento (retomada)
   useEffect(() => {
-    if (phase === 'play' && ch) void kvSet('game:land', { challenge: ch, steps, hints, assistMax, feedbackAssist, startedAt } satisfies Saved);
-  }, [phase, ch, steps, hints, assistMax, feedbackAssist, startedAt]);
+    if (phase === 'play' && ch) void kvSet('game:land', { challenge: ch, steps, hints, assistMax, feedbackAssist, startedAt, tried } satisfies Saved);
+  }, [phase, ch, steps, hints, assistMax, feedbackAssist, startedAt, tried]);
 
   // registrar a assistência visual máxima empregada
   useEffect(() => {
@@ -196,6 +201,7 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
     const pos = insertAt ?? steps.length;
     const next = [...steps.slice(0, pos), sel, ...steps.slice(pos)];
     setSteps(next);
+    if (!tried.includes(sel.jur)) setTried([...tried, sel.jur]);
     setCurrent(pos);
     if (insertAt !== null) setInsertAt(pos + 1);
     const bb = bboxOf(sel);
@@ -237,8 +243,9 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
   const finish = async (abandoned: boolean) => {
     if (!ch) return;
     const v = abandoned ? { valid: false, cost: fullSeq.length - 1, issues: [] } : validateLandRoute(g, ch, fullSeq);
-    const score = abandoned ? 0 : scoreCrossing(v.valid, ch.d1, v.cost, hints);
-    setResult({ v, score, abandoned });
+    const discarded = discardedGuesses(tried, steps.map((s) => s.jur));
+    const score = abandoned ? 0 : scoreCrossing(v.valid, ch.d1, v.cost, hints, discarded.length);
+    setResult({ v, score, abandoned, discarded: discarded.length });
     setPhase('result');
     setView(abandoned || !v.valid ? 'optimal' : 'player');
     await kvDel('game:land');
@@ -255,7 +262,7 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
       region: ch.region,
       review: !!replay,
       durationMs: Date.now() - startedAt,
-      details: { challenge: ch, route: fullSeq.map((s) => s.cluster ?? s.jur), cost: v.cost, issues: v.issues },
+      details: { challenge: ch, route: fullSeq.map((s) => s.cluster ?? s.jur), cost: v.cost, issues: v.issues, tried, discarded },
       optimalish: v.valid && v.cost <= ch.d1 + 1,
     });
   };
@@ -291,6 +298,7 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
   }
 
   const cost = steps.length + 1;
+  const discardedNow = discardedGuesses(tried, steps.map((s) => s.jur)).length;
   const constraints = ch.constraints.map((c) => describeConstraint(g, c));
   const unconstrained = phase === 'result' ? shortestPath(g, { origin: ch.origin, destination: ch.destination, constraints: [] }) : null;
   const pathNames = (clusters: string[]) =>
@@ -335,6 +343,10 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
                 <div className="counters" aria-live="polite">
                   <span>Fronteiras: <b className="num">{cost}</b></span>
                   <span>Intermediários: <b className="num">{steps.length}</b></span>
+                  <span title={`Cada país colocado e depois tirado custa ${WRONG_GUESS_PENALTY} pontos`}>
+                    Palpites: <b className="num">{tried.length}</b>
+                    {discardedNow > 0 && <> · descartados: <b className="num" style={{ color: 'var(--warn)' }}>{discardedNow}</b></>}
+                  </span>
                   {hints > 0 && <span>Dicas: <b className="num">{hints}</b></span>}
                 </div>
                 <Combobox
@@ -374,8 +386,12 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
                     {result.abandoned ? 'Partida abandonada' : !result.v.valid ? 'Percurso inválido' : result.v.cost === ch.d1 ? 'Percurso ótimo' : 'Percurso válido, não mínimo'}
                   </div>
                   <div className="row" style={{ alignItems: 'baseline' }}>
-                    <span className="score num">{result.score}</span>
-                    <span className="muted small">pontos{hints ? ` · ${hints} dica(s) −${hints * 15}` : ''}{feedbackAssist ? ' · ajuda de adjacência usada' : ''}</span>
+                    <span className="score num">{fmtScore(result.score)}</span>
+                    <span className="muted small">
+                      pontos{hints ? ` · ${hints} dica(s) −${hints * 15}` : ''}
+                      {result.discarded && result.v.valid && !result.abandoned ? ` · ${result.discarded} palpite${result.discarded > 1 ? 's' : ''} descartado${result.discarded > 1 ? 's' : ''} −${result.discarded * WRONG_GUESS_PENALTY}` : ''}
+                      {feedbackAssist ? ' · ajuda de adjacência usada' : ''}
+                    </span>
                   </div>
                   {!result.abandoned && (
                     <div className="small">
