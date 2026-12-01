@@ -79,6 +79,20 @@ describe('componentes territoriais (exclaves, enclaves)', () => {
   });
 });
 
+describe('exigência de sub-região conta só o território principal', () => {
+  it('Guiana Francesa não satisfaz “passar pela Europa Ocidental”', () => {
+    const fra = g.jurisdictions.get('FRA')!;
+    const mainClusters = fra.clusters.filter((c) => g.clusters.get(c)!.main);
+    const req = { type: 'requireRegion' as const, regionId: 'subregion:Western Europe', label: 'Europa Ocidental', members: ['FRA'], clusters: mainClusters };
+    // Suriname → Brasil passando pela França: só via Guiana Francesa, que não conta → impossível sem ir à Europa
+    expect(shortestPath(g, challenge('SUR', 'BRA', [req]))).toBeNull();
+    const v = validateLandRoute(g, challenge('SUR', 'BRA', [req]), sel('SUR', 'FRA', 'BRA'));
+    expect(v.issues.some((i) => i.kind === 'missing_required')).toBe(true);
+    // sem o filtro de componente, a Guiana Francesa bastaria
+    expect(shortestPath(g, challenge('SUR', 'BRA', [{ ...req, clusters: undefined }]))!.cost).toBe(2);
+  });
+});
+
 describe('casos de viabilidade', () => {
   it('A06: Mongólia sem China e Rússia é impossível', () => {
     expect(shortestPath(g, challenge('MNG', 'KAZ', [{ type: 'forbid', jurisdictions: ['CHN', 'RUS'] }]))).toBeNull();
