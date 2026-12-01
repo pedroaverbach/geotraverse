@@ -1,0 +1,1657 @@
+{
+  "entities": [
+    {
+      "id": "treaty:versalhes",
+      "type": "treaty",
+      "name": "Tratado de Versalhes (1919)",
+      "aliases": [
+        "Treaty of Versailles",
+        "Traité de Versailles",
+        "Paz de Versalhes"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1919",
+      "description": "Tratado de paz entre os Aliados e a Alemanha, assinado em 28 de junho de 1919 no Salão dos Espelhos do Palácio de Versalhes.",
+      "sources": [
+        {
+          "title": "Versailles, Treaty of",
+          "organization": "Dictionary of American History (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/history/modern-europe/treaties-and-alliances/treaty-versailles",
+          "accessed": "2026-11-30",
+          "supports": "Data (28/6/1919), local (Salão dos Espelhos) e partes"
+        },
+        {
+          "title": "World War I Peace Treaties",
+          "organization": "Encyclopedia of Genocide and Crimes Against Humanity (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/world-war-i-peace-treaties",
+          "accessed": "2026-11-30",
+          "supports": "Data de assinatura"
+        }
+      ]
+    },
+    {
+      "id": "treaty:saint-germain",
+      "type": "treaty",
+      "name": "Tratado de Saint-Germain-en-Laye (1919)",
+      "aliases": [
+        "Tratado de Saint-Germain",
+        "Treaty of Saint-Germain",
+        "Traité de Saint-Germain-en-Laye"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1919",
+      "description": "Tratado de paz dos Aliados com a Áustria, assinado em 10 de setembro de 1919; desfez o império multinacional austríaco e proibiu a união com a Alemanha.",
+      "sources": [
+        {
+          "title": "Saint-Germain, treaty of",
+          "organization": "The Oxford Companion to British History (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/history/modern-europe/treaties-and-alliances/treaty-saint-germain",
+          "accessed": "2026-11-30",
+          "supports": "Data (10/9/1919), perdas territoriais da Áustria e proibição da união com a Alemanha"
+        },
+        {
+          "title": "World War I Peace Treaties",
+          "organization": "Encyclopedia of Genocide and Crimes Against Humanity (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/world-war-i-peace-treaties",
+          "accessed": "2026-11-30",
+          "supports": "Data de assinatura"
+        }
+      ]
+    },
+    {
+      "id": "treaty:neuilly",
+      "type": "treaty",
+      "name": "Tratado de Neuilly-sur-Seine (1919)",
+      "aliases": [
+        "Tratado de Neuilly",
+        "Treaty of Neuilly",
+        "Traité de Neuilly"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1919",
+      "description": "Tratado de paz dos Aliados com a Bulgária, assinado em 27 de novembro de 1919.",
+      "sources": [
+        {
+          "title": "World War I Peace Treaties",
+          "organization": "Encyclopedia of Genocide and Crimes Against Humanity (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/world-war-i-peace-treaties",
+          "accessed": "2026-11-30",
+          "supports": "Data (27/11/1919) e partes (Aliados e Bulgária)"
+        },
+        {
+          "title": "Versailles, Treaty of",
+          "organization": "Dictionary of American History (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/history/modern-europe/treaties-and-alliances/treaty-versailles",
+          "accessed": "2026-11-30",
+          "supports": "Neuilly tratou da Bulgária"
+        }
+      ]
+    },
+    {
+      "id": "treaty:trianon",
+      "type": "treaty",
+      "name": "Tratado de Trianon (1920)",
+      "aliases": [
+        "Treaty of Trianon",
+        "Traité de Trianon",
+        "Paz de Trianon"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1920",
+      "description": "Tratado de paz dos Aliados com a Hungria, assinado em 4 de junho de 1920 no Grand Trianon, em Versalhes; a Hungria perdeu cerca de dois terços do território.",
+      "sources": [
+        {
+          "title": "Trianon, Treaty of",
+          "organization": "The Columbia Encyclopedia, 6th ed. (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/doc/1E1-TrianonTr.html",
+          "accessed": "2026-11-30",
+          "supports": "Data, local, perdas territoriais e Estados beneficiados"
+        },
+        {
+          "title": "World War I Peace Treaties",
+          "organization": "Encyclopedia of Genocide and Crimes Against Humanity (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/world-war-i-peace-treaties",
+          "accessed": "2026-11-30",
+          "supports": "Data de assinatura"
+        }
+      ]
+    },
+    {
+      "id": "treaty:sevres",
+      "type": "treaty",
+      "name": "Tratado de Sèvres (1920)",
+      "aliases": [
+        "Tratado de Sevres",
+        "Treaty of Sèvres",
+        "Traité de Sèvres"
+      ],
+      "region_ids": [
+        "region:oriente-medio",
+        "region:europa"
+      ],
+      "valid_from": "1920",
+      "valid_to": "1923",
+      "description": "Tratado de paz de 10 de agosto de 1920 entre os Aliados e o governo otomano; nunca ratificado, foi substituído pelo Tratado de Lausanne (1923).",
+      "sources": [
+        {
+          "title": "Treaty of Sèvres",
+          "organization": "Encyclopedia of the Modern Middle East and North Africa, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/topic/Treaty_of_Sevres.aspx",
+          "accessed": "2026-11-30",
+          "supports": "Data, partes, cláusulas sobre províncias árabes e Estreitos, não ratificação e substituição por Lausanne"
+        },
+        {
+          "title": "Treaty of Sèvres (excertos: artigos 88–93 e 230)",
+          "organization": "Armenian National Institute",
+          "url": "https://www.armenian-genocide.org/Affirmation.236/current_category.49/offset.50/affirmation_detail.html",
+          "accessed": "2026-11-30",
+          "supports": "Texto dos artigos 88–93 (Armênia) e 230"
+        },
+        {
+          "title": "Traité de Sèvres (1920)",
+          "organization": "L'aménagement linguistique dans le monde — CEFAN, Université Laval",
+          "url": "https://axl.cefan.ulaval.ca/asie/turquie-sevres.htm",
+          "accessed": "2026-11-30",
+          "supports": "Artigos 62–64 (autonomia curda) e substituição por Lausanne"
+        }
+      ]
+    },
+    {
+      "id": "treaty:lausanne",
+      "type": "treaty",
+      "name": "Tratado de Lausanne (1923)",
+      "aliases": [
+        "Treaty of Lausanne",
+        "Traité de Lausanne",
+        "Tratado de Lausana"
+      ],
+      "region_ids": [
+        "region:oriente-medio",
+        "region:europa"
+      ],
+      "valid_from": "1923",
+      "description": "Tratado de 24 de julho de 1923 entre a Turquia e os Aliados que substituiu o de Sèvres; a Turquia recuperou a Trácia Oriental e renunciou aos antigos territórios otomanos habitados por não turcos.",
+      "sources": [
+        {
+          "title": "Lausanne Conference",
+          "organization": "The Oxford Companion to British History (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/history/modern-europe/british-and-irish-history/lausanne-conference",
+          "accessed": "2026-11-30",
+          "supports": "Data (24/7/1923), substituição de Sèvres e cláusulas territoriais"
+        },
+        {
+          "title": "World War I Peace Treaties",
+          "organization": "Encyclopedia of Genocide and Crimes Against Humanity (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/world-war-i-peace-treaties",
+          "accessed": "2026-11-30",
+          "supports": "Data de assinatura"
+        }
+      ]
+    },
+    {
+      "id": "treaty:brest-litovsk",
+      "type": "treaty",
+      "name": "Tratado de Brest-Litovsk (1918)",
+      "aliases": [
+        "Treaty of Brest-Litovsk",
+        "Paz de Brest-Litovsk"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1918",
+      "valid_to": "1918",
+      "description": "Paz separada de março de 1918 entre a Rússia soviética e as Potências Centrais; declarado nulo com o fim da guerra, em novembro de 1918.",
+      "sources": [
+        {
+          "title": "Brest-Litovsk, Treaty of",
+          "organization": "World Encyclopedia, Oxford (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/history/modern-europe/treaties-and-alliances/treaty-brest-litovsk",
+          "accessed": "2026-11-30",
+          "supports": "Data (março de 1918), partes, cessões territoriais e anulação"
+        }
+      ]
+    },
+    {
+      "id": "treaty:riga-1921",
+      "type": "treaty",
+      "name": "Tratado de Riga (1921)",
+      "aliases": [
+        "Paz de Riga",
+        "Treaty of Riga"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1921",
+      "valid_to": "1939",
+      "description": "Tratado entre a Polônia e os sovietes que encerrou a guerra polaco-soviética de 1920 e deu à Polônia grandes partes da Bielorrússia e da Ucrânia; anulado pelas invasões de 1939.",
+      "sources": [
+        {
+          "title": "Riga, Treaty of",
+          "organization": "The Columbia Encyclopedia, 6th ed. (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/riga-treaty",
+          "accessed": "2026-11-30",
+          "supports": "Partes, fronteira fixada e anulação em 1939"
+        }
+      ]
+    },
+    {
+      "id": "treaty:rapallo-1922",
+      "type": "treaty",
+      "name": "Tratado de Rapallo (1922)",
+      "aliases": [
+        "Treaty of Rapallo"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1922",
+      "description": "Acordo de 16 de abril de 1922 entre a Alemanha e a Rússia soviética, firmado à margem da Conferência de Gênova, que normalizou as relações entre os dois países.",
+      "sources": [
+        {
+          "title": "Rapallo, Treaty of",
+          "organization": "Encyclopedia of Russian History, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/history/modern-europe/treaties-and-alliances/treaty-rapallo",
+          "accessed": "2026-11-30",
+          "supports": "Data, partes e contexto da Conferência de Gênova"
+        }
+      ]
+    },
+    {
+      "id": "treaty:sykes-picot",
+      "type": "treaty",
+      "name": "Acordo Sykes-Picot (1916)",
+      "aliases": [
+        "Sykes-Picot",
+        "Asia Minor Agreement",
+        "Acordo da Ásia Menor"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "1916",
+      "description": "Acordo secreto anglo-francês de 1916, com anuência russa, sobre a partilha das províncias árabes do Império Otomano em esferas de influência.",
+      "sources": [
+        {
+          "title": "Sykes-Picot Agreement",
+          "organization": "Encyclopaedia Judaica (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sykes-picot-agreement",
+          "accessed": "2026-11-30",
+          "supports": "Natureza secreta, partes, datas das notas de 1916"
+        }
+      ]
+    },
+    {
+      "id": "treaty:munique-1938",
+      "type": "treaty",
+      "name": "Acordo de Munique (1938)",
+      "aliases": [
+        "Munich Agreement",
+        "Pacto de Munique"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1938",
+      "valid_to": "1939",
+      "description": "Acordo de 29–30 de setembro de 1938 entre Alemanha, Itália, Reino Unido e França que entregou à Alemanha as regiões fronteiriças (Sudetos) da Tchecoslováquia.",
+      "sources": [
+        {
+          "title": "Munich Agreement (September 29, 1938)",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1933-1938/munich-agreement",
+          "accessed": "2026-11-30",
+          "supports": "Data, signatários e cessão dos Sudetos"
+        }
+      ]
+    },
+    {
+      "id": "treaty:pacto-molotov-ribbentrop",
+      "type": "treaty",
+      "name": "Pacto Molotov-Ribbentrop (1939)",
+      "aliases": [
+        "Pacto Germano-Soviético",
+        "German-Soviet Pact",
+        "Pacto Nazi-Soviético"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1939",
+      "valid_to": "1941",
+      "description": "Pacto de não agressão assinado pela Alemanha nazista e pela URSS em 23 de agosto de 1939; rompido com a invasão alemã da URSS em junho de 1941.",
+      "sources": [
+        {
+          "title": "German-Soviet Pact",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/german-soviet-pact",
+          "accessed": "2026-11-30",
+          "supports": "Data, negociadores e fim do pacto em 1941"
+        }
+      ]
+    },
+    {
+      "id": "treaty:tratados-de-paris-1947",
+      "type": "treaty",
+      "name": "Tratados de Paz de Paris (1947)",
+      "aliases": [
+        "Paris Peace Treaties (1947)",
+        "Tratado de Paris de 1947"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1947",
+      "description": "Tratados de paz de 1947 com antigos aliados da Alemanha; entre outros efeitos, devolveram a Hungria às fronteiras de Trianon e confirmaram a renúncia da Itália às suas colônias.",
+      "sources": [
+        {
+          "title": "Trianon, Treaty of",
+          "organization": "The Columbia Encyclopedia, 6th ed. (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/doc/1E1-TrianonTr.html",
+          "accessed": "2026-11-30",
+          "supports": "A Hungria perdeu de novo, pelo tratado de Paris de 1947, as áreas recuperadas na guerra"
+        },
+        {
+          "title": "Eritrea",
+          "organization": "Worldmark Encyclopedia of Nations (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/places/africa/eritrea-political-geography/eritrea",
+          "accessed": "2026-11-30",
+          "supports": "A Itália renunciou às colônias num tratado de 1947"
+        }
+      ]
+    },
+    {
+      "id": "treaty:dayton",
+      "type": "treaty",
+      "name": "Acordo de Dayton (1995)",
+      "aliases": [
+        "Acordos de Dayton",
+        "Acordo-Quadro Geral para a Paz na Bósnia e Herzegovina",
+        "Dayton Peace Agreement",
+        "General Framework Agreement for Peace"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1995",
+      "description": "Acordo rubricado em Dayton (Ohio, EUA) em 21 de novembro de 1995 e assinado em Paris em 14 de dezembro, que encerrou a guerra na Bósnia e Herzegovina.",
+      "sources": [
+        {
+          "title": "Bosnia and Herzegovina — UNMIBH — Background",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/unmibh/background.html",
+          "accessed": "2026-11-30",
+          "supports": "Datas de rubrica e assinatura, signatários e estrutura em duas entidades"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-erdut",
+      "type": "treaty",
+      "name": "Acordo de Erdut (1995)",
+      "aliases": [
+        "Acordo Básico sobre a Eslavônia Oriental",
+        "Erdut Agreement",
+        "Basic Agreement on the Region"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1995",
+      "description": "Acordo Básico de 12 de novembro de 1995 sobre a reintegração da Eslavônia Oriental, Baranja e Sírmia Ocidental à Croácia, implementado pela missão da ONU UNTAES.",
+      "sources": [
+        {
+          "title": "UNTAES — United Nations Transitional Authority in Eastern Slavonia, Baranja and Western Sirmium (background)",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/untaes_b.htm",
+          "accessed": "2026-11-30",
+          "supports": "Data, partes e objeto do Acordo Básico (Acordo de Erdut)"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-ohrid",
+      "type": "treaty",
+      "name": "Acordo-Quadro de Ohrid (2001)",
+      "aliases": [
+        "Acordo de Ohrid",
+        "Ohrid Framework Agreement"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "2001",
+      "description": "Acordo assinado em 13 de agosto de 2001 que estabeleceu um quadro para o futuro democrático da então Macedônia após o conflito armado daquele ano.",
+      "sources": [
+        {
+          "title": "Ohrid Framework Agreement",
+          "organization": "OSCE Mission to Skopje",
+          "url": "https://skopje.osce.org/skopje/100622",
+          "accessed": "2026-11-30",
+          "supports": "Data (13/8/2001) e objeto do acordo"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-prespa",
+      "type": "treaty",
+      "name": "Acordo de Prespa (2018)",
+      "aliases": [
+        "Prespa Agreement",
+        "Acordo Final de Prespa"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "2018",
+      "description": "Acordo entre a Grécia e a então Antiga República Iugoslava da Macedônia, concluído em Prespa em 17 de junho de 2018 e em vigor desde 12 de fevereiro de 2019, que resolveu a divergência tratada nas resoluções 817 e 845 (1993) do Conselho de Segurança.",
+      "sources": [
+        {
+          "title": "Final Agreement for the settlement of the differences as described in Security Council resolutions 817 (1993) and 845 (1993)... (Prespa, 17/06/2018)",
+          "organization": "United Nations Treaty Collection",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280544ac1",
+          "accessed": "2026-11-30",
+          "supports": "Título, partes, local e data de conclusão, entrada em vigor"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-belavezha",
+      "type": "treaty",
+      "name": "Acordo de Belavezha (1991)",
+      "aliases": [
+        "Acordos de Belavezha",
+        "Acordos de Belovezh",
+        "Belavezha Accords",
+        "Acordo de Minsk (1991)"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1991",
+      "description": "Acordo de 8 de dezembro de 1991 entre Rússia, Ucrânia e Belarus que declarou o fim da URSS e criou a Comunidade de Estados Independentes.",
+      "sources": [
+        {
+          "title": "Belovezh Accords",
+          "organization": "Encyclopedia of Russian History, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/belovezh-accords",
+          "accessed": "2026-11-30",
+          "supports": "Data, signatários, declaração do fim da URSS e criação da CEI"
+        },
+        {
+          "title": "Belavezha Agreement",
+          "organization": "Internet Encyclopedia of Ukraine — Canadian Institute of Ukrainian Studies",
+          "url": "https://www.encyclopediaofukraine.com/pages%5CB%5CE%5CBelavezhaAgreement.htm",
+          "accessed": "2026-11-30",
+          "supports": "Signatários e conteúdo dos documentos"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordos-de-oslo",
+      "type": "treaty",
+      "name": "Acordos de Oslo (1993)",
+      "aliases": [
+        "Oslo I",
+        "Declaração de Princípios (1993)",
+        "Oslo Accords"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "1993",
+      "description": "Declaração de Princípios sobre Arranjos Provisórios de Autogoverno, assinada por Israel e a OLP em 13 de setembro de 1993.",
+      "sources": [
+        {
+          "title": "The Oslo Accords and the Arab-Israeli Peace Process",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1993-2000/oslo",
+          "accessed": "2026-11-30",
+          "supports": "Data e signatários da Declaração de Princípios"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordos-de-camp-david",
+      "type": "treaty",
+      "name": "Acordos de Camp David (1978)",
+      "aliases": [
+        "Camp David Accords"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "1978",
+      "description": "Acordos de setembro de 1978 entre Egito e Israel, mediados pelos EUA, que estabeleceram o quadro para o tratado de paz egípcio-israelense de 1979.",
+      "sources": [
+        {
+          "title": "Camp David Accords and the Arab-Israeli Peace Process",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1977-1980/camp-david",
+          "accessed": "2026-11-30",
+          "supports": "Data, signatários e relação com o tratado de 1979"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-taif",
+      "type": "treaty",
+      "name": "Acordo de Taif (1989)",
+      "aliases": [
+        "Taif Accord",
+        "Acordo de Taëf"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "1989",
+      "description": "Acordo resultante da reunião de parlamentares libaneses em Taif (Arábia Saudita) em 1989, que fixou a paridade entre cristãos e muçulmanos no Parlamento do Líbano.",
+      "sources": [
+        {
+          "title": "Lebanon",
+          "organization": "Encyclopedia.com (Columbia Encyclopedia; Worldmark Encyclopedia of Nations)",
+          "url": "https://www.encyclopedia.com/places/asia/lebanese-political-geography/lebanon",
+          "accessed": "2026-11-30",
+          "supports": "Origem na comissão da Liga Árabe, reunião em Taif e paridade parlamentar"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-argel-1975",
+      "type": "treaty",
+      "name": "Acordo de Argel (1975)",
+      "aliases": [
+        "Algiers Agreement (1975)",
+        "Acordo de Argel Irã–Iraque"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "1975",
+      "valid_to": "1980",
+      "description": "Acordo anunciado em 6 de março de 1975 pelo qual Irã e Iraque adotaram o talvegue do Shatt al-Arab como fronteira; o Iraque o renunciou em setembro de 1980, antes de invadir o Irã.",
+      "sources": [
+        {
+          "title": "Algiers Agreement (1975)",
+          "organization": "Encyclopedia of the Modern Middle East and North Africa, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/algiers-agreement-1975",
+          "accessed": "2026-11-30",
+          "supports": "Data, conteúdo, mediação argelina e renúncia iraquiana em 1980"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-argel-2000",
+      "type": "treaty",
+      "name": "Acordo de Argel (2000)",
+      "aliases": [
+        "Algiers Agreement (2000)",
+        "Acordo de Paz Etiópia–Eritreia"
+      ],
+      "region_ids": [
+        "region:africa"
+      ],
+      "valid_from": "2000",
+      "description": "Acordo de paz abrangente assinado em Argel em 12 de dezembro de 2000 entre Etiópia e Eritreia, após a guerra de fronteira iniciada em 1998.",
+      "sources": [
+        {
+          "title": "UNMEE: United Nations Mission in Ethiopia and Eritrea — Background",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/unmee/background.html",
+          "accessed": "2026-11-30",
+          "supports": "Data, local e partes do acordo de 12/12/2000; início da guerra em maio de 1998"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordos-de-evian",
+      "type": "treaty",
+      "name": "Acordos de Évian (1962)",
+      "aliases": [
+        "Acordos de Evian",
+        "Accords d'Évian",
+        "Évian Accords"
+      ],
+      "region_ids": [
+        "region:africa",
+        "region:europa"
+      ],
+      "valid_from": "1962",
+      "description": "Acordos concluídos em 18 de março de 1962 entre o governo francês e o FLN argelino, com cessar-fogo a partir de 19 de março, que abriram caminho para a independência da Argélia.",
+      "sources": [
+        {
+          "title": "Rapport n° 3527 relatif à la reconnaissance du 19 mars comme journée nationale du souvenir... de la guerre d'Algérie",
+          "organization": "Assemblée nationale (França)",
+          "url": "https://www.assemblee-nationale.fr/11/rapports/r3527.asp",
+          "accessed": "2026-11-30",
+          "supports": "Datas das negociações e do cessar-fogo, ratificação pelo referendo francês de 8/4/1962 e conteúdo da declaração geral"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordos-de-arusha",
+      "type": "treaty",
+      "name": "Acordos de Arusha (1993)",
+      "aliases": [
+        "Acordo de Paz de Arusha",
+        "Arusha Peace Agreement",
+        "Arusha Accords"
+      ],
+      "region_ids": [
+        "region:africa"
+      ],
+      "valid_from": "1993",
+      "description": "Acordo de paz concluído em 4 de agosto de 1993 em Arusha (Tanzânia) entre o governo de Ruanda e a Frente Patriótica Ruandesa.",
+      "sources": [
+        {
+          "title": "Rwanda — UNAMIR — Background (full text)",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/unamirFT.htm",
+          "accessed": "2026-11-30",
+          "supports": "Data, local, partes e cláusulas principais; colapso após abril de 1994"
+        },
+        {
+          "title": "United Nations Observer Mission Uganda-Rwanda (UNOMUR) — Background",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/unomurbackgr.html",
+          "accessed": "2026-11-30",
+          "supports": "Mediação e cláusulas do acordo"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-geral-de-paz-mocambique",
+      "type": "treaty",
+      "name": "Acordo Geral de Paz de Roma (1992)",
+      "aliases": [
+        "Acordo de Roma (1992)",
+        "Acordo Geral de Paz de Moçambique",
+        "General Peace Agreement for Mozambique"
+      ],
+      "region_ids": [
+        "region:africa"
+      ],
+      "valid_from": "1992",
+      "description": "Acordo assinado em Roma em 4 de outubro de 1992 pelo presidente de Moçambique e pelo presidente da Renamo, após 14 anos de guerra civil.",
+      "sources": [
+        {
+          "title": "Mozambique — ONUMOZ — Background (full text)",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/onumozFT.htm",
+          "accessed": "2026-11-30",
+          "supports": "Data, local, signatários e conteúdo"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordos-de-bicesse",
+      "type": "treaty",
+      "name": "Acordos de Bicesse (1991)",
+      "aliases": [
+        "Acordos de Paz para Angola",
+        "Acordos de Estoril",
+        "Bicesse Accords"
+      ],
+      "region_ids": [
+        "region:africa"
+      ],
+      "valid_from": "1991",
+      "description": "Acordos de Paz para Angola entre o governo angolano e a UNITA, rubricados em Estoril em 1º de maio e assinados em Lisboa em 31 de maio de 1991.",
+      "sources": [
+        {
+          "title": "Angola — UNAVEM II — Background",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/Unavem2/UnavemIIB.htm",
+          "accessed": "2026-11-30",
+          "supports": "Nomes, datas, locais e signatários"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordos-de-nova-york-1988",
+      "type": "treaty",
+      "name": "Acordos de Nova York (1988)",
+      "aliases": [
+        "Acordo Tripartite (1988)",
+        "Acordos Tripartites Angola–Cuba–África do Sul",
+        "New York Accords"
+      ],
+      "region_ids": [
+        "region:africa"
+      ],
+      "valid_from": "1988",
+      "description": "Acordos assinados em 22 de dezembro de 1988 na sede da ONU: um tripartite entre Angola, Cuba e África do Sul e um bilateral angolano-cubano sobre a retirada das tropas cubanas, abrindo caminho para a independência da Namíbia.",
+      "sources": [
+        {
+          "title": "Namibia — UNTAG — Background (full text)",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/untagFT.htm",
+          "accessed": "2026-11-30",
+          "supports": "Data, partes e vínculo com o plano da Resolução 435"
+        }
+      ]
+    },
+    {
+      "id": "treaty:protocolo-de-brazzaville",
+      "type": "treaty",
+      "name": "Protocolo de Brazzaville (1988)",
+      "aliases": [
+        "Brazzaville Protocol"
+      ],
+      "region_ids": [
+        "region:africa"
+      ],
+      "valid_from": "1988",
+      "description": "Protocolo firmado por Angola, Cuba e África do Sul em Brazzaville, em 1988, que recomendou 1º de abril de 1989 como início da aplicação do plano da ONU para a Namíbia.",
+      "sources": [
+        {
+          "title": "Namibia — UNTAG — Background (full text)",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/untagFT.htm",
+          "accessed": "2026-11-30",
+          "supports": "Partes, local e conteúdo do protocolo"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-abrangente-de-paz-sudao",
+      "type": "treaty",
+      "name": "Acordo Abrangente de Paz (2005)",
+      "aliases": [
+        "CPA",
+        "Comprehensive Peace Agreement",
+        "Acordo de Paz Sudão–SPLM/A"
+      ],
+      "region_ids": [
+        "region:africa"
+      ],
+      "valid_from": "2005",
+      "description": "Acordo assinado em Nairóbi em 9 de janeiro de 2005 entre o governo do Sudão e o SPLM/A, que encerrou a guerra civil norte-sul e previu o referendo de 2011 sobre o Sul.",
+      "sources": [
+        {
+          "title": "UNMIS — United Nations Mission in the Sudan — Background",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/unmis/background.shtml",
+          "accessed": "2026-11-30",
+          "supports": "Data, local, partes, conteúdo e referendo de 2011"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordos-de-genebra-1954",
+      "type": "treaty",
+      "name": "Acordos de Genebra (1954)",
+      "aliases": [
+        "Geneva Accords (1954)",
+        "Acordos de Genebra sobre a Indochina"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "1954",
+      "description": "Acordos de 1954 que estabeleceram um cessar-fogo na Indochina e a divisão provisória do Vietnã no paralelo 17.",
+      "sources": [
+        {
+          "title": "Dien Bien Phu & the Fall of French Indochina, 1954",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1953-1960/dien-bien-phu",
+          "accessed": "2026-11-30",
+          "supports": "Contexto, partes e conteúdo dos acordos"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordos-de-genebra-1988",
+      "type": "treaty",
+      "name": "Acordos de Genebra (1988)",
+      "aliases": [
+        "Acordos sobre o Afeganistão (1988)",
+        "Geneva Accords (1988)"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "1988",
+      "description": "Acordos assinados em Genebra em 14 de abril de 1988 por Afeganistão e Paquistão, com EUA e URSS como garantes, que regularam a retirada soviética do Afeganistão.",
+      "sources": [
+        {
+          "title": "UNGOMAP — United Nations Good Offices Mission in Afghanistan and Pakistan — Background",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/ungomap/background.html",
+          "accessed": "2026-11-30",
+          "supports": "Data, instrumentos, signatários e conteúdo"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordos-de-paz-de-paris-1973",
+      "type": "treaty",
+      "name": "Acordos de Paz de Paris (1973)",
+      "aliases": [
+        "Paris Peace Accords",
+        "Acordo de Paris sobre o Vietnã"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "1973",
+      "description": "Acordo de paz assinado em 27 de janeiro de 1973 que permitiu a retirada dos EUA da Guerra do Vietnã.",
+      "sources": [
+        {
+          "title": "Ending the Vietnam War, 1969–1973",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1969-1976/ending-vietnam",
+          "accessed": "2026-11-30",
+          "supports": "Data de assinatura e efeitos"
+        }
+      ]
+    },
+    {
+      "id": "treaty:armisticio-da-coreia",
+      "type": "treaty",
+      "name": "Acordo de Armistício da Coreia (1953)",
+      "aliases": [
+        "Armistício de Panmunjom",
+        "Korean Armistice Agreement",
+        "Armistício coreano"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "1953",
+      "description": "Acordo militar assinado em Panmunjom em 27 de julho de 1953 que suspendeu as hostilidades da Guerra da Coreia e criou a Zona Desmilitarizada; nunca foi seguido de tratado de paz.",
+      "sources": [
+        {
+          "title": "Armistice Agreement for the Restoration of the South Korean State (1953)",
+          "organization": "U.S. National Archives — Milestone Documents",
+          "url": "https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state",
+          "accessed": "2026-11-30",
+          "supports": "Data, local, signatários, cláusulas e ausência de tratado de paz"
+        }
+      ]
+    },
+    {
+      "id": "treaty:tratados-torrijos-carter",
+      "type": "treaty",
+      "name": "Tratados Torrijos-Carter (1977)",
+      "aliases": [
+        "Tratados do Canal do Panamá (1977)",
+        "Tratado do Canal do Panamá",
+        "Tratado de Neutralidade do Canal do Panamá",
+        "Torrijos-Carter Treaties"
+      ],
+      "region_ids": [
+        "region:americas"
+      ],
+      "valid_from": "1977",
+      "description": "Dois tratados assinados em 7 de setembro de 1977 entre EUA e Panamá: o de neutralidade do canal e o que extinguiu a Zona do Canal (1979) e transferiu o canal ao Panamá em 31 de dezembro de 1999.",
+      "sources": [
+        {
+          "title": "The Panama Canal and the Torrijos-Carter Treaties",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1977-1980/panama-canal",
+          "accessed": "2026-11-30",
+          "supports": "Data, conteúdo dos dois tratados e ratificação"
+        }
+      ]
+    },
+    {
+      "id": "treaty:tratado-hay-bunau-varilla",
+      "type": "treaty",
+      "name": "Tratado Hay-Bunau-Varilla (1903)",
+      "aliases": [
+        "Hay-Bunau-Varilla Treaty"
+      ],
+      "region_ids": [
+        "region:americas"
+      ],
+      "valid_from": "1903",
+      "description": "Tratado de 1903 que concedeu aos EUA uma faixa de 10 milhas para o canal, logo após a independência do Panamá em relação à Colômbia.",
+      "sources": [
+        {
+          "title": "Building the Panama Canal, 1903–1914",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1899-1913/panama-canal",
+          "accessed": "2026-11-30",
+          "supports": "Contexto, negociador e termos do tratado"
+        }
+      ]
+    },
+    {
+      "id": "treaty:protocolo-do-rio-1942",
+      "type": "treaty",
+      "name": "Protocolo do Rio de Janeiro (1942)",
+      "aliases": [
+        "Protocolo do Rio",
+        "Rio Protocol"
+      ],
+      "region_ids": [
+        "region:americas"
+      ],
+      "valid_from": "1942",
+      "description": "Protocolo assinado em janeiro de 1942 por Equador e Peru após a guerra de 1941, com EUA, Argentina, Brasil e Chile como mediadores e garantes.",
+      "sources": [
+        {
+          "title": "Ecuador–Peru Boundary Disputes",
+          "organization": "Encyclopedia of Latin American History and Culture, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/ecuador-peru-boundary-disputes",
+          "accessed": "2026-11-30",
+          "supports": "Data, partes, garantes e efeitos"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-paz-equador-peru-1998",
+      "type": "treaty",
+      "name": "Acordo de Paz Equador–Peru (1998)",
+      "aliases": [
+        "Acordo de 1998 Equador–Peru"
+      ],
+      "region_ids": [
+        "region:americas"
+      ],
+      "valid_from": "1998",
+      "description": "Acordo assinado em 26 de outubro de 1998 por Peru e Equador que resolveu suas disputas de fronteira, com mediação de EUA, Brasil, Argentina e Chile.",
+      "sources": [
+        {
+          "title": "Ecuador–Peru Boundary Disputes",
+          "organization": "Encyclopedia of Latin American History and Culture, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/ecuador-peru-boundary-disputes",
+          "accessed": "2026-11-30",
+          "supports": "Data e conteúdo do acordo de 1998"
+        }
+      ]
+    },
+    {
+      "id": "treaty:tratado-de-paz-do-chaco",
+      "type": "treaty",
+      "name": "Tratado de Paz do Chaco (1938)",
+      "aliases": [
+        "Tratado de paz Bolívia–Paraguai (1938)",
+        "Chaco Peace Treaty"
+      ],
+      "region_ids": [
+        "region:americas"
+      ],
+      "valid_from": "1938",
+      "description": "Tratado de 1938 que encerrou formalmente a Guerra do Chaco e deixou ao Paraguai a maior parte do Chaco Boreal.",
+      "sources": [
+        {
+          "title": "Chaco War",
+          "organization": "Encyclopedia of Latin American History and Culture, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/chaco-war",
+          "accessed": "2026-11-30",
+          "supports": "Fim formal da guerra em 1938 e resultado territorial"
+        }
+      ]
+    },
+    {
+      "id": "treaty:tratado-salomon-lozano",
+      "type": "treaty",
+      "name": "Tratado Salomón-Lozano (1922)",
+      "aliases": [
+        "Salomón-Lozano Treaty"
+      ],
+      "region_ids": [
+        "region:americas"
+      ],
+      "valid_from": "1922",
+      "description": "Tratado de 1922 entre Colômbia e Peru que fixou a fronteira no rio Putumayo, com exceção do Trapézio de Letícia, que se estende até o Amazonas.",
+      "sources": [
+        {
+          "title": "Leticia Dispute",
+          "organization": "Encyclopedia of Latin American History and Culture, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/leticia-dispute",
+          "accessed": "2026-11-30",
+          "supports": "Data, partes e traçado da fronteira"
+        }
+      ]
+    },
+    {
+      "id": "event:boicote-antijudaico-1933",
+      "type": "event",
+      "name": "Boicote aos negócios judaicos (1933)",
+      "aliases": [
+        "Boicote de 1º de abril de 1933",
+        "Nazi boycott of Jewish businesses"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1933",
+      "valid_to": "1933",
+      "description": "Boicote nacional organizado pelo Partido Nazista em 1º de abril de 1933 contra estabelecimentos judaicos na Alemanha.",
+      "sources": [
+        {
+          "title": "Boycott of Jewish Businesses",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/boycott-of-jewish-businesses",
+          "accessed": "2026-11-30",
+          "supports": "Data e objetivo do boicote"
+        }
+      ]
+    },
+    {
+      "id": "event:leis-de-nuremberg",
+      "type": "event",
+      "name": "Leis de Nuremberg (1935)",
+      "aliases": [
+        "Leis Raciais de Nuremberg",
+        "Nuremberg Laws",
+        "Nürnberger Gesetze"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1935",
+      "description": "Leis anunciadas em 15 de setembro de 1935 — a Lei de Cidadania do Reich e a Lei de Proteção do Sangue e da Honra Alemães — que deram base legal à perseguição dos judeus na Alemanha.",
+      "sources": [
+        {
+          "title": "The Nuremberg Race Laws",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/nuremberg-laws",
+          "accessed": "2026-11-30",
+          "supports": "Data e conteúdo das leis"
+        }
+      ]
+    },
+    {
+      "id": "event:anschluss",
+      "type": "event",
+      "name": "Anschluss (1938)",
+      "aliases": [
+        "Anexação da Áustria",
+        "Anschluss Österreichs"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1938",
+      "valid_to": "1938",
+      "description": "Entrada de tropas alemãs na Áustria em 12 de março de 1938 e incorporação do país à Alemanha no dia seguinte.",
+      "sources": [
+        {
+          "title": "Austria",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/austria",
+          "accessed": "2026-11-30",
+          "supports": "Datas de 12 e 13 de março de 1938"
+        }
+      ]
+    },
+    {
+      "id": "event:noite-dos-cristais",
+      "type": "event",
+      "name": "Noite dos Cristais (1938)",
+      "aliases": [
+        "Kristallnacht",
+        "Pogrom de Novembro",
+        "Night of Broken Glass"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1938",
+      "valid_to": "1938",
+      "description": "Pogrom antijudaico promovido pelo regime nazista em 9–10 de novembro de 1938 em toda a Alemanha, inclusive na Áustria e nos Sudetos anexados.",
+      "sources": [
+        {
+          "title": "Kristallnacht",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/kristallnacht",
+          "accessed": "2026-11-30",
+          "supports": "Datas, extensão e consequências"
+        }
+      ]
+    },
+    {
+      "id": "event:massacre-de-babi-yar",
+      "type": "event",
+      "name": "Massacre de Babi Yar (1941)",
+      "aliases": [
+        "Babyn Yar",
+        "Babi Yar"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1941",
+      "valid_to": "1941",
+      "description": "Fuzilamento em massa de judeus por unidades da SS e da polícia alemã na ravina de Babyn Yar, nos arredores de Kiev, em 29–30 de setembro de 1941.",
+      "sources": [
+        {
+          "title": "Mass Shootings at Babyn Yar (Babi Yar)",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/kiev-and-babi-yar",
+          "accessed": "2026-11-30",
+          "supports": "Data, local e perpetradores"
+        }
+      ]
+    },
+    {
+      "id": "event:conferencia-de-wannsee",
+      "type": "event",
+      "name": "Conferência de Wannsee (1942)",
+      "aliases": [
+        "Wannsee Conference",
+        "Wannseekonferenz"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1942",
+      "valid_to": "1942",
+      "description": "Reunião de 15 altos funcionários do Partido Nazista e do governo alemão, em 20 de janeiro de 1942, para coordenar a chamada 'Solução Final'.",
+      "sources": [
+        {
+          "title": "Wannsee Conference and the \"Final Solution\"",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/wannsee-conference-and-the-final-solution",
+          "accessed": "2026-11-30",
+          "supports": "Data, local e propósito da reunião"
+        }
+      ]
+    },
+    {
+      "id": "event:grande-acao-gueto-de-varsovia",
+      "type": "event",
+      "name": "Grande Ação no Gueto de Varsóvia (1942)",
+      "aliases": [
+        "Grossaktion Warschau",
+        "Deportações de Varsóvia para Treblinka (1942)"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1942",
+      "valid_to": "1942",
+      "description": "Deportação em massa de cerca de 265 mil judeus do Gueto de Varsóvia para o centro de extermínio de Treblinka, entre 22 de julho e 21 de setembro de 1942.",
+      "sources": [
+        {
+          "title": "Warsaw Ghetto Uprising",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/warsaw-ghetto-uprising",
+          "accessed": "2026-11-30",
+          "supports": "Datas e número de deportados"
+        }
+      ]
+    },
+    {
+      "id": "event:levante-do-gueto-de-varsovia",
+      "type": "event",
+      "name": "Levante do Gueto de Varsóvia (1943)",
+      "aliases": [
+        "Revolta do Gueto de Varsóvia",
+        "Warsaw Ghetto Uprising"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1943",
+      "valid_to": "1943",
+      "description": "Maior revolta de judeus durante a Segunda Guerra, iniciada em 19 de abril de 1943 e esmagada pelos alemães em 16 de maio.",
+      "sources": [
+        {
+          "title": "Warsaw Ghetto Uprising",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/warsaw-ghetto-uprising",
+          "accessed": "2026-11-30",
+          "supports": "Datas de início e fim e significado"
+        }
+      ]
+    },
+    {
+      "id": "event:operacao-erntefest",
+      "type": "event",
+      "name": "Operação Festa da Colheita (1943)",
+      "aliases": [
+        "Erntefest",
+        "Operation Harvest Festival"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1943",
+      "valid_to": "1943",
+      "description": "Operação de fuzilamento em massa de dois dias, em novembro de 1943, que matou a maioria dos judeus enviados a campos de trabalho e a Majdanek após o levante de Varsóvia.",
+      "sources": [
+        {
+          "title": "Warsaw Ghetto Uprising",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/warsaw-ghetto-uprising",
+          "accessed": "2026-11-30",
+          "supports": "Data e natureza da operação"
+        }
+      ]
+    },
+    {
+      "id": "event:libertacao-de-auschwitz",
+      "type": "event",
+      "name": "Libertação de Auschwitz (1945)",
+      "aliases": [
+        "Liberation of Auschwitz"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1945",
+      "valid_to": "1945",
+      "description": "Chegada de tropas soviéticas a Auschwitz em 27 de janeiro de 1945, data hoje lembrada como Dia Internacional em Memória do Holocausto.",
+      "sources": [
+        {
+          "title": "Auschwitz",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/auschwitz",
+          "accessed": "2026-11-30",
+          "supports": "Data e número aproximado de prisioneiros libertados"
+        }
+      ]
+    },
+    {
+      "id": "event:genocidio-armenio",
+      "type": "event",
+      "name": "Genocídio armênio (1915–1916)",
+      "aliases": [
+        "Genocídio dos armênios",
+        "Armenian Genocide"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "1915",
+      "valid_to": "1916",
+      "description": "Destruição física dos armênios cristãos do Império Otomano pelo governo dos Jovens Turcos, por massacres e deportações; a República da Turquia rejeita oficialmente a qualificação de genocídio.",
+      "sources": [
+        {
+          "title": "The Armenian Genocide (1915-16): Overview",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview",
+          "accessed": "2026-11-30",
+          "supports": "Definição, período, número de vítimas e perpetradores"
+        },
+        {
+          "title": "The Extermination of Ottoman Armenians by the Young Turk Regime (1915-1916)",
+          "organization": "Sciences Po — Mass Violence and Resistance (Online Encyclopedia of Mass Violence)",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/extermination-ottoman-armenians-young-turk-regime-1915-1916.html",
+          "accessed": "2026-11-30",
+          "supports": "Fases das deportações e massacres"
+        },
+        {
+          "title": "The Events of 1915 and the Turkish-Armenian Controversy over History: An Overview",
+          "organization": "Ministério das Relações Exteriores da República da Turquia",
+          "url": "https://www.mfa.gov.tr/the-events-of-1915-and-the-turkish-armenian-controversy-over-history_-an-overview.en.mfa",
+          "accessed": "2026-11-30",
+          "supports": "Posição oficial turca"
+        }
+      ]
+    },
+    {
+      "id": "event:invasao-turca-de-chipre",
+      "type": "event",
+      "name": "Invasão turca de Chipre (1974)",
+      "aliases": [
+        "Intervenção turca em Chipre (1974)",
+        "Turkish invasion of Cyprus"
+      ],
+      "region_ids": [
+        "region:europa",
+        "region:oriente-medio"
+      ],
+      "valid_from": "1974",
+      "valid_to": "1974",
+      "description": "Desembarque de tropas turcas em Chipre em 20 de julho de 1974, cinco dias após o golpe apoiado pela junta grega, seguido de uma segunda ofensiva em agosto.",
+      "sources": [
+        {
+          "title": "Foreign Relations of the United States, 1969–1976, Volume XVI, Document 18 (nota editorial sobre Chipre, 1974)",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/historicaldocuments/frus1969-76v16/d18",
+          "accessed": "2026-11-30",
+          "supports": "Datas do golpe e das duas ofensivas, Resolução 353"
+        }
+      ]
+    },
+    {
+      "id": "event:cerco-de-vukovar",
+      "type": "event",
+      "name": "Cerco de Vukovar (1991)",
+      "aliases": [
+        "Batalha de Vukovar",
+        "Siege of Vukovar"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1991",
+      "valid_to": "1991",
+      "description": "Cerco e destruição da cidade croata de Vukovar por forças sérvias no segundo semestre de 1991.",
+      "sources": [
+        {
+          "title": "The Conflicts",
+          "organization": "International Criminal Tribunal for the former Yugoslavia (ICTY)",
+          "url": "https://www.icty.org/en/about/what-former-yugoslavia/conflicts",
+          "accessed": "2026-11-30",
+          "supports": "Cerco e destruição de Vukovar em 1991"
+        }
+      ]
+    },
+    {
+      "id": "event:cerco-de-sarajevo",
+      "type": "event",
+      "name": "Cerco de Sarajevo (1992–1995)",
+      "aliases": [
+        "Siege of Sarajevo",
+        "Opsada Sarajeva"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1992",
+      "valid_to": "1995",
+      "description": "Cerco da capital bósnia de 1992 até o fim de 1995, durante o qual foram cometidos crimes julgados pelo TPII e pelo Mecanismo Residual.",
+      "sources": [
+        {
+          "title": "The Siege of Sarajevo",
+          "organization": "International Residual Mechanism for Criminal Tribunals (IRMCT)",
+          "url": "https://www.irmct.org/en/mip/features/sarajevo",
+          "accessed": "2026-11-30",
+          "supports": "Período e condenações relacionadas ao cerco"
+        }
+      ]
+    },
+    {
+      "id": "event:genocidio-de-ruanda",
+      "type": "event",
+      "name": "Genocídio de Ruanda (1994)",
+      "aliases": [
+        "Genocídio contra os tutsis",
+        "Rwandan genocide"
+      ],
+      "region_ids": [
+        "region:africa"
+      ],
+      "valid_from": "1994",
+      "valid_to": "1994",
+      "description": "Assassinatos em massa iniciados em abril de 1994 que mataram entre 500 mil e 1 milhão de pessoas, sobretudo da minoria tutsi e hutus moderados.",
+      "sources": [
+        {
+          "title": "Rwanda — UNAMIR — Background (full text)",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/unamirFT.htm",
+          "accessed": "2026-11-30",
+          "supports": "Início, perpetradores e número de vítimas"
+        }
+      ]
+    },
+    {
+      "id": "event:genocidio-de-srebrenica",
+      "type": "event",
+      "name": "Genocídio de Srebrenica (1995)",
+      "aliases": [
+        "Massacre de Srebrenica",
+        "Srebrenica genocide"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "1995",
+      "valid_to": "1995",
+      "description": "Execução sistemática de até 8 mil homens e meninos bósnios muçulmanos após a tomada de Srebrenica por forças sérvio-bósnias, em julho de 1995.",
+      "sources": [
+        {
+          "title": "About the 1995 Genocide in Srebrenica",
+          "organization": "Nações Unidas",
+          "url": "https://www.un.org/en/observances/srebrenica-genocide-commemoration-day/about",
+          "accessed": "2026-11-30",
+          "supports": "Fatos, números e qualificação pelo TPII e pela CIJ"
+        },
+        {
+          "title": "Appeals Chamber Judgement in the Case the Prosecutor v. Radislav Krstić (comunicado de 19/4/2004)",
+          "organization": "International Criminal Tribunal for the former Yugoslavia (ICTY)",
+          "url": "https://www.icty.org/en/press/appeals-chamber-judgement-case-prosecutor-v-radislav-krstic",
+          "accessed": "2026-11-30",
+          "supports": "Confirmação do genocídio pela Câmara de Apelações (2004)"
+        }
+      ]
+    },
+    {
+      "id": "conflict:guerra-da-triplice-alianca",
+      "type": "conflict",
+      "name": "Guerra da Tríplice Aliança (1864–1870)",
+      "aliases": [
+        "Guerra do Paraguai",
+        "Guerra Grande",
+        "War of the Triple Alliance"
+      ],
+      "region_ids": [
+        "region:americas"
+      ],
+      "valid_from": "1864",
+      "valid_to": "1870",
+      "description": "Guerra entre o Paraguai e a aliança de Argentina, Brasil e Uruguai, de novembro de 1864 a março de 1870.",
+      "sources": [
+        {
+          "title": "War of the Triple Alliance",
+          "organization": "Encyclopedia of Latin American History and Culture, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/war-triple-alliance",
+          "accessed": "2026-11-30",
+          "supports": "Datas, partes e causas"
+        }
+      ]
+    },
+    {
+      "id": "conflict:guerra-do-pacifico",
+      "type": "conflict",
+      "name": "Guerra do Pacífico (1879–1884)",
+      "aliases": [
+        "Guerra del Pacífico",
+        "War of the Pacific"
+      ],
+      "region_ids": [
+        "region:americas"
+      ],
+      "valid_from": "1879",
+      "valid_to": "1884",
+      "description": "Guerra entre o Chile e a aliança de Bolívia e Peru pelo deserto do Atacama; a Bolívia perdeu seu acesso ao mar.",
+      "sources": [
+        {
+          "title": "War of the Pacific",
+          "organization": "Encyclopedia of Latin American History and Culture, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/war-pacific",
+          "accessed": "2026-11-30",
+          "supports": "Datas, partes e resultado territorial"
+        },
+        {
+          "title": "Chaco War",
+          "organization": "Encyclopedia of Latin American History and Culture, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/chaco-war",
+          "accessed": "2026-11-30",
+          "supports": "Perda do acesso boliviano ao mar"
+        }
+      ]
+    },
+    {
+      "id": "conflict:conflito-de-leticia",
+      "type": "conflict",
+      "name": "Conflito de Letícia (1932–1934)",
+      "aliases": [
+        "Guerra Colombo-Peruana",
+        "Leticia Dispute",
+        "Guerra de Letícia"
+      ],
+      "region_ids": [
+        "region:americas"
+      ],
+      "valid_from": "1932",
+      "valid_to": "1934",
+      "description": "Conflito entre Colômbia e Peru pelo controle de Letícia e do território vizinho, no Amazonas, resolvido em 1934 com mediação da Liga das Nações e do Brasil.",
+      "sources": [
+        {
+          "title": "Leticia Dispute",
+          "organization": "Encyclopedia of Latin American History and Culture, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/leticia-dispute",
+          "accessed": "2026-11-30",
+          "supports": "Partes, origem, desfecho e mediação"
+        }
+      ]
+    },
+    {
+      "id": "conflict:guerra-do-chaco",
+      "type": "conflict",
+      "name": "Guerra do Chaco (1932–1935)",
+      "aliases": [
+        "Chaco War",
+        "Guerra del Chaco"
+      ],
+      "region_ids": [
+        "region:americas"
+      ],
+      "valid_from": "1932",
+      "valid_to": "1935",
+      "description": "Guerra entre Bolívia e Paraguai pelo Chaco Boreal; o Paraguai ficou com a maior parte do território disputado.",
+      "sources": [
+        {
+          "title": "Chaco War",
+          "organization": "Encyclopedia of Latin American History and Culture, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/chaco-war",
+          "accessed": "2026-11-30",
+          "supports": "Datas, causas, desfecho e baixas"
+        }
+      ]
+    },
+    {
+      "id": "conflict:guerra-equatoriano-peruana-1941",
+      "type": "conflict",
+      "name": "Guerra Equatoriano-Peruana (1941)",
+      "aliases": [
+        "Guerra Equador–Peru de 1941"
+      ],
+      "region_ids": [
+        "region:americas"
+      ],
+      "valid_from": "1941",
+      "valid_to": "1942",
+      "description": "Guerra de 1941 em que o Peru invadiu a província equatoriana de El Oro; terminou com o Protocolo do Rio de Janeiro (1942).",
+      "sources": [
+        {
+          "title": "Ecuador–Peru Boundary Disputes",
+          "organization": "Encyclopedia of Latin American History and Culture, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/ecuador-peru-boundary-disputes",
+          "accessed": "2026-11-30",
+          "supports": "Datas, operações e desfecho"
+        }
+      ]
+    },
+    {
+      "id": "conflict:guerra-do-futebol",
+      "type": "conflict",
+      "name": "Guerra do Futebol (1969)",
+      "aliases": [
+        "Football War",
+        "Guerra del Fútbol"
+      ],
+      "region_ids": [
+        "region:americas"
+      ],
+      "valid_from": "1969",
+      "valid_to": "1969",
+      "description": "Guerra entre El Salvador e Honduras em 14–18 de julho de 1969, motivada sobretudo por tensões migratórias e demográficas.",
+      "sources": [
+        {
+          "title": "Football War",
+          "organization": "Encyclopedia of Latin American History and Culture, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/football-war",
+          "accessed": "2026-11-30",
+          "supports": "Datas, partes e causas"
+        }
+      ]
+    },
+    {
+      "id": "conflict:conflito-equador-peru-1995",
+      "type": "conflict",
+      "name": "Conflito Equador–Peru de 1995",
+      "aliases": [
+        "Guerra do Cenepa",
+        "Guerra del Cenepa"
+      ],
+      "region_ids": [
+        "region:americas"
+      ],
+      "valid_from": "1995",
+      "valid_to": "1995",
+      "description": "Confrontos armados de 1995 na fronteira amazônica não demarcada entre Equador e Peru, que precederam o acordo de paz de 1998.",
+      "sources": [
+        {
+          "title": "Ecuador–Peru Boundary Disputes",
+          "organization": "Encyclopedia of Latin American History and Culture, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/ecuador-peru-boundary-disputes",
+          "accessed": "2026-11-30",
+          "supports": "Confrontos de 1995 e acordo de 1998"
+        }
+      ]
+    },
+    {
+      "id": "conflict:guerra-ira-iraque",
+      "type": "conflict",
+      "name": "Guerra Irã–Iraque (1980–1988)",
+      "aliases": [
+        "Iran–Iraq War",
+        "Guerra Irã-Iraque"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "1980",
+      "valid_to": "1988",
+      "description": "Guerra iniciada com a invasão iraquiana do Irã em setembro de 1980 e encerrada pelo cessar-fogo de 20 de agosto de 1988.",
+      "sources": [
+        {
+          "title": "United Nations Iran-Iraq Military Observer Group (UNIIMOG) — Background",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/uniimogbackgr.html",
+          "accessed": "2026-11-30",
+          "supports": "Início do conflito, Resolução 598 e cessar-fogo"
+        },
+        {
+          "title": "Algiers Agreement (1975)",
+          "organization": "Encyclopedia of the Modern Middle East and North Africa, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/algiers-agreement-1975",
+          "accessed": "2026-11-30",
+          "supports": "Renúncia ao Acordo de Argel e invasão em setembro de 1980"
+        }
+      ]
+    },
+    {
+      "id": "conflict:guerra-do-golfo",
+      "type": "conflict",
+      "name": "Guerra do Golfo (1990–1991)",
+      "aliases": [
+        "Gulf War",
+        "Guerra do Golfo de 1991"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "1990",
+      "valid_to": "1991",
+      "description": "Conflito desencadeado pela invasão iraquiana do Kuwait em 2 de agosto de 1990 e encerrado pela ofensiva da coalizão liderada pelos EUA em 1991.",
+      "sources": [
+        {
+          "title": "The Gulf War, 1991",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1989-1992/gulf-war",
+          "accessed": "2026-11-30",
+          "supports": "Causas, invasão do Kuwait e guerra de 1991"
+        }
+      ]
+    }
+  ]
+}

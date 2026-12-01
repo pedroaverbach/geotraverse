@@ -1,0 +1,50 @@
+{
+  "_doc": "Definições de rotas lineares costeiras. A sequência de etapas é extraída automaticamente da geometria (arcos de costa do Natural Earth 1:10m) e depois conferida por testes. Somente litoral continental: ilhas ficam fora.",
+  "routes": [
+    {
+      "id": "coast-africa-atlantic",
+      "family": "coast",
+      "title": "Costa atlântica da África",
+      "prompt": "Siga o litoral continental africano para o sul, da fronteira Mauritânia–Senegal até a foz do Rio Kunene (fronteira Angola–Namíbia). Informe, em ordem, cada jurisdição cuja costa você percorre — inclusive quando a mesma jurisdição reaparece.",
+      "start": { "between": ["MRT", "SEN"], "label": "Fronteira Mauritânia–Senegal (foz do Rio Senegal)" },
+      "end": { "between": ["AGO", "NAM"], "label": "Foz do Rio Kunene (Angola–Namíbia)" },
+      "rules": [
+        "Somente o litoral continental; ilhas (Bioko, Bijagós, São Tomé etc.) não contam.",
+        "Uma jurisdição que reaparece depois de outra conta de novo (ex.: costa separada por um enclave ou exclave).",
+        "A primeira jurisdição (ponto de partida) já é dada."
+      ],
+      "difficulty": 3,
+      "regions": ["africa"]
+    },
+    {
+      "id": "coast-mediterranean-south",
+      "family": "coast",
+      "title": "Costa sul e leste do Mediterrâneo",
+      "prompt": "Partindo do Cabo Espartel (Marrocos, na entrada do Estreito de Gibraltar), siga o litoral continental para leste até a fronteira Síria–Turquia. Informe, em ordem, cada jurisdição cuja costa você percorre, inclusive repetições.",
+      "start": { "near": [-5.92, 35.79], "jurisdiction": "MAR", "label": "Cabo Espartel (Marrocos)" },
+      "end": { "between": ["SYR", "TUR"], "label": "Fronteira Síria–Turquia" },
+      "rules": [
+        "Somente o litoral continental; ilhas não contam.",
+        "Territórios descontínuos contam pela jurisdição soberana na política do jogo (visão do Brasil).",
+        "A primeira jurisdição (ponto de partida) já é dada."
+      ],
+      "difficulty": 4,
+      "regions": ["africa", "middle-east"]
+    },
+    {
+      "id": "coast-arabian-peninsula",
+      "family": "coast",
+      "title": "Contorno da Península Arábica",
+      "prompt": "Partindo da fronteira Iraque–Kuwait, contorne a Península Arábica pelo litoral continental (Golfo Pérsico, Golfo de Omã, Mar Arábico, Mar Vermelho) até a fronteira Jordânia–Israel no Golfo de Ácaba. Informe, em ordem, cada jurisdição cuja costa você percorre, inclusive repetições.",
+      "start": { "between": ["IRQ", "KWT"], "label": "Fronteira Iraque–Kuwait" },
+      "end": { "between": ["JOR", "ISR"], "label": "Fronteira Jordânia–Israel (Golfo de Ácaba)" },
+      "rules": [
+        "Somente o litoral continental; ilhas (Bahrein, Socotra etc.) não contam.",
+        "Exclaves costeiros contam como etapas próprias da jurisdição soberana.",
+        "A primeira jurisdição (ponto de partida) já é dada."
+      ],
+      "difficulty": 4,
+      "regions": ["middle-east"]
+    }
+  ]
+}

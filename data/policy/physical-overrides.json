@@ -1,0 +1,9 @@
+{
+  "_doc": "Correções de nome (pt-BR) e aliases para entidades físicas do Natural Earth. Não muda IDs.",
+  "entities": {
+    "mountain_range:great-dividing-range": { "name": "Grande Cordilheira Divisória", "aliases": ["Cordilheira australiana", "Great Dividing Range", "Grande Divisória"] },
+    "ocean:atlantic-ocean": { "name": "Oceano Atlântico Norte", "aliases": ["Oceano Atlântico", "Atlântico Norte", "North Atlantic Ocean"] },
+    "ocean:atlantic-ocean-1159115149": { "name": "Oceano Atlântico Sul", "aliases": ["Oceano Atlântico", "Atlântico Sul", "South Atlantic Ocean"] },
+    "gulf:rio-de-la-plata": { "aliases": ["Estuário do Prata", "Río de la Plata", "River Plate"] }
+  }
+}

@@ -1,0 +1,1505 @@
+{
+  "questions": [
+    {
+      "id": "q-geopol-0001",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "A República Autônoma de Naquichevão é um exclave do Azerbaijão, sem ligação terrestre com o restante do país. Com quais países ela faz fronteira terrestre?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:ARM",
+        "country:IRN",
+        "country:TUR"
+      ],
+      "map": null,
+      "explanation": "Naquichevão faz fronteira com a Armênia (ao norte e a leste), com o Irã (ao sul) e com a Turquia, num trecho de apenas alguns quilômetros a noroeste. O território armênio que o separa do Azerbaijão continental tem cerca de 43 km de largura no sul da Armênia. Por isso, a ligação terrestre entre as duas partes do Azerbaijão é um dos temas centrais do pós-guerra no Cáucaso.",
+      "context": "O acordo rubricado em Washington em agosto de 2025 prevê uma rota de trânsito pelo sul da Armênia, a TRIPP, ligando o Azerbaijão continental ao exclave; o traçado é também chamado de “corredor de Zangezur”. A curta fronteira com a Turquia dá a Baku um vínculo terrestre direto com seu principal aliado.",
+      "hints": [
+        "São três vizinhos; um deles é justamente o país que separa o exclave do restante do Azerbaijão.",
+        "Os outros dois são potências regionais ao sul e a oeste; com uma delas a fronteira tem só alguns quilômetros."
+      ],
+      "primary_concept_id": "concept:naquichevao-exclave",
+      "secondary_concept_ids": [
+        "component:AZE#1",
+        "corridor:tripp-syunik",
+        "concept:exclaves"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia",
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "component:AZE#1",
+        "country:AZE",
+        "country:ARM",
+        "country:IRN",
+        "country:TUR",
+        "corridor:tripp-syunik",
+        "geopolitical_region:south-caucasus"
+      ],
+      "sources": [
+        {
+          "title": "Nakhitsjevan",
+          "organization": "Store norske leksikon",
+          "url": "https://snl.no/Nakhitsjevan",
+          "accessed": "2026-11-30",
+          "supports": "Exclave azerbaijano sem ligação terrestre com o resto do país, separado pela Armênia; fronteiras com Turquia, Irã e Armênia"
+        },
+        {
+          "title": "Nakhichevan Autonomous Republic",
+          "organization": "Encyclopedia.com (Columbia Encyclopedia)",
+          "url": "https://www.encyclopedia.com/places/commonwealth-independent-states-and-baltic-nations/cis-and-baltic-political-geography/nakhichevan-autonomous-republic",
+          "accessed": "2026-11-30",
+          "supports": "Fronteiras com Armênia, Irã e Turquia"
+        },
+        {
+          "title": "Nagorno-Karabakh Conflict — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/nagorno-karabakh-conflict",
+          "published": "2026-09-01",
+          "accessed": "2026-11-30",
+          "supports": "Corredor de Zangezur ligando o Azerbaijão continental a Naquichevão através de ~43 km do sul da Armênia; TRIPP no acordo de agosto de 2025"
+        }
+      ],
+      "reference_date": "2026-11-30",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Fronteiras conferidas na Store norske leksikon e na Encyclopedia.com (ambas citam Armênia, Irã e Turquia). Largura de ~43 km e TRIPP conferidas no CFR Global Conflict Tracker (atualizado em 01/09/2026). Comprimentos exatos das fronteiras variam entre fontes e foram omitidos."
+    },
+    {
+      "id": "q-geopol-0002",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual corredor terrestre, posto sob monitoramento de forças de paz russas pelo cessar-fogo de 9 de novembro de 2020, era a única ligação entre a Armênia e Nagorno-Karabakh e foi bloqueado a partir de dezembro de 2022?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "corridor"
+      ],
+      "correct_entity_ids": [
+        "corridor:lachin-corridor"
+      ],
+      "map": null,
+      "explanation": "O corredor de Lachin foi estabelecido pelo acordo mediado pela Rússia que encerrou a guerra de 2020. Em dezembro de 2022, ativistas — segundo relatos, com apoio de Baku — bloquearam a estrada, e em abril de 2023 o Azerbaijão instalou um posto de controle, provocando escassez grave e racionamento no enclave. Em fevereiro de 2023, a Corte Internacional de Justiça indicou medida provisória para assegurar a circulação desimpedida de pessoas, veículos e cargas pelo corredor.",
+      "context": "Em 19 de setembro de 2023, o Azerbaijão lançou uma ofensiva e declarou controle total da região em dois dias; mais de 100 mil armênios étnicos deixaram Nagorno-Karabakh. A passividade das forças russas durante o bloqueio corroeu a confiança de Ierevan na Rússia como garante de segurança.",
+      "hints": [
+        "A estrada atravessava território reconhecido internacionalmente como azerbaijano, entre a fronteira armênia e o enclave.",
+        "Leva o nome de uma cidade-distrito situada nesse trajeto."
+      ],
+      "primary_concept_id": "corridor:lachin-corridor",
+      "secondary_concept_ids": [
+        "conflict:nagorno-karabakh",
+        "concept:controle-de-facto"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia",
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "corridor:lachin-corridor",
+        "conflict:nagorno-karabakh",
+        "country:ARM",
+        "country:AZE",
+        "country:RUS"
+      ],
+      "sources": [
+        {
+          "title": "Nagorno-Karabakh Conflict — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/nagorno-karabakh-conflict",
+          "published": "2026-09-01",
+          "accessed": "2026-11-30",
+          "supports": "Corredor criado pelo acordo de 09/11/2020 sob monitoramento russo; bloqueio desde dezembro de 2022; posto de controle em abril de 2023; ofensiva de 19/09/2023 e mais de 100 mil deslocados"
+        },
+        {
+          "title": "Application of the International Convention on the Elimination of All Forms of Racial Discrimination (Armenia v. Azerbaijan)",
+          "organization": "Corte Internacional de Justiça",
+          "url": "https://www.icj-cij.org/case/180",
+          "accessed": "2026-11-30",
+          "supports": "Ordem de 22/02/2023 indicando medida provisória para circulação desimpedida pelo Corredor de Lachin"
+        }
+      ],
+      "reference_date": "2023-09-30",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Fatos históricos conferidos no CFR Global Conflict Tracker (atualizado em 01/09/2026) e na página do caso Armênia v. Azerbaijão na CIJ (ordem de 22/02/2023). A participação de Baku no bloqueio é apresentada como relato, conforme o CFR."
+    },
+    {
+      "id": "q-geopol-0003",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual país fechou em 1993 sua fronteira terrestre com a Armênia, em solidariedade ao Azerbaijão durante a primeira guerra de Nagorno-Karabakh, e não mantém relações diplomáticas formais com Ierevan?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:TUR"
+      ],
+      "map": null,
+      "explanation": "A Turquia fechou a fronteira em 1993, durante a primeira guerra de Nagorno-Karabakh (1988–1994), em apoio ao Azerbaijão, e os dois países não têm relações diplomáticas. A relação é marcada também pelo genocídio armênio de 1915–1916: o extermínio de armênios pelas autoridades otomanas, com estimativas entre 664 mil e 1,2 milhão de mortos, é fato historicamente documentado. O governo turco rejeita oficialmente a qualificação de genocídio e atribui as mortes às condições da guerra — trata-se de uma posição política de não reconhecimento, que não altera o registro histórico.",
+      "context": "Ancara vincula a normalização com a Armênia ao acordo de paz armênio-azerbaijano. Em 11 de novembro de 2026, o ministro dos Transportes turco declarou concluídos os preparativos para reabrir a passagem rodoviária Margara–Alican e a ligação ferroviária, mas a reabertura ainda dependia de acordo entre as partes.",
+      "hints": [
+        "É membro da OTAN e o aliado mais próximo do Azerbaijão.",
+        "O monte Ararat, símbolo nacional armênio, fica em seu território."
+      ],
+      "primary_concept_id": "concept:relacoes-turquia-armenia",
+      "secondary_concept_ids": [
+        "event:genocidio-armenio",
+        "conflict:nagorno-karabakh",
+        "concept:reconhecimento-vs-evidencia-historica"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:oriente-medio",
+        "region:asia",
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:TUR",
+        "country:ARM",
+        "country:AZE",
+        "conflict:nagorno-karabakh",
+        "event:genocidio-armenio"
+      ],
+      "sources": [
+        {
+          "title": "Türkiye says preparations complete to reopen border crossings with Armenia",
+          "organization": "Hürriyet Daily News",
+          "url": "https://www.hurriyetdailynews.com/turkiye-says-preparations-complete-to-reopen-border-crossings-with-armenia-229283",
+          "published": "2026-11-11",
+          "accessed": "2026-11-30",
+          "supports": "Fronteira fechada desde 1993; ausência de relações diplomáticas; preparativos concluídos para reabrir Margara–Alican, sem reabertura efetiva"
+        },
+        {
+          "title": "Türkiye-Armenia Border Reopening: A Turning Point for the South Caucasus",
+          "organization": "Central Asia-Caucasus Analyst (CACI)",
+          "url": "https://www.cacianalyst.org/publications/analytical-articles/item/13947-t%C3%BCrkiye-armenia-border-reopening-a-turning-point-for-the-south-caucasus.html",
+          "published": "2026-04-09",
+          "accessed": "2026-11-30",
+          "supports": "Fechamento em 1993 em solidariedade ao Azerbaijão; Ancara vincula o calendário ao acordo de paz armênio-azerbaijano"
+        },
+        {
+          "title": "The Armenian Genocide (1915–16): Overview",
+          "organization": "United States Holocaust Memorial Museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview",
+          "accessed": "2026-11-30",
+          "supports": "Genocídio documentado, perpetrado por autoridades otomanas; entre 664 mil e 1,2 milhão de mortos"
+        },
+        {
+          "title": "The Events of 1915 and the Turkish-Armenian Controversy over History: An Overview",
+          "organization": "Ministério das Relações Exteriores da Turquia",
+          "url": "https://www.mfa.gov.tr/the-events-of-1915-and-the-turkish-armenian-controversy-over-history_-an-overview.en.mfa",
+          "accessed": "2026-11-30",
+          "supports": "Posição oficial turca: rejeita o termo genocídio e atribui as mortes às condições da guerra"
+        }
+      ],
+      "reference_date": "2026-11-11",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Fechamento de 1993 e motivo conferidos no CACI (abr./2026) e no Hürriyet Daily News (11/11/2026), que também confirma a ausência de relações diplomáticas e que a fronteira não havia sido reaberta. Dados do genocídio conferidos no USHMM; posição oficial turca conferida no site do MRE turco e apresentada como posição de Estado, não como equivalente à evidência histórica. Contexto datado; revisar quando a fronteira for reaberta."
+    },
+    {
+      "id": "q-geopol-0004",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em fevereiro de 2024, o primeiro-ministro armênio Nikol Pashinyan declarou “congelada” a participação do país em qual aliança militar liderada pela Rússia, acusando-a de não cumprir suas obrigações de segurança com a Armênia em 2021 e 2022?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "organization"
+      ],
+      "correct_entity_ids": [
+        "organization:csto"
+      ],
+      "map": null,
+      "explanation": "Pashinyan anunciou o congelamento em entrevista à France 24, citando a omissão da OTSC diante dos confrontos fronteiriços com o Azerbaijão em 2021 e 2022. Congelar não é sair: a Armênia deixou de participar de reuniões e exercícios, mas continuou juridicamente membro. Em 11 de novembro de 2026, a organização suspendeu o direito de voto armênio por falta de pagamento das contribuições, e seu secretário-geral afirmou que a decisão não anula a filiação.",
+      "context": "A OTSC reúne Armênia, Belarus, Cazaquistão, Quirguistão, Rússia e Tajiquistão. O afastamento armênio acompanha a perda de confiança na Rússia como garante de segurança após a ofensiva azerbaijana de 2023 em Nagorno-Karabakh. Não confundir com a União Econômica Eurasiática, bloco econômico de composição parecida.",
+      "hints": [
+        "Todos os seus membros são ex-repúblicas soviéticas.",
+        "É uma aliança de defesa coletiva, não um bloco econômico."
+      ],
+      "primary_concept_id": "organization:csto",
+      "secondary_concept_ids": [
+        "concept:aliancas-militares",
+        "conflict:nagorno-karabakh"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia",
+        "region:europa"
+      ],
+      "entity_ids": [
+        "organization:csto",
+        "country:ARM",
+        "country:RUS",
+        "organization:eaeu"
+      ],
+      "sources": [
+        {
+          "title": "Armenia's Membership In Russian-Led Defense Bloc 'Frozen'",
+          "organization": "Azatutyun (RFE/RL, serviço armênio)",
+          "url": "https://www.azatutyun.am/a/32832284.html",
+          "published": "2024-02-23",
+          "accessed": "2026-11-30",
+          "supports": "Declaração de congelamento à France 24 e justificativa (2021 e 2022)"
+        },
+        {
+          "title": "CSTO Strips Armenia of Voting Rights",
+          "organization": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/11/11/csto-strips-armenia-of-voting-rights-a94231",
+          "published": "2026-11-11",
+          "accessed": "2026-11-30",
+          "supports": "Suspensão do direito de voto em 11/11/2026 por falta de pagamento; filiação mantida"
+        },
+        {
+          "title": "Collective Security Treaty Organization — site oficial",
+          "organization": "OTSC",
+          "url": "https://en.odkb-csto.org/",
+          "accessed": "2026-11-30",
+          "supports": "Lista de Estados-membros"
+        }
+      ],
+      "reference_date": "2026-11-11",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Declaração de fevereiro de 2024 conferida na Azatutyun (RFE/RL). Situação de novembro de 2026 conferida no Moscow Times (11/11/2026). Membros conferidos no site oficial da OTSC. Revisar se a Armênia formalizar a saída."
+    },
+    {
+      "id": "q-geopol-0005",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Ordene, do Mar Cáspio ao Mediterrâneo, os países atravessados pelo oleoduto de cerca de 1.768 km, concluído em 2005, que leva petróleo do campo Azeri–Chirag–Gunashli até um terminal na costa mediterrânea.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:AZE",
+        "country:GEO",
+        "country:TUR"
+      ],
+      "map": null,
+      "explanation": "O oleoduto Baku–Tbilisi–Ceyhan (BTC) percorre cerca de 443 km no Azerbaijão, 249 km na Geórgia e 1.076 km na Turquia até o terminal de Ceyhan. Foi a primeira rota alternativa para levar o petróleo do Cáspio aos mercados ocidentais e ofereceu à Geórgia uma alternativa à dependência energética da Rússia. O traçado evita tanto a Rússia quanto a Armênia, então em conflito com o Azerbaijão.",
+      "context": "O eixo Azerbaijão–Geórgia–Turquia é também a espinha do Corredor do Meio (Rota Transcaspiana), que liga a China à Europa atravessando o Cáspio e o Mar Negro sem passar pela Rússia.",
+      "hints": [
+        "O ponto de partida fica perto da capital do primeiro país, às margens do Cáspio.",
+        "O país intermediário é atravessado pelo trecho mais curto, de cerca de 250 km."
+      ],
+      "primary_concept_id": "concept:oleoduto-btc",
+      "secondary_concept_ids": [
+        "concept:dependencia-energetica",
+        "corridor:middle-corridor"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia",
+        "region:europa",
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "country:AZE",
+        "country:GEO",
+        "country:TUR",
+        "city:ceyhan",
+        "sea:caspian-sea",
+        "resource:crude-oil",
+        "corridor:middle-corridor"
+      ],
+      "sources": [
+        {
+          "title": "Baku–Tbilisi–Ceyhan",
+          "organization": "Georgian Oil and Gas Corporation",
+          "url": "https://www.gogc.ge/en/project/baku-tbilisi-ceyhan/28",
+          "accessed": "2026-11-30",
+          "supports": "Trajeto Azerbaijão (443 km), Geórgia (249 km), Turquia (1.076 km); total 1.768 km; campo Azeri–Chirag–Gunashli a Ceyhan"
+        },
+        {
+          "title": "BTC pipeline and cross-border energy projects working for energy security",
+          "organization": "Banco Europeu para Reconstrução e Desenvolvimento (BERD)",
+          "url": "https://www.ebrd.com/home/news-and-events/news/2016/btc-pipeline-and-crossborder-energy-projects-working-for-energy-security.html",
+          "published": "2016",
+          "accessed": "2026-11-30",
+          "supports": "Conclusão em 2005; primeira rota alternativa do petróleo do Cáspio a mercados ocidentais; alternativa georgiana ao suprimento russo"
+        },
+        {
+          "title": "Middle Corridor Through Central Asia, Caucasus Can Boost Trade, Connectivity, and Supply Chain Resilience",
+          "organization": "Banco Mundial",
+          "url": "https://www.worldbank.org/en/news/press-release/2023/11/27/middle-corridor-through-central-asia-caucasus-can-boost-trade-connectivity-and-supply-chain-resilience",
+          "published": "2023-11-27",
+          "accessed": "2026-11-30",
+          "supports": "Corredor do Meio via Cazaquistão, Azerbaijão e Geórgia, cruzando Cáspio e Mar Negro"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Trajeto e extensões conferidos na página da Georgian Oil and Gas Corporation; data de conclusão e papel estratégico conferidos no BERD. A informação de que o traçado evita Rússia e Armênia decorre do próprio trajeto. Corredor do Meio conferido no Banco Mundial."
+    },
+    {
+      "id": "q-geopol-0006",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Os curdos, um dos maiores povos sem Estado próprio, formam minorias numerosas em quatro Estados do Oriente Médio cujas fronteiras dividem a região historicamente chamada de Curdistão. Quais são esses quatro Estados?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:TUR",
+        "country:IRQ",
+        "country:IRN",
+        "country:SYR"
+      ],
+      "map": null,
+      "explanation": "O povoamento curdo concentra-se na Turquia, no Iraque, no Irã e na Síria; na Turquia, os curdos somam cerca de 20% da população. O Tratado de Sèvres (1920) chegou a cogitar um Estado curdo autônomo, mas o Tratado de Lausanne (1923), que o substituiu, não previu território curdo. No Iraque, a Região do Curdistão tem autogoverno; seu referendo de independência de 2017 teve ampla vitória do “sim”, mas Bagdá o rejeitou.",
+      "context": "Há comunidades curdas menores também no Cáucaso (inclusive na Armênia) e numa grande diáspora na Europa. Em 2025, o PKK, que travou cerca de quatro décadas de insurgência contra o Estado turco, anunciou sua dissolução e o abandono das armas.",
+      "hints": [
+        "Um deles é membro da OTAN, outro é uma república islâmica e dois são países árabes.",
+        "Cerca de metade dos curdos vive no mais populoso dos quatro."
+      ],
+      "primary_concept_id": "ethnic_group:kurds",
+      "secondary_concept_ids": [
+        "concept:povos-sem-estado",
+        "concept:curdistao"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "ethnic_group:kurds",
+        "country:TUR",
+        "country:IRQ",
+        "country:IRN",
+        "country:SYR"
+      ],
+      "sources": [
+        {
+          "title": "The Kurds' Long Struggle With Statelessness",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/timeline/kurds-long-struggle-statelessness",
+          "accessed": "2026-11-30",
+          "supports": "Minorias numerosas no Irã, Iraque, Síria e Turquia; ~20% da população turca; Sèvres e Lausanne; referendo de 2017; dissolução anunciada do PKK em 2025"
+        },
+        {
+          "title": "Who are the Kurds?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2019/10/15/who-are-the-kurds",
+          "published": "2019-10-15",
+          "accessed": "2026-11-30",
+          "supports": "Região montanhosa entre Turquia, Iraque, Síria, Irã e Armênia; cerca de metade vive na Turquia"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "CFR cita explicitamente os quatro Estados com minorias curdas numerosas. A Al Jazeera inclui a Armênia na área de povoamento; por isso o enunciado restringe a 'minorias numerosas' em 'quatro Estados do Oriente Médio', e a Armênia é mencionada apenas no contexto."
+    },
+    {
+      "id": "q-geopol-0007",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em novembro de 2026, quais países compõem a Aliança dos Estados do Sahel (AES), formada por governos militares e cuja saída conjunta da CEDEAO se tornou efetiva em 29 de janeiro de 2025?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:MLI",
+        "country:BFA",
+        "country:NER"
+      ],
+      "map": null,
+      "explanation": "Mali, Burkina Faso e Níger, governados por juntas militares, criaram a AES em setembro de 2023 e anunciaram em janeiro de 2024 a saída conjunta da CEDEAO, efetivada um ano depois. A CEDEAO manteve medidas transitórias — reconhecimento de passaportes, regras comerciais e livre circulação de cidadãos — até que se definam os termos da relação futura.",
+      "context": "Os três países não têm litoral e enfrentam insurgências jihadistas. Análise do SWP (novembro de 2026) descreve a AES como um regionalismo voltado a reforçar a segurança dos próprios regimes, com poucos resultados concretos três anos após sua criação.",
+      "hints": [
+        "Os três são países sem saída para o mar da faixa saheliana.",
+        "Todos são governados por juntas que chegaram ao poder por golpes militares."
+      ],
+      "primary_concept_id": "organization:aes",
+      "secondary_concept_ids": [
+        "organization:ecowas",
+        "geopolitical_region:sahel",
+        "concept:integracao-regional"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:africa"
+      ],
+      "entity_ids": [
+        "organization:aes",
+        "organization:ecowas",
+        "country:MLI",
+        "country:BFA",
+        "country:NER",
+        "geopolitical_region:sahel"
+      ],
+      "sources": [
+        {
+          "title": "Burkina Faso, Mali and Niger's Withdrawal from ECOWAS is now a reality",
+          "organization": "Comissão da CEDEAO",
+          "url": "https://www.ecowas.int/burkina-faso-mali-and-nigers-withdrawal-from-ecowas-is-now-a-reality/",
+          "published": "2025-01-30",
+          "accessed": "2026-11-30",
+          "supports": "Retirada efetiva em 29/01/2025 e medidas transitórias"
+        },
+        {
+          "title": "Reinforcing Regime Security and Authoritarian Rule: Regionalism in the Sahel (Megatrends Spotlight 90)",
+          "organization": "Stiftung Wissenschaft und Politik (SWP)",
+          "url": "https://www.swp-berlin.org/publikation/mta-spotlight-90-regionalism-in-the-sahel",
+          "published": "2026-11-18",
+          "accessed": "2026-11-30",
+          "supports": "Membros em novembro de 2026 (Burkina Faso, Mali, Níger), fundação em setembro de 2023, anúncio da saída em janeiro de 2024"
+        }
+      ],
+      "reference_date": "2026-11-18",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Data efetiva da saída conferida no comunicado oficial da CEDEAO. Composição da AES em novembro de 2026 conferida na análise do SWP de 18/11/2026; busca adicional não encontrou adesão de novos membros. Revisar se houver ampliação."
+    },
+    {
+      "id": "q-geopol-0008",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual organização regional da África Oriental, com secretariado em Djibuti, sucedeu em 1996 um organismo criado em 1986 para enfrentar as secas recorrentes e hoje atua também em processos de paz no Sudão do Sul, na Somália e no Sudão?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "organization"
+      ],
+      "correct_entity_ids": [
+        "organization:igad"
+      ],
+      "map": null,
+      "explanation": "A IGAD sucedeu a IGADD (Autoridade Intergovernamental para a Seca e o Desenvolvimento), criada em 1986 após secas e desastres naturais recorrentes. Com a reformulação de 1996, o mandato passou a abranger cooperação regional, paz e segurança, e seus órgãos atuam em processos de paz no Sudão do Sul, na Somália e no Sudão. Reúne países do Chifre da África, do vale do Nilo e da região dos Grandes Lagos, como Djibuti, Etiópia, Quênia, Somália, Sudão, Sudão do Sul e Uganda.",
+      "context": "Não confundir com a Comunidade da África Oriental (EAC), bloco de integração econômica sediado em Arusha, nem com a União Africana, sediada em Adis Abeba.",
+      "hints": [
+        "Seu secretariado fica no mesmo país que abriga bases militares dos EUA, da China e da França.",
+        "Sua sigla em inglês tem quatro letras e termina com o D de Development."
+      ],
+      "primary_concept_id": "organization:igad",
+      "secondary_concept_ids": [
+        "concept:integracao-regional",
+        "concept:mediacao-de-conflitos"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:africa"
+      ],
+      "entity_ids": [
+        "organization:igad",
+        "country:DJI",
+        "country:ETH",
+        "country:KEN",
+        "country:SOM",
+        "country:SDN",
+        "country:SSD",
+        "country:UGA",
+        "organization:eac",
+        "organization:african-union"
+      ],
+      "sources": [
+        {
+          "title": "About IGAD",
+          "organization": "IGAD",
+          "url": "https://igad.int/about/",
+          "accessed": "2026-11-30",
+          "supports": "Secretariado em Djibuti; IGADD (1986) e IGAD (1996); mandato; atuação em processos de paz no Sudão do Sul, Somália e Sudão; Estados da região"
+        },
+        {
+          "title": "EAC Partner States",
+          "organization": "East African Community",
+          "url": "https://www.eac.int/eac-partner-states",
+          "accessed": "2026-11-30",
+          "supports": "Sede da EAC em Arusha"
+        },
+        {
+          "title": "Member States — Country Profiles",
+          "organization": "União Africana",
+          "url": "https://au.int/en/member_states/countryprofiles2",
+          "accessed": "2026-11-30",
+          "supports": "Sede da UA em Adis Abeba"
+        }
+      ],
+      "reference_date": "2026-11-30",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Histórico, sede e mandato conferidos na página institucional da IGAD. A lista de membros foi apresentada como exemplos ('como'), porque a página institucional traz menções divergentes sobre a Eritreia; não se afirma número de membros."
+    },
+    {
+      "id": "q-geopol-0009",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual pequeno país às margens do estreito de Bab-el-Mandeb abriga a única base militar permanente dos EUA no continente africano e a primeira base militar da China no exterior, além de instalações da França, do Japão e da Itália?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:DJI"
+      ],
+      "map": null,
+      "explanation": "Djibuti concentra bases dos EUA (Camp Lemonnier), da China, da França, do Japão e da Itália — densidade sem paralelo para um país tão pequeno. A proximidade do Bab-el-Mandeb, por onde passa cerca de 12% do comércio marítimo mundial, e o papel de porta de saída da Etiópia — cerca de 90% do comércio exterior etíope usa a ferrovia até Djibuti — fazem da geografia seu principal ativo. A instalação chinesa, que Pequim descreve como “instalação de apoio”, foi negociada em 2015 e é considerada sua primeira base militar no exterior.",
+      "context": "Os aluguéis pagos pelas potências estrangeiras são uma fonte relevante de receita para o Estado djibutiano.",
+      "hints": [
+        "Fica no Chifre da África, entre a Eritreia e a Somália.",
+        "É a antiga Somália Francesa, que se tornou independente em 1977."
+      ],
+      "primary_concept_id": "concept:bases-militares-no-exterior",
+      "secondary_concept_ids": [
+        "strait:bab-el-mandeb",
+        "concept:gargalos-maritimos"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:africa"
+      ],
+      "entity_ids": [
+        "country:DJI",
+        "strait:bab-el-mandeb",
+        "country:USA",
+        "country:CHN",
+        "country:FRA",
+        "country:JPN",
+        "country:ITA",
+        "country:ETH"
+      ],
+      "sources": [
+        {
+          "title": "'Our geography is our oil': Why Djibouti hosts many foreign military bases",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/8/our-geography-is-our-oil-why-djibouti-hosts-many-foreign-military-bases",
+          "published": "2026-04-08",
+          "accessed": "2026-11-30",
+          "supports": "Bases de EUA, China, França, Japão e Itália; Camp Lemonnier como única base permanente dos EUA no continente; ~12% do comércio marítimo pelo Bab-el-Mandeb; ~90% do comércio etíope via Djibuti; aluguéis"
+        },
+        {
+          "title": "China's first overseas military base in Djibouti likely to be a taste of things to come",
+          "organization": "Lowy Institute — The Interpreter",
+          "url": "https://www.lowyinstitute.org/the-interpreter/china-s-first-overseas-military-base-djibouti-likely-be-taste-things-come",
+          "published": "2015-12-02",
+          "accessed": "2026-11-30",
+          "supports": "Base de Djibuti como primeira base militar chinesa no exterior; denominação oficial de 'instalações de apoio'; negociações confirmadas em 2015"
+        }
+      ],
+      "reference_date": "2026-04-08",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Lista de bases e dados econômicos conferidos na Al Jazeera (08/04/2026). Caráter de 'primeira base no exterior' da China conferido no Lowy Institute (2015). A independência de 1977 citada na dica é dado histórico consolidado e não sustenta a resposta."
+    },
+    {
+      "id": "q-geopol-0010",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual país, sem litoral desde a independência da Eritreia em 1993, assinou em 1º de janeiro de 2024 um memorando de entendimento com a autoproclamada Somalilândia que previa o arrendamento de cerca de 20 km de costa para uma base naval?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:ETH"
+      ],
+      "map": null,
+      "explanation": "O memorando previa acesso etíope ao mar em troca, segundo o líder somalilandês, do futuro reconhecimento da independência da região. A Somália, que considera a Somalilândia parte de seu território, chamou o acordo de ilegítimo; a crise arrefeceu com a Declaração de Ancara, mediada pela Turquia em dezembro de 2024, que reafirmou a integridade territorial somali e previu negociar um acesso etíope ao mar “sob a autoridade soberana” da Somália. Enquanto isso, a Etiópia continua dependendo sobretudo do porto de Djibuti.",
+      "context": "O GeoTraverse segue a posição oficial do Brasil e conta a Somalilândia como parte da Somália. Em 26 de dezembro de 2025, Israel tornou-se o primeiro país a reconhecer formalmente a Somalilândia; a Somália chamou a decisão de ataque à sua soberania.",
+      "hints": [
+        "É o país sem saída para o mar mais populoso do mundo.",
+        "Sua capital sedia a União Africana."
+      ],
+      "primary_concept_id": "concept:acesso-ao-mar",
+      "secondary_concept_ids": [
+        "concept:paises-sem-litoral",
+        "concept:reconhecimento-internacional"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:africa"
+      ],
+      "entity_ids": [
+        "country:ETH",
+        "country:SOM",
+        "country:ERI",
+        "country:DJI",
+        "country:TUR",
+        "country:ISR"
+      ],
+      "sources": [
+        {
+          "title": "Ethiopia and Somali region sign a deal giving Ethiopia access to the sea, leaders say",
+          "organization": "PBS NewsHour / Associated Press",
+          "url": "https://www.pbs.org/newshour/politics/ethiopia-and-somali-region-sign-a-deal-giving-ethiopia-access-to-the-sea-leaders-say",
+          "published": "2024-01-01",
+          "accessed": "2026-11-30",
+          "supports": "Assinatura do memorando; 20 km de costa para base naval; promessa de reconhecimento citada pelo líder somalilandês; perda do litoral em 1993; dependência de Djibuti; rejeição somali"
+        },
+        {
+          "title": "Ethiopia and Somalia sign landmark Turkish-brokered deal",
+          "organization": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2024/12/12/ethiopia-and-somalia-sign-landmark-turkish-brokered-deal/",
+          "published": "2024-12-12",
+          "accessed": "2026-11-30",
+          "supports": "Declaração de Ancara: integridade territorial somali e acesso etíope sob autoridade soberana da Somália"
+        },
+        {
+          "title": "Israel becomes first country to recognise Somaliland",
+          "organization": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2025/12/26/israel-becomes-first-country-to-recognise-somaliland",
+          "published": "2025-12-26",
+          "accessed": "2026-11-30",
+          "supports": "Reconhecimento israelense e reação somali"
+        }
+      ],
+      "reference_date": "2026-11-30",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Termos do memorando conferidos na reportagem da AP (PBS); Declaração de Ancara conferida no The National; reconhecimento israelense conferido na Al Jazeera. O enunciado distingue a Somalilândia como entidade autoproclamada, sem reconhecimento do Brasil. A dica 1 (país sem litoral mais populoso) é dado demográfico consolidado; a dica 2 confere com au.int."
+    },
+    {
+      "id": "q-geopol-0011",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual estreito, entre a Península Arábica e o Chifre da África, liga o Mar Vermelho ao Golfo de Áden e viu o fluxo de petróleo cair de 9,3 milhões de barris por dia (2023) para 4,2 milhões (1º semestre de 2025) após os ataques houthis a navios iniciados em novembro de 2023?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "strait"
+      ],
+      "correct_entity_ids": [
+        "strait:bab-el-mandeb"
+      ],
+      "map": null,
+      "explanation": "O Bab-el-Mandeb é o gargalo sul do eixo Mar Vermelho–Canal de Suez, principal rota marítima entre a Ásia e a Europa. Os ataques do movimento houthi do Iêmen levaram parte dos navios a contornar a África pelo Cabo da Boa Esperança, e os embarques de gás natural liquefeito pelo estreito ficaram próximos de zero em 2024 e no início de 2025. No ponto mais estreito, a passagem tem cerca de 30 km.",
+      "context": "A importância do estreito explica a concentração de bases estrangeiras em Djibuti, na margem africana.",
+      "hints": [
+        "Seu nome em árabe costuma ser traduzido como “Porta das Lágrimas”.",
+        "O Iêmen fica na margem asiática; Djibuti e Eritreia, na africana."
+      ],
+      "primary_concept_id": "strait:bab-el-mandeb",
+      "secondary_concept_ids": [
+        "concept:gargalos-maritimos",
+        "conflict:red-sea-shipping-attacks"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:oriente-medio",
+        "region:africa"
+      ],
+      "entity_ids": [
+        "strait:bab-el-mandeb",
+        "sea:red-sea",
+        "gulf:gulf-of-aden",
+        "country:YEM",
+        "country:DJI",
+        "country:ERI",
+        "conflict:red-sea-shipping-attacks",
+        "resource:crude-oil"
+      ],
+      "sources": [
+        {
+          "title": "World Oil Transit Chokepoints",
+          "organization": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+          "published": "2026-03-03",
+          "accessed": "2026-11-30",
+          "supports": "Localização entre o Chifre da África e o Oriente Médio; 9,3 → 4,2 milhões b/d; ataques desde novembro de 2023; desvio pelo Cabo; LNG próximo de zero"
+        },
+        {
+          "title": "'Our geography is our oil': Why Djibouti hosts many foreign military bases",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/8/our-geography-is-our-oil-why-djibouti-hosts-many-foreign-military-bases",
+          "published": "2026-04-08",
+          "accessed": "2026-11-30",
+          "supports": "Largura de cerca de 30 km no ponto mais estreito"
+        }
+      ],
+      "reference_date": "2026-03-03",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Fluxos e cronologia conferidos na página da EIA (atualizada em 03/03/2026); largura conferida na Al Jazeera (abr./2026). O enunciado fixa os números com seus períodos de referência."
+    },
+    {
+      "id": "q-geopol-0012",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual estreito, entre o Irã e a península de Musandam (Omã), escoou em 2024 cerca de 20 milhões de barris de petróleo por dia — perto de um quinto do consumo mundial de líquidos de petróleo?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "strait"
+      ],
+      "correct_entity_ids": [
+        "strait:strait-of-hormuz"
+      ],
+      "map": null,
+      "explanation": "Ormuz liga o Golfo Pérsico ao Golfo de Omã e ao Mar Arábico e é o gargalo energético mais importante do mundo: segundo a EIA, por ele passaram cerca de 20% do consumo mundial de líquidos de petróleo e um quarto do petróleo comercializado por via marítima em 2024–2025. Arábia Saudita e Emirados Árabes Unidos têm oleodutos que permitem desviar parte das exportações, mas a capacidade ociosa desses dutos é pequena diante do volume que cruza o estreito.",
+      "context": "Em 2026, depois dos ataques dos EUA e de Israel ao Irã em 28 de fevereiro, a Guarda Revolucionária anunciou o fechamento do estreito (2 de março), e o tráfego caiu cerca de 95% em relação ao pré-guerra entre julho e agosto. Em novembro de 2026, a navegação havia se recuperado parcialmente, mas seguia abaixo do normal, sob bloqueio americano aos portos iranianos e incidentes com navios.",
+      "hints": [
+        "Dá acesso ao golfo que banha Kuwait, Catar, Bahrein e o sul do Iraque.",
+        "Tem o nome de uma ilha iraniana próxima."
+      ],
+      "primary_concept_id": "strait:strait-of-hormuz",
+      "secondary_concept_ids": [
+        "concept:gargalos-maritimos",
+        "concept:dependencia-energetica"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "strait:strait-of-hormuz",
+        "gulf:persian-gulf",
+        "gulf:gulf-of-oman",
+        "country:IRN",
+        "country:OMN",
+        "component:OMN#1",
+        "resource:crude-oil"
+      ],
+      "sources": [
+        {
+          "title": "World Oil Transit Chokepoints",
+          "organization": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+          "published": "2026-03-03",
+          "accessed": "2026-11-30",
+          "supports": "Localização entre Omã e Irã; ~20% do consumo mundial e um quarto do petróleo marítimo"
+        },
+        {
+          "title": "Amid regional conflict, the Strait of Hormuz remains critical oil chokepoint",
+          "organization": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=65504",
+          "published": "2025-06-16",
+          "accessed": "2026-11-30",
+          "supports": "20 milhões b/d em 2024; capacidade ociosa de desvio de ~2,6 milhões b/d"
+        },
+        {
+          "title": "How a 95 percent drop in Hormuz traffic changed global shipping",
+          "organization": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/8/27/how-a-95-percent-drop-in-hormuz-traffic-changed-global-shipping",
+          "published": "2026-08-27",
+          "accessed": "2026-11-30",
+          "supports": "Ataques de 28/02/2026, anúncio de fechamento em 02/03, queda de ~95% e bloqueio americano"
+        },
+        {
+          "title": "Strait of Hormuz Brief: 19 November, 2026",
+          "organization": "Lloyd's List Intelligence",
+          "url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-19-november-2026",
+          "published": "2026-11-19",
+          "accessed": "2026-11-30",
+          "supports": "Recuperação parcial do tráfego em outubro de 2026, ainda sob conflito e bloqueio"
+        }
+      ],
+      "reference_date": "2026-11-19",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Dados estruturais (2024–2025) conferidos em duas páginas da EIA. Situação de 2026 conferida na Al Jazeera (27/08/2026) e no Lloyd's List Intelligence (19/11/2026). O enunciado usa apenas o dado de 2024; a situação corrente fica no contexto, datada. Revisar o contexto com frequência enquanto durar o conflito."
+    },
+    {
+      "id": "q-geopol-0013",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Entre os membros do Conselho de Cooperação do Golfo cujos principais terminais de exportação de petróleo ficam dentro do Golfo Pérsico, quais dois dispõem de oleodutos operacionais capazes de levar petróleo bruto a portos situados além do Estreito de Ormuz, segundo a EIA?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:SAU",
+        "country:ARE"
+      ],
+      "map": null,
+      "explanation": "A Arábia Saudita opera o oleoduto Leste–Oeste, de Abqaiq a Yanbu, no Mar Vermelho, com capacidade de 5 milhões de barris por dia (temporariamente ampliada para 7 milhões em 2019). Os Emirados Árabes Unidos têm um oleoduto de 1,8 milhão de barris por dia até o terminal de Fujairah, no Golfo de Omã. A EIA estima em cerca de 2,6 milhões de barris por dia a capacidade ociosa desses dutos para desviar petróleo numa crise — pouco diante dos cerca de 20 milhões que cruzam Ormuz.",
+      "context": "Fora do CCG, o Irã inaugurou em 2021 o oleoduto Goreh–Jask, até o Golfo de Omã, mas com capacidade efetiva de cerca de 300 mil barris por dia e embarques interrompidos depois de setembro de 2024. Durante a crise de Ormuz de 2026, a rede de dutos saudita e os portos do Mar Vermelho permitiram ao reino manter parte de seus embarques.",
+      "hints": [
+        "Um deles exporta pelo Mar Vermelho.",
+        "O outro leva o petróleo até um emirado voltado para o Golfo de Omã."
+      ],
+      "primary_concept_id": "concept:rotas-de-desvio-de-ormuz",
+      "secondary_concept_ids": [
+        "strait:strait-of-hormuz",
+        "concept:dependencia-energetica",
+        "concept:gargalos-maritimos"
+      ],
+      "difficulty": 4,
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "country:SAU",
+        "country:ARE",
+        "city:yanbu",
+        "city:fujairah",
+        "strait:strait-of-hormuz",
+        "organization:gcc",
+        "country:IRN",
+        "resource:crude-oil"
+      ],
+      "sources": [
+        {
+          "title": "Amid regional conflict, the Strait of Hormuz remains critical oil chokepoint",
+          "organization": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=65504",
+          "published": "2025-06-16",
+          "accessed": "2026-11-30",
+          "supports": "Oleodutos saudita (Abqaiq–Yanbu, 5 → 7 milhões b/d) e emiradense (1,8 milhão b/d até Fujairah); 2,6 milhões b/d de capacidade ociosa; oleoduto iraniano Goreh–Jask"
+        },
+        {
+          "title": "World Oil Transit Chokepoints",
+          "organization": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+          "published": "2026-03-03",
+          "accessed": "2026-11-30",
+          "supports": "Dutos saudita e emiradense como rotas de desvio; capacidade efetiva de ~0,3 milhão b/d do Goreh–Jask"
+        },
+        {
+          "title": "The Charter (Primary Law)",
+          "organization": "Secretariado-Geral do CCG",
+          "url": "https://gcc-sg.org/en/AboutUs/Pages/PrimaryLaw.aspx",
+          "accessed": "2026-11-30",
+          "supports": "Membros do CCG"
+        },
+        {
+          "title": "How a 95 percent drop in Hormuz traffic changed global shipping",
+          "organization": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/8/27/how-a-95-percent-drop-in-hormuz-traffic-changed-global-shipping",
+          "published": "2026-08-27",
+          "accessed": "2026-11-30",
+          "supports": "Dutos e portos sauditas no Mar Vermelho durante a crise de 2026"
+        }
+      ],
+      "reference_date": "2026-03-03",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Rotas de desvio conferidas em duas publicações da EIA (jun./2025 e mar./2026); membros do CCG conferidos na Carta. O critério 'terminais dentro do Golfo Pérsico' exclui Omã, que já exporta pelo Golfo de Omã; Iraque e Irã não são membros do CCG."
+    },
+    {
+      "id": "q-geopol-0014",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual estreito, que controla a navegação para o porto israelense de Eilat, teve seu fechamento anunciado por Nasser em 22 de maio de 1967, um dos passos da escalada que levou à Guerra dos Seis Dias?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "strait"
+      ],
+      "correct_entity_ids": [
+        "strait:strait-of-tiran"
+      ],
+      "map": null,
+      "explanation": "O Estreito de Tiran fica na entrada do Golfo de Ácaba e controla o acesso a Eilat, única saída de Israel para o Mar Vermelho. Depois da retirada da força da ONU (UNEF) do Sinai, Nasser anunciou o fechamento; os EUA haviam prometido em 1957 tratar um fechamento como ato de guerra. O fechamento foi um entre vários fatores da crise, ao lado de incursões palestinas, da venda de armas soviéticas ao Egito, de represálias israelenses contra a Síria e do deslocamento de tropas egípcias para o Sinai.",
+      "context": "As ilhas de Tiran e Sanafir, devolvidas ao Egito no quadro de Camp David, foram objeto de um acordo de 2016 pelo qual o Egito as cede à Arábia Saudita; a transferência dependia de arranjos com Israel e da saída da força multinacional de observadores, anunciada pelos EUA em 2022.",
+      "hints": [
+        "Fica próximo de Sharm el-Sheikh, na ponta sul do Sinai.",
+        "Tem o mesmo nome de uma das duas ilhas que o Egito acordou ceder à Arábia Saudita em 2016."
+      ],
+      "primary_concept_id": "strait:strait-of-tiran",
+      "secondary_concept_ids": [
+        "concept:guerra-dos-seis-dias",
+        "concept:gargalos-maritimos"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "strait:strait-of-tiran",
+        "gulf:gulf-of-aqaba",
+        "city:eilat",
+        "country:EGY",
+        "country:ISR",
+        "country:SAU",
+        "sea:red-sea"
+      ],
+      "sources": [
+        {
+          "title": "The 1967 Arab-Israeli War",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1961-1968/arab-israeli-war-1967",
+          "accessed": "2026-11-30",
+          "supports": "Anúncio de Nasser em 22/05/1967 após a retirada da UNEF; promessa de Eisenhower em 1957; demais fatores da crise"
+        },
+        {
+          "title": "Explainer: Why does Saudi Arabia want Red Sea islands of Tiran and Sanafir?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2022/7/16/explainer-why-does-saudi-arabia-want-red-sea-islands-of-tiran-and-sanafir",
+          "published": "2022-07-16",
+          "accessed": "2026-11-30",
+          "supports": "Tiran controla a navegação para Eilat, única saída israelense ao Mar Vermelho; acordo de 2016; papel de Camp David e da força multinacional; saída anunciada em 2022"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Cronologia de 1967 conferida no Office of the Historian (Departamento de Estado dos EUA), que apresenta o fechamento como um entre vários fatores; o enunciado evita tratá-lo como causa única. Geografia e acordo de 2016 conferidos na Al Jazeera (2022). O status final da transferência das ilhas não foi confirmado e fica no contexto sem afirmação de conclusão."
+    },
+    {
+      "id": "q-geopol-0015",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Por qual país passam o gasoduto (construído em 2013) e o oleoduto (concluído em 2017) que ligam a costa da Baía de Bengala à fronteira chinesa, encurtando a rota do petróleo importado pela China e reduzindo parte de sua dependência do Estreito de Malaca?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:MMR"
+      ],
+      "map": null,
+      "explanation": "Os dutos sino-mianmarenses partem do porto de Kyaukphyu e seguem até Yunnan, encurtando em milhares de quilômetros a rota que passaria por Malaca e pelo Mar do Sul da China. Analistas ressaltam que a rota é um complemento, não um substituto: a maior parte do petróleo importado pela China continua a cruzar o estreito. Para Pequim, porém, ela reduz a vulnerabilidade de depender de um único gargalo marítimo.",
+      "context": "Os dutos ficaram entrelaçados com a guerra civil mianmarense: os pagamentos chineses sustentam a junta, grupos rebeldes passaram a atacar a área do traçado e empresas de segurança lideradas por companhias chinesas foram mobilizadas para proteger o terminal de Kyaukphyu.",
+      "hints": [
+        "Faz fronteira com China, Índia, Bangladesh, Laos e Tailândia.",
+        "O terminal ocidental dos dutos é o porto de Kyaukphyu."
+      ],
+      "primary_concept_id": "concept:dependencia-de-malaca",
+      "secondary_concept_ids": [
+        "strait:strait-of-malacca",
+        "concept:dependencia-energetica",
+        "concept:corredores-logisticos"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "country:MMR",
+        "country:CHN",
+        "city:kyaukphyu",
+        "strait:strait-of-malacca",
+        "bay:bay-of-bengal",
+        "resource:crude-oil"
+      ],
+      "sources": [
+        {
+          "title": "The Pipeline That Fuels Myanmar's War",
+          "organization": "Georgetown Security Studies Review",
+          "url": "https://gssr.georgetown.edu/?p=2299",
+          "published": "2026-07-12",
+          "accessed": "2026-11-30",
+          "supports": "Gasoduto de 2013 e oleoduto de 2017 de Kyaukphyu à fronteira chinesa; redução da dependência de Malaca; ligação com a guerra civil"
+        },
+        {
+          "title": "Bengal's Waters",
+          "organization": "Carnegie Endowment for International Peace",
+          "url": "https://carnegieendowment.org/china/posts/2013/03/bengals-waters",
+          "published": "2013-03-13",
+          "accessed": "2026-11-30",
+          "supports": "Dutos de Kyaukpyu a Yunnan; rota como complemento, não alternativa a Malaca"
+        }
+      ],
+      "reference_date": "2026-07-12",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Datas e traçado conferidos no Georgetown Security Studies Review (jul./2026) e na Carnegie (2013). A ressalva de que a rota complementa, mas não substitui Malaca, vem da Carnegie. Dados de fronteiras da dica 1 são geografia consolidada."
+    },
+    {
+      "id": "q-geopol-0016",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "A China controla de fato todo o arquipélago das Paracel desde a batalha de janeiro de 1974 contra forças sul-vietnamitas. Quais outras duas partes reivindicam soberania sobre essas ilhas?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country",
+        "territory"
+      ],
+      "correct_entity_ids": [
+        "country:VNM",
+        "country:TWN"
+      ],
+      "map": null,
+      "explanation": "O Vietnã — cujas forças do Sul foram expulsas do arquipélago em 1974 — e Taiwan (República da China) reivindicam as Paracel. Nelas, o controle é exclusivamente chinês, com cerca de vinte postos: a disputa é de soberania, não de ocupação. Reivindicar não é controlar, e controlar de fato não equivale a soberania reconhecida.",
+      "context": "No Mar do Sul da China, as Paracel diferem das Spratly, onde há vários reivindicantes e postos de diferentes países. O GeoTraverse trata Taiwan como território de status internacional disputado.",
+      "hints": [
+        "Uma das partes é um Estado vizinho que travou uma guerra de fronteira com a China em 1979.",
+        "A outra baseia sua reivindicação na mesma tese histórica chinesa, mas a partir de outro governo."
+      ],
+      "primary_concept_id": "concept:reivindicacao-vs-controle",
+      "secondary_concept_ids": [
+        "archipelago:paracel-islands",
+        "conflict:south-china-sea-disputes"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "archipelago:paracel-islands",
+        "country:CHN",
+        "country:VNM",
+        "country:TWN",
+        "sea:south-china-sea",
+        "conflict:south-china-sea-disputes"
+      ],
+      "sources": [
+        {
+          "title": "Explained: What are the Paracel Islands and why are they disputed?",
+          "organization": "Radio Free Asia",
+          "url": "https://rfa.org/english/news/southchinasea/explainer-paracel-islands-vietnam-china-10032024050046.html",
+          "published": "2024-10-03",
+          "accessed": "2026-11-30",
+          "supports": "Controle chinês de todo o arquipélago desde a batalha de 19/01/1974; reivindicações do Vietnã e de Taiwan"
+        },
+        {
+          "title": "Territorial Disputes in the South China Sea — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/territorial-disputes-south-china-sea",
+          "accessed": "2026-11-30",
+          "supports": "Cerca de vinte postos chineses nas Paracel"
+        }
+      ],
+      "reference_date": "2026-11-30",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Controle e reivindicantes conferidos na Radio Free Asia (out./2024); número de postos conferido no CFR. O enunciado separa controle de facto (China) de reivindicação (Vietnã, Taiwan). Categoria 'territory' incluída porque Taiwan tem status especial no catálogo."
+    },
+    {
+      "id": "q-geopol-0017",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual país iniciou, com base no Anexo VII da Convenção das Nações Unidas sobre o Direito do Mar, a arbitragem cuja sentença de 12 de julho de 2016 concluiu que as reivindicações chinesas de “direitos históricos” dentro da “linha de nove traços” não têm base legal?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:PHL"
+      ],
+      "map": null,
+      "explanation": "As Filipinas moveram o caso contra a China, e o tribunal arbitral, com apoio da Corte Permanente de Arbitragem em Haia, decidiu em grande parte a favor de Manila. A China rejeitou a jurisdição do tribunal e não participou do processo — o que, pelo Anexo VII, não impede o julgamento. Pequim não reconhece a sentença, que segue como principal referência jurídica contra a linha de nove traços.",
+      "context": "A disputa envolve feições das Spratly e o recife de Scarborough, no Mar do Sul da China, uma das rotas marítimas mais movimentadas do mundo.",
+      "hints": [
+        "É um arquipélago do Sudeste Asiático aliado dos EUA por tratado de defesa mútua.",
+        "Suas reivindicações incluem feições das Spratly próximas à ilha de Palawan."
+      ],
+      "primary_concept_id": "concept:arbitragem-mar-do-sul-da-china-2016",
+      "secondary_concept_ids": [
+        "conflict:south-china-sea-disputes",
+        "concept:unclos"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "country:PHL",
+        "country:CHN",
+        "sea:south-china-sea",
+        "archipelago:spratly-islands",
+        "conflict:south-china-sea-disputes"
+      ],
+      "sources": [
+        {
+          "title": "Permanent Court of Arbitration Rejects China's Sovereignty Claims in South China Sea (July 12, 2016)",
+          "organization": "American Society of International Law (ASIL)",
+          "url": "https://asil.org/ilib/permanent-court-arbitration-rejects-chinas-sovereignty-claims-south-china-sea-july-12-2016/",
+          "accessed": "2026-11-30",
+          "supports": "Caso iniciado pelas Filipinas sob o Anexo VII; sentença de 12/07/2016; direitos históricos 'sem base legal'; não participação chinesa; art. 9 do Anexo VII"
+        },
+        {
+          "title": "Territorial Disputes in the South China Sea — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/territorial-disputes-south-china-sea",
+          "accessed": "2026-11-30",
+          "supports": "Decisão majoritariamente favorável às Filipinas; China não aceita a autoridade do tribunal"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Partes, base jurídica, data e conclusão conferidas no resumo da ASIL; posição chinesa conferida também no CFR. A página da CPA (pca-cpa.org) bloqueou o acesso automatizado e não foi citada."
+    },
+    {
+      "id": "q-geopol-0018",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em novembro de 2026, segundo o Ministério das Relações Exteriores da República da China (Taiwan), quais Estados da Oceania mantinham relações diplomáticas oficiais com Taipé?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:MHL",
+        "country:PLW",
+        "country:TUV"
+      ],
+      "map": null,
+      "explanation": "A lista oficial de Taipé (atualizada em 13 de novembro de 2026) tem 12 aliados diplomáticos: três na Oceania (Ilhas Marshall, Palau e Tuvalu), sete na América Latina e no Caribe, um na África (Essuatíni) e um na Europa (Santa Sé). Nauru, que já reconheceu Taipé, não figura mais entre os aliados. Como Pequim não aceita reconhecimento duplo, cada mudança de lado é ganho de um e perda do outro.",
+      "context": "Os pequenos Estados insulares do Pacífico são uma frente ativa da disputa diplomática entre Pequim e Taipé. Lista sujeita a mudanças rápidas: revisar a cada 30 dias.",
+      "hints": [
+        "Todos ficam na Micronésia ou na Polinésia.",
+        "Dois deles integraram o Território Fiduciário das Ilhas do Pacífico, administrado pelos EUA."
+      ],
+      "primary_concept_id": "concept:aliados-diplomaticos-de-taiwan",
+      "secondary_concept_ids": [
+        "concept:reconhecimento-internacional",
+        "country:TWN"
+      ],
+      "difficulty": 4,
+      "region_ids": [
+        "region:oceania",
+        "region:asia"
+      ],
+      "entity_ids": [
+        "country:TWN",
+        "country:MHL",
+        "country:PLW",
+        "country:TUV",
+        "country:NRU",
+        "country:CHN"
+      ],
+      "sources": [
+        {
+          "title": "Diplomatic Allies",
+          "organization": "Ministério das Relações Exteriores da República da China (Taiwan)",
+          "url": "https://en.mofa.gov.tw/AlliesIndex.aspx?n=1294&sms=1007",
+          "published": "2026-11-13",
+          "accessed": "2026-11-30",
+          "supports": "12 aliados; Oceania: Ilhas Marshall, Palau e Tuvalu; Nauru ausente da lista"
+        }
+      ],
+      "reference_date": "2026-11-13",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "volatile",
+      "verification_note": "Lista conferida diretamente no site do MRE de Taiwan (última atualização exibida: 13/11/2026). Pergunta volátil: o enunciado fixa a data e a fonte; revisar em 30 dias. Uma segunda fonte (factbox da Reuters, mai./2026) não pôde ser aberta e não foi citada."
+    },
+    {
+      "id": "q-geopol-0019",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "A Venezuela reivindica toda a porção do território administrado pela Guiana situada a oeste de qual rio? (Em novembro de 2026, a Corte Internacional de Justiça ainda não havia proferido sentença de mérito sobre a validade do laudo arbitral de 1899.)",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "river"
+      ],
+      "correct_entity_ids": [
+        "river:essequibo"
+      ],
+      "map": null,
+      "explanation": "A Venezuela considera nulo o laudo arbitral de 1899, que fixou a fronteira com a então Guiana Britânica, e reserva seus direitos sobre toda a zona até a margem esquerda (oeste) do rio Essequibo — a região chamada Guayana Esequiba. O Acordo de Genebra de 1966 criou um mecanismo para buscar solução, sem fixar a fronteira. Em 2018 a Guiana levou o caso à CIJ, que se declarou competente em 2020 e realizou as audiências de mérito em maio de 2026.",
+      "context": "A área é administrada pela Guiana. A CIJ indicou medidas provisórias em 1º de dezembro de 2023 e modificou-as em 1º de maio de 2025, a pedido da Guiana. A Venezuela sustenta que o Acordo de Genebra, e não a Corte, é a via legítima de solução.",
+      "hints": [
+        "É o maior rio da Guiana e deságua no Atlântico.",
+        "Dá nome à região reivindicada."
+      ],
+      "primary_concept_id": "disputed_territory:guayana-esequiba",
+      "secondary_concept_ids": [
+        "concept:reivindicacao-vs-controle",
+        "concept:disputas-territoriais-america-latina"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "river:essequibo",
+        "country:GUY",
+        "country:VEN",
+        "disputed_territory:guayana-esequiba"
+      ],
+      "sources": [
+        {
+          "title": "Arbitral Award of 3 October 1899 (Guyana v. Venezuela)",
+          "organization": "Corte Internacional de Justiça",
+          "url": "https://www.icj-cij.org/case/171",
+          "accessed": "2026-11-30",
+          "supports": "Pedido de 2018; competência (2020); medidas provisórias de 01/12/2023 e 01/05/2025; audiências de mérito de 4 a 11/05/2026; sem sentença de mérito"
+        },
+        {
+          "title": "Memorandum of the Bolivarian Republic of Venezuela — Annex I",
+          "organization": "Corte Internacional de Justiça (documento apresentado pela Venezuela)",
+          "url": "https://www.icj-cij.org/node/142409",
+          "accessed": "2026-11-30",
+          "supports": "Posição venezuelana: direitos sobre toda a zona até a margem esquerda do Essequibo; laudo de 1899 e Acordo de Genebra de 17/02/1966"
+        }
+      ],
+      "reference_date": "2026-11-30",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Estado processual conferido na página do caso na CIJ. Extensão da reivindicação conferida em documento venezuelano depositado na própria CIJ (perspectiva venezuelana), contrastado com o pedido guianense registrado na Corte. Revisar quando houver sentença de mérito."
+    },
+    {
+      "id": "q-geopol-0020",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Na Guerra do Pacífico (1879–1884), o Chile derrotou dois países aliados e anexou territórios costeiros de ambos — um deles perdeu todo o acesso ao mar. Quais eram esses dois aliados?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:BOL",
+        "country:PER"
+      ],
+      "map": null,
+      "explanation": "A Bolívia perdeu seu litoral, incluindo Antofagasta, e tornou-se um país sem saída para o mar; o Peru cedeu Tarapacá pelo Tratado de Ancón (1883), e Arica passou definitivamente ao Chile pelo Tratado de Lima (1929), quando Tacna voltou ao Peru. O desfecho sustenta até hoje a demanda boliviana por acesso soberano ao Pacífico. Em 2018, a Corte Internacional de Justiça decidiu que o Chile não tem obrigação jurídica de negociar esse acesso, observando que as partes podem seguir dialogando.",
+      "context": "A guerra teve como pano de fundo a disputa pelas jazidas de nitrato do deserto do Atacama.",
+      "hints": [
+        "Um deles tem a sede de governo mais alta do mundo.",
+        "O outro é o vizinho do Chile ao norte."
+      ],
+      "primary_concept_id": "concept:acesso-boliviano-ao-mar",
+      "secondary_concept_ids": [
+        "conflict:guerra-do-pacifico",
+        "concept:paises-sem-litoral",
+        "concept:disputas-territoriais-america-latina"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "country:CHL",
+        "country:BOL",
+        "country:PER",
+        "conflict:guerra-do-pacifico"
+      ],
+      "sources": [
+        {
+          "title": "The War of the Pacific and the Fate of South America",
+          "organization": "Origins: Current Events in Historical Perspective (Ohio State University)",
+          "url": "https://origins.osu.edu/read/war-pacific-and-fate-south-america",
+          "accessed": "2026-11-30",
+          "supports": "Chile contra Peru e Bolívia; perda do litoral boliviano (Antofagasta, região do nitrato); Tarapacá (Ancón, 1883); Arica e Tacna (Lima, 1929)"
+        },
+        {
+          "title": "Obligation to Negotiate Access to the Pacific Ocean (Bolivia v. Chile)",
+          "organization": "Corte Internacional de Justiça",
+          "url": "https://www.icj-cij.org/case/153",
+          "accessed": "2026-11-30",
+          "supports": "Sentença de 01/10/2018: Chile sem obrigação de negociar acesso soberano; diálogo pode continuar"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Beligerantes e perdas territoriais conferidos no artigo da Ohio State University (Origins); decisão de 2018 conferida na página do caso na CIJ."
+    },
+    {
+      "id": "q-geopol-0021",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Dos seis parceiros que a União Europeia agrupa como “Bálcãs Ocidentais” em sua política de alargamento, quais eram membros da OTAN em novembro de 2026?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:ALB",
+        "country:MNE",
+        "country:MKD"
+      ],
+      "map": null,
+      "explanation": "Albânia (2009), Montenegro (2017) e Macedônia do Norte (2020) aderiram à OTAN. A adesão macedônia só foi possível depois do Acordo de Prespa (2018), que encerrou a disputa de quase três décadas com a Grécia sobre o nome do país. Bósnia e Herzegovina e Sérvia não são membros; o Kosovo, cuja independência o Brasil não reconhece e que o jogo conta como parte da Sérvia, tampouco integra a aliança.",
+      "context": "A Croácia, membro da OTAN desde 2009, não entra na lista dos “Bálcãs Ocidentais” da política de alargamento porque já integra a União Europeia.",
+      "hints": [
+        "Os três aderiram entre 2009 e 2020.",
+        "Um deles mudou seu nome constitucional para destravar a adesão."
+      ],
+      "primary_concept_id": "concept:otan-nos-balcas",
+      "secondary_concept_ids": [
+        "organization:nato",
+        "geopolitical_region:western-balkans",
+        "concept:alargamento"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:ALB",
+        "country:MNE",
+        "country:MKD",
+        "country:BIH",
+        "country:SRB",
+        "territory:KOS",
+        "country:GRC",
+        "organization:nato",
+        "geopolitical_region:western-balkans"
+      ],
+      "sources": [
+        {
+          "title": "NATO member countries",
+          "organization": "OTAN",
+          "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+          "published": "2024-03-11",
+          "accessed": "2026-11-30",
+          "supports": "Albânia e Croácia (2009), Montenegro (2017), Macedônia do Norte (2020); Bósnia e Sérvia ausentes; 32 membros"
+        },
+        {
+          "title": "Growth Plan for the Western Balkans",
+          "organization": "Comissão Europeia — Enlargement and Eastern Neighbourhood",
+          "url": "https://enlargement.ec.europa.eu/enlargement-policy/growth-plan-western-balkans_en",
+          "accessed": "2026-11-30",
+          "supports": "Os seis parceiros: Albânia, Bósnia e Herzegovina, Kosovo, Montenegro, Macedônia do Norte e Sérvia"
+        },
+        {
+          "title": "The Agreement Over Macedonia's Name Is a Glimmer of Hope in Europe",
+          "organization": "German Marshall Fund of the United States",
+          "url": "https://www.gmfus.org/news/agreement-over-macedonias-name-glimmer-hope-europe",
+          "accessed": "2026-11-30",
+          "supports": "Acordo de Prespa encerrou a disputa de cerca de três décadas sobre o nome, principal obstáculo à adesão à OTAN e à UE"
+        }
+      ],
+      "reference_date": "2026-11-30",
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Membros e datas de adesão conferidos na página oficial da OTAN (atualizada em mar./2024; sem adesões posteriores identificadas). Definição dos seis parceiros conferida na Comissão Europeia. Prespa conferido no GMF. A posição sobre o Kosovo segue a política de fronteiras do jogo."
+    },
+    {
+      "id": "q-geopol-0022",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "O Vale de Fergana, um dos núcleos mais densamente povoados da Ásia Central, é dividido entre quais três países, cujas fronteiras herdadas da era soviética deixaram enclaves como Sokh e Vorukh?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:UZB",
+        "country:KGZ",
+        "country:TJK"
+      ],
+      "map": null,
+      "explanation": "Quirguistão, Tajiquistão e Uzbequistão têm, cada um, partes do vale, onde comunidades quirguizes, tajiques e uzbeques vivem lado a lado. Sokh é um enclave uzbeque e Vorukh um enclave tajique, ambos cercados por território quirguiz, o que alimentou décadas de tensões. Em março de 2025, Quirguistão e Tajiquistão assinaram um acordo que delimitou os últimos trechos contestados de sua fronteira, seguido de uma cúpula trilateral em Khujand.",
+      "context": "O vale concentra terras irrigadas e população, e o traçado soviético das repúblicas deixou estradas, canais e comunidades cortados por fronteiras internacionais.",
+      "hints": [
+        "Os três são ex-repúblicas soviéticas da Ásia Central sem saída para o mar.",
+        "O rio Syr Darya se forma no vale."
+      ],
+      "primary_concept_id": "valley:fergana-valley",
+      "secondary_concept_ids": [
+        "concept:enclaves",
+        "concept:fronteiras-sovieticas"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "valley:fergana-valley",
+        "country:UZB",
+        "country:KGZ",
+        "country:TJK"
+      ],
+      "sources": [
+        {
+          "title": "Central Asian Presidents Meet Seeking to Defuse Decades of Tensions in the Ferghana Valley",
+          "organization": "Foreign Policy Research Institute",
+          "url": "https://www.fpri.org/article/2025/04/central-asian-presidents-meet-seeking-to-defuse-decades-of-tensions-in-the-ferghana-valley/",
+          "published": "2025-04-16",
+          "accessed": "2026-11-30",
+          "supports": "Os três países têm partes do vale; Soh (uzbeque) e Vorukh (tajique) em território quirguiz; acordo de fronteira quirguiz-tajique e cúpula de Khujand (31/03/2025)"
+        },
+        {
+          "title": "The Kyrgyzstan–Tajikistan border agreement",
+          "organization": "Finnish Institute of International Affairs (FIIA)",
+          "url": "https://fiia.fi/sv/publikation/the-kyrgyzstan-tajikistan-border-agreement",
+          "published": "2025-03",
+          "accessed": "2026-11-30",
+          "supports": "Comunidades quirguizes, tajiques e uzbeques lado a lado no vale; delimitação de 2025"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Divisão do vale e enclaves conferidos no FPRI (abr./2025); acordo de 2025 conferido no FPRI e no FIIA. O contexto sobre canais e estradas é descrição geral; as fontes sustentam a resposta e a explicação."
+    },
+    {
+      "id": "q-geopol-0023",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual estreita faixa do território afegão, cujos limites foram fixados em 1895 por entendimento anglo-russo para servir de tampão entre os impérios russo e britânico, separa o Tajiquistão do Paquistão e leva o Afeganistão até a fronteira com a China?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "corridor"
+      ],
+      "correct_entity_ids": [
+        "corridor:wakhan-corridor"
+      ],
+      "map": null,
+      "explanation": "O corredor de Wakhan, na província de Badakhshan, no Pamir, foi desenhado no fim do “Grande Jogo” para que os territórios russo e britânico-indiano não se tocassem. A Comissão de Fronteira do Pamir, de 1895, demarcou a linha entre os dois impérios, com participação afegã. Por causa dele, o Tajiquistão e o Paquistão não têm fronteira comum, e o Afeganistão ganhou uma curta fronteira com a China.",
+      "context": "É um caso clássico de fronteira desenhada por potências externas para separar esferas de influência, e não por critérios locais.",
+      "hints": [
+        "Fica na cordilheira do Pamir, no nordeste do Afeganistão.",
+        "Tem o nome do vale e do povo que o habitam."
+      ],
+      "primary_concept_id": "corridor:wakhan-corridor",
+      "secondary_concept_ids": [
+        "concept:estados-tampao",
+        "concept:grande-jogo"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "corridor:wakhan-corridor",
+        "country:AFG",
+        "country:TJK",
+        "country:PAK",
+        "country:CHN"
+      ],
+      "sources": [
+        {
+          "title": "Fallout of the Great Game",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2008/1/7/fallout-of-the-great-game",
+          "published": "2008-01-07",
+          "accessed": "2026-11-30",
+          "supports": "Localização em Badakhshan, no Pamir; Tajiquistão ao norte, Paquistão ao sul, China a leste; tratado anglo-russo de 1895 como tampão"
+        },
+        {
+          "title": "The Pamir Commission (EUL MS 152)",
+          "organization": "University of Exeter Special Collections",
+          "url": "https://specialcollections.exeter.ac.uk/2025/11/21/the-pamir-commission-eul-ms-152/",
+          "published": "2025-11-21",
+          "accessed": "2026-11-30",
+          "supports": "Comissão conjunta de 1895, com delegações britânica, russa e afegã, para fixar a fronteira entre os impérios"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Geografia e origem conferidas na Al Jazeera (2008) e no acervo da Universidade de Exeter sobre a Comissão do Pamir (1895)."
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "policyVersion": "1.0.0",
+  "policyDate": "2026-11-30",
+  "description": "Política cartográfica do grafo terrestre do GeoTraverse. Toda exceção ao dataset de referência deve estar listada aqui com justificativa.",
+  "dataset": {
+    "name": "Natural Earth — Admin 0 Countries, ponto de vista do Brasil (worldview BRA)",
+    "file": "ne_10m_admin_0_countries_bra",
+    "version": "5.1.1",
+    "scale": "1:10.000.000",
+    "license": "Domínio público (Natural Earth Terms of Use)",
+    "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+  },
+  "sovereignCodeMap": {
+    "GB1": "GBR",
+    "FR1": "FRA",
+    "US1": "USA",
+    "NL1": "NLD",
+    "DN1": "DNK",
+    "FI1": "FIN",
+    "CH1": "CHN",
+    "AU1": "AUS",
+    "NZ1": "NZL",
+    "CU1": "CUB",
+    "KA1": "KAZ",
+    "IS1": "ISR"
+  },
+  "excludedUnits": {
+    "ATA": "Antártida: sem fronteiras terrestres internacionais e sem soberania reconhecida; fora do grafo (renderizada apenas como terra).",
+    "BRT": "Bir Tawil: terra não reivindicada por Egito nem Sudão; não é jurisdição selecionável. Egito e Sudão continuam vizinhos pelo restante da fronteira.",
+    "PGA": "Ilhas Spratly: recifes de soberania indeterminada, sem fronteira terrestre.",
+    "SCR": "Recife de Scarborough: soberania indeterminada, sem fronteira terrestre."
+  },
+  "unitJurisdictionOverrides": {
+    "KOS": {
+      "jurisdiction": "SRB",
+      "reason": "O dataset BRA marca o Kosovo como 'Unrecognized' (FCLASS_BR): o Brasil não reconhece sua independência. O território conta como Sérvia."
+    },
+    "PSX": {
+      "jurisdiction": "PSE",
+      "reason": "O Brasil reconhece o Estado da Palestina. Cisjordânia e Faixa de Gaza formam uma jurisdição com dois componentes descontínuos (sem ligação terrestre entre eles)."
+    },
+    "SAH": {
+      "jurisdiction": "ESH",
+      "reason": "Saara Ocidental: o dataset BRA o mantém como unidade 'Indeterminate'. Tratado como território especial transitável, sem atribuí-lo a Marrocos nem à RASD."
+    }
+  },
+  "jurisdictionStatus": {
+    "ESH": {
+      "status": "special",
+      "label": "Território não autônomo (status indeterminado)"
+    },
+    "PSE": {
+      "status": "sovereign",
+      "label": "Estado reconhecido pelo Brasil"
+    },
+    "TWN": {
+      "status": "special",
+      "label": "Status internacional disputado (ilha; sem fronteiras terrestres)"
+    }
+  },
+  "internalLinks": [
+    {
+      "id": "tur-bosporus",
+      "jurisdiction": "TUR",
+      "points": [
+        [
+          26.56,
+          41.68
+        ],
+        [
+          32.85,
+          39.93
+        ]
+      ],
+      "label": "Estreitos turcos (Bósforo e Dardanelos)",
+      "reason": "Regra do jogo definida pelo usuário: quando um mesmo país ocupa os dois lados de uma divisa continental estreita, a travessia interna é permitida. Não altera a regra geral que proíbe ligações marítimas entre países."
+    },
+    {
+      "id": "egy-suez",
+      "jurisdiction": "EGY",
+      "points": [
+        [
+          31.24,
+          30.04
+        ],
+        [
+          33.8,
+          29.5
+        ]
+      ],
+      "label": "Canal de Suez (Sinai–África)",
+      "reason": "Mesma regra: o Egito ocupa os dois lados. Aplicada somente se o dataset separar o Sinai do restante do país."
+    },
+    {
+      "id": "can-saint-lawrence",
+      "jurisdiction": "CAN",
+      "points": [
+        [
+          -71.2,
+          46.9
+        ],
+        [
+          -71.1,
+          46.6
+        ]
+      ],
+      "label": "Rio São Lourenço (Quebec)",
+      "reason": "O dataset recorta o curso do Rio São Lourenço como água, separando a margem sul (sul de Quebec, Novo Brunswick, Nova Escócia) do restante do Canadá. Um rio interno não interrompe a contiguidade territorial; não é ligação marítima."
+    }
+  ],
+  "rules": [
+    "Custo = número de mudanças de jurisdição (arestas internacionais), não quilômetros.",
+    "Fronteira transitável = trecho de limite compartilhado com comprimento positivo no dataset. Contatos em um único ponto não geram aresta.",
+    "Limites internacionais em rios e lagos contam como fronteira terrestre (o limite é contínuo).",
+    "Ligações marítimas, ferries, pontes e túneis sobre o mar entre países não existem no modo padrão.",
+    "O grafo usa componentes territoriais conectados: exclaves, enclaves e territórios ultramarinos não se comunicam com o território principal, salvo pelas ligações internas listadas acima.",
+    "Dependências (ex.: Gibraltar, Groenlândia, Hong Kong) pertencem à jurisdição soberana indicada pelo dataset BRA."
+  ],
+  "jurisdictionIdRemap": {
+    "SDS": "SSD"
+  },
+  "manualEdges": [
+    {
+      "a": "ZMB",
+      "b": "BWA",
+      "km": 0.15,
+      "label": "Kazungula (Rio Zambeze)",
+      "reason": "Fronteira fluvial curtíssima (cerca de 150 m entre duas tríplices fronteiras, segundo a NASA Earth Observatory) que o dataset em escala 1:10m representa como um ponto. Incluída como fronteira, pois é um trecho de limite e não um ponto único; a ponte binacional de Kazungula foi inaugurada em maio de 2021 (SADC).",
+      "sources": [
+        {
+          "title": "Double Tripoint in Southern Africa",
+          "organization": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/double-tripoint-in-southern-africa-85867",
+          "accessed": "2026-11-30"
+        },
+        {
+          "title": "US$259m Kazungula Bridge and One Stop Border Post commissioned",
+          "organization": "SADC",
+          "url": "https://www.sadc.int/latest-news/us259m-kazungula-bridge-and-one-stop-border-post-commissioned-paving-way-enhanced-sadc",
+          "accessed": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "gapFills": [
+    {
+      "id": "golan",
+      "sourceUnit": "ISR",
+      "point": [
+        35.73,
+        33.0
+      ],
+      "assignTo": "SYR",
+      "label": "Colinas de Golã",
+      "reason": "O dataset BRA retira as Colinas de Golã de Israel mas não as atribui a ninguém (vazio no mapa). O jogo as conta como território sírio sob ocupação israelense desde 1967, coerente com a Resolução 497 (1981) do Conselho de Segurança da ONU, que declarou nula a anexação de 1981. Efeito: Israel e Síria são vizinhos."
+    },
+    {
+      "id": "abyei",
+      "sourceUnit": "SDN",
+      "point": [
+        28.41,
+        9.77
+      ],
+      "assignTo": null,
+      "label": "Área de Abyei",
+      "reason": "Status final pendente entre Sudão e Sudão do Sul; o dataset BRA não a atribui. Renderizada como zona sem jurisdição, não transitável. Sudão e Sudão do Sul continuam vizinhos pelo restante da fronteira."
+    },
+    {
+      "id": "spi",
+      "sourceUnit": "SPI",
+      "point": [
+        -73.32,
+        -49.51
+      ],
+      "assignTo": null,
+      "label": "Campo de Gelo Patagônico Sul (trecho não demarcado)",
+      "reason": "Trecho de limite Argentina–Chile pendente de demarcação; sem atribuição no dataset BRA. Zona sem jurisdição, não transitável; Argentina e Chile continuam vizinhos."
+    }
+  ],
+  "policySources": {
+    "palestina": "data/content/sets/policy-facts.json#fact:bra-reconhece-palestina",
+    "kosovo": "data/content/sets/policy-facts.json#fact:bra-nao-reconhece-kosovo"
+  }
+}

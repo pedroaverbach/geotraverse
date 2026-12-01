@@ -1,0 +1,20 @@
+{
+  "_doc": "Macrorregiões do jogo (filtro e estatísticas). Derivadas da classificação M49 da ONU presente no Natural Earth, com ajustes explícitos: Irã e Egito também entram em Oriente Médio; Rússia entra em Europa e Ásia.",
+  "macroRegions": [
+    { "id": "region:europa", "label": "Europa", "regionUN": ["Europe"], "add": [], "remove": [] },
+    { "id": "region:africa", "label": "África", "regionUN": ["Africa"], "add": [], "remove": [] },
+    { "id": "region:oriente-medio", "label": "Oriente Médio e Cáucaso", "subregion": ["Western Asia"], "add": ["IRN", "EGY"], "remove": [] },
+    { "id": "region:asia", "label": "Ásia", "regionUN": ["Asia"], "add": ["RUS"], "remove": ["@Western Asia"] },
+    { "id": "region:americas", "label": "Américas", "regionUN": ["Americas"], "add": [], "remove": [] },
+    { "id": "region:oceania", "label": "Oceania", "regionUN": ["Oceania"], "add": [], "remove": [] }
+  ],
+  "subregionLabels": {
+    "Western Europe": "Europa Ocidental", "Eastern Europe": "Europa Oriental", "Northern Europe": "Norte da Europa",
+    "Southern Europe": "Sul da Europa", "Western Asia": "Ásia Ocidental", "Central Asia": "Ásia Central",
+    "Southern Asia": "Sul da Ásia", "Eastern Asia": "Ásia Oriental", "South-Eastern Asia": "Sudeste Asiático",
+    "Northern Africa": "Norte da África", "Western Africa": "África Ocidental", "Middle Africa": "África Central",
+    "Eastern Africa": "África Oriental", "Southern Africa": "África Austral", "South America": "América do Sul",
+    "Central America": "América Central", "Northern America": "América do Norte (EUA e Canadá)", "Caribbean": "Caribe",
+    "Melanesia": "Melanésia", "Micronesia": "Micronésia", "Polynesia": "Polinésia", "Australia and New Zealand": "Austrália e Nova Zelândia"
+  }
+}

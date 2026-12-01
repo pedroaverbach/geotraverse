@@ -1,0 +1,1102 @@
+{
+  "entities": [
+    {
+      "id": "strait:strait-of-hormuz",
+      "type": "strait",
+      "name": "Estreito de Ormuz",
+      "aliases": [
+        "Strait of Hormuz",
+        "Ormuz",
+        "Hormuz",
+        "Estreito de Hormuz",
+        "Tangeh-ye Hormoz"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "description": "Estreito entre o Irã e a península de Musandam (Omã) que liga o Golfo Pérsico ao Golfo de Omã e ao Mar Arábico; principal gargalo mundial do petróleo transportado por mar.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          56.45,
+          26.57
+        ],
+        "precision": "ponto aproximado no eixo do estreito (±25 km); sem geometria de área no Natural Earth"
+      },
+      "sources": [
+        {
+          "title": "World Oil Transit Chokepoints",
+          "organization": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+          "published": "2026-03-03",
+          "accessed": "2026-11-30",
+          "supports": "Localização entre Omã e Irã, ligação Golfo Pérsico–Golfo de Omã, fluxos de petróleo"
+        }
+      ]
+    },
+    {
+      "id": "strait:strait-of-tiran",
+      "type": "strait",
+      "name": "Estreito de Tiran",
+      "aliases": [
+        "Strait of Tiran",
+        "Straits of Tiran",
+        "Estreitos de Tiran",
+        "Madiq Tiran"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "description": "Passagem entre a ponta sul da península do Sinai e a ilha de Tiran, na entrada do Golfo de Ácaba; controla a navegação para o porto israelense de Eilat.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          34.46,
+          27.97
+        ],
+        "precision": "ponto aproximado (±10 km), entre Sharm el-Sheikh e a ilha de Tiran"
+      },
+      "sources": [
+        {
+          "title": "The 1967 Arab-Israeli War",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1961-1968/arab-israeli-war-1967",
+          "accessed": "2026-11-30",
+          "supports": "Anúncio de Nasser, em 22/05/1967, do fechamento dos Estreitos de Tiran"
+        },
+        {
+          "title": "Explainer: Why does Saudi Arabia want Red Sea islands of Tiran and Sanafir?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2022/7/16/explainer-why-does-saudi-arabia-want-red-sea-islands-of-tiran-and-sanafir",
+          "published": "2022-07-16",
+          "accessed": "2026-11-30",
+          "supports": "Tiran controla a passagem marítima para Eilat, única saída israelense ao Mar Vermelho"
+        }
+      ]
+    },
+    {
+      "id": "corridor:lachin-corridor",
+      "type": "corridor",
+      "name": "Corredor de Lachin",
+      "aliases": [
+        "Lachin corridor",
+        "Corredor de Laçın",
+        "Berdzor"
+      ],
+      "region_ids": [
+        "region:oriente-medio",
+        "region:asia"
+      ],
+      "valid_from": "2020",
+      "valid_to": "2023",
+      "description": "Estrada que, pelo cessar-fogo de novembro de 2020, ligava a Armênia a Nagorno-Karabakh sob monitoramento de forças de paz russas; bloqueada a partir de dezembro de 2022.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          46.55,
+          39.64
+        ],
+        "precision": "ponto aproximado (cidade de Lachin/Berdzor)"
+      },
+      "sources": [
+        {
+          "title": "Nagorno-Karabakh Conflict — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/nagorno-karabakh-conflict",
+          "published": "2026-09-01",
+          "accessed": "2026-11-30",
+          "supports": "Corredor criado pelo acordo de 2020, monitorado por forças russas, bloqueado desde dezembro de 2022"
+        },
+        {
+          "title": "Application of the International Convention on the Elimination of All Forms of Racial Discrimination (Armenia v. Azerbaijan)",
+          "organization": "Corte Internacional de Justiça",
+          "url": "https://www.icj-cij.org/case/180",
+          "accessed": "2026-11-30",
+          "supports": "Ordem de 22/02/2023 sobre a circulação desimpedida pelo Corredor de Lachin"
+        }
+      ]
+    },
+    {
+      "id": "corridor:wakhan-corridor",
+      "type": "corridor",
+      "name": "Corredor de Wakhan",
+      "aliases": [
+        "Wakhan Corridor",
+        "Wakhan",
+        "Corredor do Vakhan"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "1895",
+      "description": "Faixa estreita do nordeste do Afeganistão, no Pamir, entre o Tajiquistão e o Paquistão, que leva o país até a fronteira com a China; criada como tampão no fim do 'Grande Jogo'.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          72.5,
+          37.0
+        ],
+        "precision": "ponto aproximado (centro do corredor)"
+      },
+      "sources": [
+        {
+          "title": "Fallout of the Great Game",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2008/1/7/fallout-of-the-great-game",
+          "published": "2008-01-07",
+          "accessed": "2026-11-30",
+          "supports": "Localização em Badakhshan, entre Tajiquistão, Paquistão e China; tratado anglo-russo de 1895"
+        },
+        {
+          "title": "The Pamir Commission (EUL MS 152)",
+          "organization": "University of Exeter Special Collections",
+          "url": "https://specialcollections.exeter.ac.uk/2025/11/21/the-pamir-commission-eul-ms-152/",
+          "published": "2025-11-21",
+          "accessed": "2026-11-30",
+          "supports": "Comissão de fronteira do Pamir de 1895 entre os impérios britânico e russo"
+        }
+      ]
+    },
+    {
+      "id": "corridor:tripp-syunik",
+      "type": "corridor",
+      "name": "Rota Trump para a Paz e a Prosperidade Internacional (TRIPP)",
+      "aliases": [
+        "TRIPP",
+        "Corredor de Zangezur",
+        "Zangezur corridor",
+        "Trump Route for International Peace and Prosperity"
+      ],
+      "region_ids": [
+        "region:oriente-medio",
+        "region:asia"
+      ],
+      "valid_from": "2025",
+      "description": "Rota de trânsito prevista no acordo rubricado em Washington em agosto de 2025, pelo sul da Armênia, entre o Azerbaijão continental e Naquichevão; o traçado também é chamado de 'corredor de Zangezur'.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          46.2,
+          39.1
+        ],
+        "precision": "ponto aproximado (sul da Armênia); traçado não definido"
+      },
+      "sources": [
+        {
+          "title": "Nagorno-Karabakh Conflict — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/nagorno-karabakh-conflict",
+          "published": "2026-09-01",
+          "accessed": "2026-11-30",
+          "supports": "TRIPP como corredor de trânsito pelo sul da Armênia; corredor de Zangezur ligando o Azerbaijão continental a Naquichevão através de ~43 km de território armênio"
+        }
+      ]
+    },
+    {
+      "id": "corridor:suwalki-gap",
+      "type": "corridor",
+      "name": "Corredor de Suwałki",
+      "aliases": [
+        "Suwałki Gap",
+        "Suwalki Gap",
+        "Brecha de Suwałki",
+        "Passagem de Suwałki"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "description": "Trecho de cerca de 65 km (em linha reta) da fronteira entre Polônia e Lituânia, entre o exclave russo de Kaliningrado e Belarus; considerado ponto vulnerável do flanco leste da OTAN.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          23.25,
+          54.2
+        ],
+        "precision": "ponto aproximado (fronteira polono-lituana)"
+      },
+      "sources": [
+        {
+          "title": "What is the Suwalki Gap and is it NATO's weak point?",
+          "organization": "RTÉ News",
+          "url": "https://www.rte.ie/news/analysis-and-comment/2025/0921/1534438-suwalki-gap-nato-russia",
+          "published": "2025-09-21",
+          "accessed": "2026-11-30",
+          "supports": "Faixa entre Polônia e Lituânia, entre Kaliningrado e Belarus, ~65 km em linha reta"
+        }
+      ]
+    },
+    {
+      "id": "corridor:siliguri-corridor",
+      "type": "corridor",
+      "name": "Corredor de Siliguri",
+      "aliases": [
+        "Siliguri Corridor",
+        "Pescoço de Galinha",
+        "Chicken's Neck"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "description": "Faixa de cerca de 22 km de largura no norte de Bengala Ocidental que liga o nordeste da Índia ao restante do país.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          88.4,
+          26.7
+        ],
+        "precision": "ponto aproximado (região de Siliguri)"
+      },
+      "sources": [
+        {
+          "title": "Slender is the Corridor (Journal of Defence Studies, vol. 17, n. 1)",
+          "organization": "Manohar Parrikar Institute for Defence Studies and Analyses (IDSA)",
+          "url": "https://idsa.in/system/files/jds/11_17-1-2023-VS-Ranade.pdf",
+          "published": "2023-01",
+          "accessed": "2026-11-30",
+          "supports": "Corredor de 22 km na parte mais estreita, única ligação terrestre entre a Índia e sua região Nordeste"
+        }
+      ]
+    },
+    {
+      "id": "corridor:lobito-corridor",
+      "type": "corridor",
+      "name": "Corredor do Lobito",
+      "aliases": [
+        "Lobito Corridor",
+        "Corredor de Lobito"
+      ],
+      "region_ids": [
+        "region:africa"
+      ],
+      "valid_from": "2023",
+      "description": "Eixo ferroviário e logístico que liga o porto angolano do Lobito à província de Katanga (RD Congo) e ao Cinturão do Cobre da Zâmbia, com apoio da UE e dos EUA.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          13.55,
+          -12.35
+        ],
+        "precision": "terminal atlântico (porto do Lobito)"
+      },
+      "sources": [
+        {
+          "title": "Lobito Corridor: connecting Democratic Republic of Congo and Zambia to global markets via Angola",
+          "organization": "Comissão Europeia — International Partnerships (Global Gateway)",
+          "url": "https://international-partnerships.ec.europa.eu/policies/global-gateway/lobito-corridor-connecting-democratic-republic-congo-and-zambia-global-markets-angola_en",
+          "accessed": "2026-11-30",
+          "supports": "Liga o porto do Lobito a Katanga e ao Cinturão do Cobre; MoU com UE, EUA, Itália, os três países, BAD e AFC"
+        }
+      ]
+    },
+    {
+      "id": "corridor:middle-corridor",
+      "type": "corridor",
+      "name": "Corredor do Meio (Rota Internacional de Transporte Transcaspiana)",
+      "aliases": [
+        "Middle Corridor",
+        "TITR",
+        "Trans-Caspian International Transport Route",
+        "Rota Transcaspiana"
+      ],
+      "region_ids": [
+        "region:asia",
+        "region:europa"
+      ],
+      "description": "Rota multimodal ferroviária e marítima entre a China e a Europa via Ásia Central, Mar Cáspio, Cáucaso e Mar Negro, com eixo em Cazaquistão, Azerbaijão e Geórgia.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          50.5,
+          41.0
+        ],
+        "precision": "ponto representativo (travessia do Mar Cáspio)"
+      },
+      "sources": [
+        {
+          "title": "Middle Corridor Through Central Asia, Caucasus Can Boost Trade, Connectivity, and Supply Chain Resilience",
+          "organization": "Banco Mundial",
+          "url": "https://www.worldbank.org/en/news/press-release/2023/11/27/middle-corridor-through-central-asia-caucasus-can-boost-trade-connectivity-and-supply-chain-resilience",
+          "published": "2023-11-27",
+          "accessed": "2026-11-30",
+          "supports": "Definição da rota, países focais e travessias do Cáspio e do Mar Negro"
+        }
+      ]
+    },
+    {
+      "id": "corridor:instc",
+      "type": "corridor",
+      "name": "Corredor Internacional de Transporte Norte–Sul (INSTC)",
+      "aliases": [
+        "INSTC",
+        "International North–South Transport Corridor",
+        "Corredor Norte-Sul"
+      ],
+      "region_ids": [
+        "region:asia",
+        "region:oriente-medio",
+        "region:europa"
+      ],
+      "valid_from": "2000",
+      "description": "Rede multimodal de cerca de 7.200 km concebida por Índia, Irã e Rússia em setembro de 2000 para ligar o subcontinente indiano à Rússia através do Irã.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          51.4,
+          35.7
+        ],
+        "precision": "ponto representativo (trecho iraniano)"
+      },
+      "sources": [
+        {
+          "title": "Slow, not steady: Assessing the status of India-Eurasia connectivity projects",
+          "organization": "Observer Research Foundation",
+          "url": "https://www.orfonline.org/research/slow-not-steady-assessing-the-status-of-india-eurasia-connectivity-projects",
+          "published": "2023-02-03",
+          "accessed": "2026-11-30",
+          "supports": "Acordo de 2000 entre Irã, Rússia e Índia; extensão de 7.200 km"
+        }
+      ]
+    },
+    {
+      "id": "organization:csto",
+      "type": "organization",
+      "name": "Organização do Tratado de Segurança Coletiva (OTSC)",
+      "aliases": [
+        "OTSC",
+        "CSTO",
+        "Collective Security Treaty Organization",
+        "ODKB"
+      ],
+      "region_ids": [
+        "region:europa",
+        "region:asia"
+      ],
+      "description": "Aliança militar liderada pela Rússia que reúne Armênia, Belarus, Cazaquistão, Quirguistão, Rússia e Tajiquistão.",
+      "sources": [
+        {
+          "title": "Collective Security Treaty Organization — site oficial",
+          "organization": "OTSC",
+          "url": "https://en.odkb-csto.org/",
+          "accessed": "2026-11-30",
+          "supports": "Estados-membros"
+        },
+        {
+          "title": "CSTO Strips Armenia of Voting Rights",
+          "organization": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/11/11/csto-strips-armenia-of-voting-rights-a94231",
+          "published": "2026-11-11",
+          "accessed": "2026-11-30",
+          "supports": "Suspensão do direito de voto armênio; filiação mantida"
+        }
+      ]
+    },
+    {
+      "id": "organization:igad",
+      "type": "organization",
+      "name": "Autoridade Intergovernamental para o Desenvolvimento (IGAD)",
+      "aliases": [
+        "IGAD",
+        "Intergovernmental Authority on Development",
+        "IGADD"
+      ],
+      "region_ids": [
+        "region:africa"
+      ],
+      "valid_from": "1996",
+      "description": "Organização regional da África Oriental, com secretariado em Djibuti, sucessora (1996) da IGADD, criada em 1986 para enfrentar secas e desastres naturais.",
+      "sources": [
+        {
+          "title": "About IGAD",
+          "organization": "IGAD",
+          "url": "https://igad.int/about/",
+          "accessed": "2026-11-30",
+          "supports": "Sede em Djibuti, IGADD (1986) e IGAD (1996), mandato e Estados-membros"
+        }
+      ]
+    },
+    {
+      "id": "organization:ecowas",
+      "type": "organization",
+      "name": "Comunidade Econômica dos Estados da África Ocidental (CEDEAO)",
+      "aliases": [
+        "CEDEAO",
+        "ECOWAS",
+        "CEDEAO/ECOWAS"
+      ],
+      "region_ids": [
+        "region:africa"
+      ],
+      "description": "Bloco regional da África Ocidental; Mali, Burkina Faso e Níger deixaram a organização em 29 de janeiro de 2025.",
+      "sources": [
+        {
+          "title": "Burkina Faso, Mali and Niger's Withdrawal from ECOWAS is now a reality",
+          "organization": "Comissão da CEDEAO",
+          "url": "https://www.ecowas.int/burkina-faso-mali-and-nigers-withdrawal-from-ecowas-is-now-a-reality/",
+          "published": "2025-01-30",
+          "accessed": "2026-11-30",
+          "supports": "Retirada efetiva em 29/01/2025 e medidas transitórias"
+        }
+      ]
+    },
+    {
+      "id": "organization:aes",
+      "type": "organization",
+      "name": "Aliança dos Estados do Sahel (AES)",
+      "aliases": [
+        "AES",
+        "Alliance des États du Sahel",
+        "Alliance of Sahel States",
+        "Confederação dos Estados do Sahel"
+      ],
+      "region_ids": [
+        "region:africa"
+      ],
+      "valid_from": "2023",
+      "description": "Aliança formada em setembro de 2023 por Mali, Burkina Faso e Níger, governados por juntas militares.",
+      "sources": [
+        {
+          "title": "Reinforcing Regime Security and Authoritarian Rule: Regionalism in the Sahel (Megatrends Spotlight 90)",
+          "organization": "Stiftung Wissenschaft und Politik (SWP)",
+          "url": "https://www.swp-berlin.org/publikation/mta-spotlight-90-regionalism-in-the-sahel",
+          "published": "2026-11-18",
+          "accessed": "2026-11-30",
+          "supports": "Membros (Burkina Faso, Mali, Níger), fundação em setembro de 2023"
+        }
+      ]
+    },
+    {
+      "id": "organization:african-union",
+      "type": "organization",
+      "name": "União Africana",
+      "aliases": [
+        "UA",
+        "African Union",
+        "AU",
+        "Union africaine"
+      ],
+      "region_ids": [
+        "region:africa"
+      ],
+      "description": "Organização continental de 55 Estados-membros, com sede em Adis Abeba.",
+      "sources": [
+        {
+          "title": "Member States — Country Profiles",
+          "organization": "União Africana",
+          "url": "https://au.int/en/member_states/countryprofiles2",
+          "accessed": "2026-11-30",
+          "supports": "55 Estados-membros; sede em Adis Abeba"
+        }
+      ]
+    },
+    {
+      "id": "organization:nato",
+      "type": "organization",
+      "name": "Organização do Tratado do Atlântico Norte (OTAN)",
+      "aliases": [
+        "OTAN",
+        "NATO",
+        "Aliança Atlântica"
+      ],
+      "region_ids": [
+        "region:europa",
+        "region:americas"
+      ],
+      "valid_from": "1949",
+      "description": "Aliança político-militar transatlântica criada em 1949, com 32 países-membros.",
+      "sources": [
+        {
+          "title": "NATO member countries",
+          "organization": "OTAN",
+          "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+          "published": "2024-03-11",
+          "accessed": "2026-11-30",
+          "supports": "Lista de membros e anos de adesão"
+        }
+      ]
+    },
+    {
+      "id": "organization:sco",
+      "type": "organization",
+      "name": "Organização para Cooperação de Xangai (OCX)",
+      "aliases": [
+        "OCX",
+        "SCO",
+        "Shanghai Cooperation Organisation",
+        "Organização de Cooperação de Xangai"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "2001",
+      "description": "Organização eurasiática de segurança e cooperação cuja Carta data de 15 de junho de 2001.",
+      "sources": [
+        {
+          "title": "Shanghai Cooperation Organisation — site oficial",
+          "organization": "Secretariado da OCX",
+          "url": "https://eng.sectsco.org/",
+          "accessed": "2026-11-30",
+          "supports": "Carta da OCX de 15/06/2001"
+        }
+      ]
+    },
+    {
+      "id": "organization:eaeu",
+      "type": "organization",
+      "name": "União Econômica Eurasiática",
+      "aliases": [
+        "UEE",
+        "EAEU",
+        "Eurasian Economic Union",
+        "EAEC"
+      ],
+      "region_ids": [
+        "region:europa",
+        "region:asia"
+      ],
+      "valid_from": "2014",
+      "description": "Bloco de integração econômica criado pelo tratado de 29 de maio de 2014, com Armênia, Belarus, Cazaquistão, Quirguistão e Rússia.",
+      "sources": [
+        {
+          "title": "Eurasian Economic Commission — site oficial",
+          "organization": "Comissão Econômica Eurasiática",
+          "url": "https://eec.eaeunion.org/en/",
+          "accessed": "2026-11-30",
+          "supports": "Estados-membros e data do tratado"
+        }
+      ]
+    },
+    {
+      "id": "organization:gcc",
+      "type": "organization",
+      "name": "Conselho de Cooperação do Golfo (CCG)",
+      "aliases": [
+        "CCG",
+        "GCC",
+        "Gulf Cooperation Council",
+        "Conselho de Cooperação dos Estados Árabes do Golfo"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "1981",
+      "description": "Organização de Arábia Saudita, Bahrein, Catar, Emirados Árabes Unidos, Kuwait e Omã, com sede em Riade.",
+      "sources": [
+        {
+          "title": "The Charter (Primary Law)",
+          "organization": "Secretariado-Geral do CCG",
+          "url": "https://gcc-sg.org/en/AboutUs/Pages/PrimaryLaw.aspx",
+          "accessed": "2026-11-30",
+          "supports": "Seis Estados-membros (art. 5) e sede em Riade (art. 2)"
+        }
+      ]
+    },
+    {
+      "id": "organization:asean",
+      "type": "organization",
+      "name": "Associação de Nações do Sudeste Asiático (ASEAN)",
+      "aliases": [
+        "ASEAN",
+        "Association of Southeast Asian Nations",
+        "ANSEA"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "1967",
+      "description": "Bloco regional do Sudeste Asiático fundado em 1967; o Timor-Leste tornou-se seu 11º membro em outubro de 2025.",
+      "sources": [
+        {
+          "title": "'Dream realised': East Timor becomes ASEAN's 11th member",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/10/26/dream-realised-east-timor-becomes-aseans-11th-member",
+          "published": "2025-10-26",
+          "accessed": "2026-11-30",
+          "supports": "Fundação em 1967; admissão do Timor-Leste"
+        }
+      ]
+    },
+    {
+      "id": "organization:eac",
+      "type": "organization",
+      "name": "Comunidade da África Oriental (EAC)",
+      "aliases": [
+        "EAC",
+        "East African Community",
+        "CAO"
+      ],
+      "region_ids": [
+        "region:africa"
+      ],
+      "description": "Bloco de integração regional da África Oriental, com sede em Arusha (Tanzânia).",
+      "sources": [
+        {
+          "title": "EAC Partner States",
+          "organization": "East African Community",
+          "url": "https://www.eac.int/eac-partner-states",
+          "accessed": "2026-11-30",
+          "supports": "Oito Estados parceiros e sede em Arusha"
+        }
+      ]
+    },
+    {
+      "id": "city:kyaukphyu",
+      "type": "city",
+      "name": "Kyaukphyu",
+      "aliases": [
+        "Kyaukpyu",
+        "Kyauk Phyu"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "description": "Porto da costa de Mianmar na Baía de Bengala, terminal ocidental dos dutos de gás e petróleo para a China.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          93.55,
+          19.43
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "Bengal's Waters",
+          "organization": "Carnegie Endowment for International Peace",
+          "url": "https://carnegieendowment.org/china/posts/2013/03/bengals-waters",
+          "published": "2013-03-13",
+          "accessed": "2026-11-30",
+          "supports": "Gasoduto e oleoduto de Kyaukpyu a Yunnan"
+        },
+        {
+          "title": "The Pipeline That Fuels Myanmar's War",
+          "organization": "Georgetown Security Studies Review",
+          "url": "https://gssr.georgetown.edu/?p=2299",
+          "published": "2026-07-12",
+          "accessed": "2026-11-30",
+          "supports": "Kyaukphyu como cidade portuária de origem dos dutos"
+        }
+      ]
+    },
+    {
+      "id": "city:ceyhan",
+      "type": "city",
+      "name": "Ceyhan",
+      "aliases": [
+        "Terminal de Ceyhan",
+        "Haydar Aliyev Terminal"
+      ],
+      "region_ids": [
+        "region:oriente-medio",
+        "region:europa"
+      ],
+      "description": "Cidade e terminal petrolífero no sudeste da Turquia, na costa mediterrânea, ponto final do oleoduto BTC.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          35.82,
+          37.03
+        ],
+        "precision": "ponto aproximado (cidade; o terminal marítimo fica na costa próxima)"
+      },
+      "sources": [
+        {
+          "title": "Baku–Tbilisi–Ceyhan",
+          "organization": "Georgian Oil and Gas Corporation",
+          "url": "https://www.gogc.ge/en/project/baku-tbilisi-ceyhan/28",
+          "accessed": "2026-11-30",
+          "supports": "Ceyhan como porto mediterrâneo de destino do BTC"
+        }
+      ]
+    },
+    {
+      "id": "city:yanbu",
+      "type": "city",
+      "name": "Yanbu",
+      "aliases": [
+        "Yanbu al-Bahr",
+        "Yenbo"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "description": "Porto saudita no Mar Vermelho, terminal do oleoduto Leste–Oeste que permite contornar o Estreito de Ormuz.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          38.06,
+          24.09
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "Amid regional conflict, the Strait of Hormuz remains critical oil chokepoint",
+          "organization": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=65504",
+          "published": "2025-06-16",
+          "accessed": "2026-11-30",
+          "supports": "Oleoduto Leste–Oeste de Abqaiq a Yanbu"
+        }
+      ]
+    },
+    {
+      "id": "city:fujairah",
+      "type": "city",
+      "name": "Fujairah",
+      "aliases": [
+        "Fujeira",
+        "Al Fujairah"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "description": "Emirado e porto dos Emirados Árabes Unidos no Golfo de Omã, terminal do oleoduto que contorna o Estreito de Ormuz.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          56.33,
+          25.12
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "Amid regional conflict, the Strait of Hormuz remains critical oil chokepoint",
+          "organization": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=65504",
+          "published": "2025-06-16",
+          "accessed": "2026-11-30",
+          "supports": "Oleoduto emiradense de 1,8 milhão b/d até Fujairah"
+        }
+      ]
+    },
+    {
+      "id": "city:eilat",
+      "type": "city",
+      "name": "Eilat",
+      "aliases": [
+        "Elat",
+        "Eilath"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "description": "Porto israelense no extremo norte do Golfo de Ácaba, única saída de Israel para o Mar Vermelho.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          34.95,
+          29.56
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "Explainer: Why does Saudi Arabia want Red Sea islands of Tiran and Sanafir?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2022/7/16/explainer-why-does-saudi-arabia-want-red-sea-islands-of-tiran-and-sanafir",
+          "published": "2022-07-16",
+          "accessed": "2026-11-30",
+          "supports": "Eilat como único acesso israelense ao Mar Vermelho"
+        }
+      ]
+    },
+    {
+      "id": "conflict:nagorno-karabakh",
+      "type": "conflict",
+      "name": "Conflito de Nagorno-Karabakh",
+      "aliases": [
+        "Guerra de Nagorno-Karabakh",
+        "Conflito do Alto Karabakh",
+        "Artsakh",
+        "Karabakh"
+      ],
+      "region_ids": [
+        "region:oriente-medio",
+        "region:asia"
+      ],
+      "valid_from": "1988",
+      "valid_to": "2023",
+      "description": "Conflito entre Armênia e Azerbaijão pela região de Nagorno-Karabakh, com guerras em 1988–1994 e 2020, encerrado pela ofensiva azerbaijana de setembro de 2023.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          46.75,
+          39.82
+        ],
+        "precision": "ponto aproximado (Stepanakert/Khankendi)"
+      },
+      "sources": [
+        {
+          "title": "Nagorno-Karabakh Conflict — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/nagorno-karabakh-conflict",
+          "published": "2026-09-01",
+          "accessed": "2026-11-30",
+          "supports": "Primeira guerra 1988–1994, guerra de 2020, ofensiva de 19/09/2023"
+        }
+      ]
+    },
+    {
+      "id": "conflict:red-sea-shipping-attacks",
+      "type": "conflict",
+      "name": "Ataques houthis à navegação no Mar Vermelho",
+      "aliases": [
+        "Crise do Mar Vermelho",
+        "Red Sea crisis",
+        "Houthi attacks on shipping"
+      ],
+      "region_ids": [
+        "region:oriente-medio",
+        "region:africa"
+      ],
+      "valid_from": "2023",
+      "description": "Campanha de ataques do movimento houthi do Iêmen contra navios mercantes no Mar Vermelho e no Golfo de Áden, iniciada em novembro de 2023.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          43.3,
+          13.5
+        ],
+        "precision": "ponto representativo (sul do Mar Vermelho)"
+      },
+      "sources": [
+        {
+          "title": "World Oil Transit Chokepoints",
+          "organization": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+          "published": "2026-03-03",
+          "accessed": "2026-11-30",
+          "supports": "Ataques iniciados em novembro de 2023 e desvio de navios pelo Cabo da Boa Esperança"
+        }
+      ]
+    },
+    {
+      "id": "conflict:south-china-sea-disputes",
+      "type": "conflict",
+      "name": "Disputas territoriais no Mar do Sul da China",
+      "aliases": [
+        "South China Sea disputes",
+        "Disputas do Mar da China Meridional"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "description": "Reivindicações sobrepostas da China, de Taiwan e de vários Estados do Sudeste Asiático sobre ilhas, recifes e águas do Mar do Sul da China.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          114.0,
+          12.0
+        ],
+        "precision": "ponto representativo (centro do mar)"
+      },
+      "sources": [
+        {
+          "title": "Territorial Disputes in the South China Sea — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/territorial-disputes-south-china-sea",
+          "accessed": "2026-11-30",
+          "supports": "Reivindicantes, postos chineses nas Paracel e Spratly, arbitragem de 2016"
+        }
+      ]
+    },
+    {
+      "id": "ethnic_group:kurds",
+      "type": "ethnic_group",
+      "name": "Curdos",
+      "aliases": [
+        "Kurds",
+        "Povo curdo",
+        "Kurdish people"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "description": "Povo do Oriente Médio, um dos maiores sem Estado próprio, com minorias numerosas na Turquia, no Iraque, no Irã e na Síria.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          43.5,
+          37.0
+        ],
+        "precision": "centro aproximado da área de povoamento"
+      },
+      "sources": [
+        {
+          "title": "The Kurds' Long Struggle With Statelessness",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/timeline/kurds-long-struggle-statelessness",
+          "accessed": "2026-11-30",
+          "supports": "Minorias numerosas no Irã, Iraque, Síria e Turquia"
+        },
+        {
+          "title": "Who are the Kurds?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2019/10/15/who-are-the-kurds",
+          "published": "2019-10-15",
+          "accessed": "2026-11-30",
+          "supports": "Região montanhosa entre Turquia, Iraque, Síria, Irã e Armênia; ~25 milhões"
+        }
+      ]
+    },
+    {
+      "id": "disputed_territory:guayana-esequiba",
+      "type": "disputed_territory",
+      "name": "Guayana Esequiba",
+      "aliases": [
+        "Região do Essequibo",
+        "Essequibo",
+        "Esequibo",
+        "Território em reclamação"
+      ],
+      "region_ids": [
+        "region:americas"
+      ],
+      "description": "Área a oeste do rio Essequibo, administrada pela Guiana e reivindicada pela Venezuela; objeto de processo na Corte Internacional de Justiça desde 2018.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          -59.5,
+          6.0
+        ],
+        "precision": "ponto representativo (oeste da Guiana)"
+      },
+      "sources": [
+        {
+          "title": "Arbitral Award of 3 October 1899 (Guyana v. Venezuela)",
+          "organization": "Corte Internacional de Justiça",
+          "url": "https://www.icj-cij.org/case/171",
+          "accessed": "2026-11-30",
+          "supports": "Processo iniciado em 2018; audiências de mérito em maio de 2026"
+        },
+        {
+          "title": "Memorandum of the Bolivarian Republic of Venezuela — Annex I",
+          "organization": "Corte Internacional de Justiça",
+          "url": "https://www.icj-cij.org/node/142409",
+          "accessed": "2026-11-30",
+          "supports": "Venezuela reserva direitos sobre toda a zona até a margem esquerda do rio Essequibo"
+        }
+      ]
+    },
+    {
+      "id": "geopolitical_region:western-balkans",
+      "type": "geopolitical_region",
+      "name": "Bálcãs Ocidentais",
+      "aliases": [
+        "Balcãs Ocidentais",
+        "Western Balkans"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "description": "Agrupamento usado pela União Europeia em sua política de alargamento para Albânia, Bósnia e Herzegovina, Kosovo, Montenegro, Macedônia do Norte e Sérvia.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          20.0,
+          42.8
+        ],
+        "precision": "ponto representativo"
+      },
+      "sources": [
+        {
+          "title": "Growth Plan for the Western Balkans",
+          "organization": "Comissão Europeia — Enlargement and Eastern Neighbourhood",
+          "url": "https://enlargement.ec.europa.eu/enlargement-policy/growth-plan-western-balkans_en",
+          "accessed": "2026-11-30",
+          "supports": "Seis parceiros dos Bálcãs Ocidentais"
+        }
+      ]
+    },
+    {
+      "id": "geopolitical_region:sahel",
+      "type": "geopolitical_region",
+      "name": "Sahel",
+      "aliases": [
+        "Sael",
+        "Sahel africano"
+      ],
+      "region_ids": [
+        "region:africa"
+      ],
+      "description": "Faixa semiárida ao sul do Saara; no debate geopolítico recente, refere-se sobretudo a Mali, Burkina Faso e Níger.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          0.0,
+          15.0
+        ],
+        "precision": "ponto representativo"
+      },
+      "sources": [
+        {
+          "title": "Reinforcing Regime Security and Authoritarian Rule: Regionalism in the Sahel (Megatrends Spotlight 90)",
+          "organization": "Stiftung Wissenschaft und Politik (SWP)",
+          "url": "https://www.swp-berlin.org/publikation/mta-spotlight-90-regionalism-in-the-sahel",
+          "published": "2026-11-18",
+          "accessed": "2026-11-30",
+          "supports": "Regionalismo dos Estados do Sahel (Mali, Burkina Faso, Níger)"
+        }
+      ]
+    },
+    {
+      "id": "geopolitical_region:south-caucasus",
+      "type": "geopolitical_region",
+      "name": "Cáucaso do Sul",
+      "aliases": [
+        "Transcaucásia",
+        "South Caucasus",
+        "Cáucaso Meridional"
+      ],
+      "region_ids": [
+        "region:asia",
+        "region:europa",
+        "region:oriente-medio"
+      ],
+      "description": "Região ao sul da cordilheira do Grande Cáucaso que reúne Armênia, Azerbaijão e Geórgia.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          45.0,
+          41.0
+        ],
+        "precision": "ponto representativo"
+      },
+      "sources": [
+        {
+          "title": "Türkiye-Armenia Border Reopening: A Turning Point for the South Caucasus",
+          "organization": "Central Asia-Caucasus Analyst (CACI)",
+          "url": "https://www.cacianalyst.org/publications/analytical-articles/item/13947-t%C3%BCrkiye-armenia-border-reopening-a-turning-point-for-the-south-caucasus.html",
+          "published": "2026-04-09",
+          "accessed": "2026-11-30",
+          "supports": "Uso do termo Cáucaso do Sul para Armênia, Azerbaijão e entorno"
+        }
+      ]
+    },
+    {
+      "id": "resource:crude-oil",
+      "type": "resource",
+      "name": "Petróleo bruto",
+      "aliases": [
+        "Petróleo",
+        "Crude oil",
+        "Óleo cru"
+      ],
+      "region_ids": [
+        "region:mundo"
+      ],
+      "description": "Principal commodity energética do comércio marítimo, cujos fluxos dependem de gargalos como Ormuz, Malaca e Bab-el-Mandeb.",
+      "sources": [
+        {
+          "title": "World Oil Transit Chokepoints",
+          "organization": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+          "published": "2026-03-03",
+          "accessed": "2026-11-30",
+          "supports": "Fluxos de petróleo pelos principais gargalos"
+        }
+      ]
+    }
+  ]
+}

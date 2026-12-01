@@ -1,0 +1,1861 @@
+{
+  "_doc": "Nomes em português do Brasil para jurisdições e subunidades. 'name' substitui o NAME_PT do Natural Earth (que às vezes usa grafia europeia); 'aliases' acrescenta variantes. Aliases históricos levam escopo.",
+  "jurisdictions": {
+    "IRN": {
+      "name": "Irã",
+      "aliases": [
+        "Irão",
+        "Iran",
+        "República Islâmica do Irã",
+        {
+          "alias": "Pérsia",
+          "scope": "histórico (até 1935)"
+        }
+      ]
+    },
+    "KEN": {
+      "name": "Quênia",
+      "aliases": [
+        "Quénia",
+        "Kenya"
+      ]
+    },
+    "VNM": {
+      "name": "Vietnã",
+      "aliases": [
+        "Vietname",
+        "Vietnam",
+        "Viet Nam"
+      ]
+    },
+    "EST": {
+      "name": "Estônia",
+      "aliases": [
+        "Estónia",
+        "Estonia"
+      ]
+    },
+    "LVA": {
+      "name": "Letônia",
+      "aliases": [
+        "Letónia",
+        "Latvia"
+      ]
+    },
+    "POL": {
+      "name": "Polônia",
+      "aliases": [
+        "Polónia",
+        "Poland",
+        "Polska"
+      ]
+    },
+    "ROU": {
+      "name": "Romênia",
+      "aliases": [
+        "Roménia",
+        "Romania",
+        "Rumânia"
+      ]
+    },
+    "SVN": {
+      "name": "Eslovênia",
+      "aliases": [
+        "Eslovénia",
+        "Slovenia"
+      ]
+    },
+    "MKD": {
+      "name": "Macedônia do Norte",
+      "aliases": [
+        "Macedónia do Norte",
+        "North Macedonia",
+        {
+          "alias": "Macedônia (ARIM)",
+          "scope": "nome usado até 2019"
+        }
+      ]
+    },
+    "ARM": {
+      "name": "Armênia",
+      "aliases": [
+        "Arménia",
+        "Armenia",
+        "Hayastan"
+      ]
+    },
+    "YEM": {
+      "name": "Iêmen",
+      "aliases": [
+        "Iémen",
+        "Yemen",
+        "Iemen"
+      ]
+    },
+    "BEN": {
+      "name": "Benin",
+      "aliases": [
+        "Benim",
+        {
+          "alias": "Daomé",
+          "scope": "nome até 1975"
+        }
+      ]
+    },
+    "MDG": {
+      "name": "Madagascar",
+      "aliases": [
+        "Madagáscar"
+      ]
+    },
+    "MCO": {
+      "name": "Mônaco",
+      "aliases": [
+        "Mónaco",
+        "Monaco"
+      ]
+    },
+    "MUS": {
+      "name": "Maurício",
+      "aliases": [
+        "Maurícia",
+        "Mauritius",
+        "Ilhas Maurício"
+      ]
+    },
+    "BLR": {
+      "name": "Belarus",
+      "aliases": [
+        "Bielorrússia",
+        "Bielo-Rússia",
+        "Belarus"
+      ]
+    },
+    "CZE": {
+      "name": "Tchéquia",
+      "aliases": [
+        "Chéquia",
+        "República Tcheca",
+        "República Checa",
+        "Czechia",
+        "Czech Republic"
+      ]
+    },
+    "SWZ": {
+      "name": "Essuatíni",
+      "aliases": [
+        "eSwatini",
+        "Eswatini",
+        {
+          "alias": "Suazilândia",
+          "scope": "nome até 2018"
+        }
+      ]
+    },
+    "IRL": {
+      "name": "Irlanda",
+      "aliases": [
+        "República da Irlanda",
+        "Ireland",
+        "Éire"
+      ]
+    },
+    "DJI": {
+      "name": "Djibuti",
+      "aliases": [
+        "Djibouti",
+        "Jibuti"
+      ]
+    },
+    "BHR": {
+      "name": "Bahrein",
+      "aliases": [
+        "Barein",
+        "Bahrain"
+      ]
+    },
+    "TKM": {
+      "name": "Turcomenistão",
+      "aliases": [
+        "Turquemenistão",
+        "Turkmenistan"
+      ]
+    },
+    "UZB": {
+      "name": "Uzbequistão",
+      "aliases": [
+        "Usbequistão",
+        "Uzbekistan"
+      ]
+    },
+    "MMR": {
+      "name": "Mianmar",
+      "aliases": [
+        "Myanmar",
+        {
+          "alias": "Birmânia",
+          "scope": "nome até 1989"
+        },
+        "Burma"
+      ]
+    },
+    "MWI": {
+      "name": "Malawi",
+      "aliases": [
+        "Malaui",
+        {
+          "alias": "Niassalândia",
+          "scope": "colonial"
+        }
+      ]
+    },
+    "ESH": {
+      "name": "Saara Ocidental",
+      "aliases": [
+        "Sara Ocidental",
+        "Western Sahara",
+        "Sahara Ocidental"
+      ]
+    },
+    "PSE": {
+      "name": "Palestina",
+      "aliases": [
+        "Estado da Palestina",
+        "Palestine",
+        "Territórios Palestinos"
+      ]
+    },
+    "SRB": {
+      "name": "Sérvia",
+      "aliases": [
+        "Serbia",
+        "República da Sérvia"
+      ]
+    },
+    "TLS": {
+      "name": "Timor-Leste",
+      "aliases": [
+        "Timor Leste",
+        "East Timor",
+        "Timor Oriental"
+      ]
+    },
+    "CIV": {
+      "name": "Costa do Marfim",
+      "aliases": [
+        "Côte d'Ivoire",
+        "Ivory Coast"
+      ]
+    },
+    "COD": {
+      "name": "República Democrática do Congo",
+      "aliases": [
+        "RD Congo",
+        "RDC",
+        "Congo-Kinshasa",
+        "DR Congo",
+        {
+          "alias": "Zaire",
+          "scope": "nome 1971–1997"
+        }
+      ]
+    },
+    "COG": {
+      "name": "República do Congo",
+      "aliases": [
+        "Congo",
+        "Congo-Brazzaville",
+        "Congo Brazzaville"
+      ]
+    },
+    "CAF": {
+      "name": "República Centro-Africana",
+      "aliases": [
+        "RCA",
+        "Centrafrique",
+        "Central African Republic"
+      ]
+    },
+    "GBR": {
+      "name": "Reino Unido",
+      "aliases": [
+        "United Kingdom",
+        "UK",
+        "Grã-Bretanha",
+        "Inglaterra"
+      ]
+    },
+    "USA": {
+      "name": "Estados Unidos",
+      "aliases": [
+        "EUA",
+        "USA",
+        "United States",
+        "Estados Unidos da América"
+      ]
+    },
+    "NLD": {
+      "name": "Países Baixos",
+      "aliases": [
+        "Holanda",
+        "Netherlands",
+        "Reino dos Países Baixos"
+      ]
+    },
+    "RUS": {
+      "name": "Rússia",
+      "aliases": [
+        "Russia",
+        "Federação Russa"
+      ]
+    },
+    "CHN": {
+      "name": "China",
+      "aliases": [
+        "República Popular da China",
+        "RPC"
+      ]
+    },
+    "TWN": {
+      "name": "Taiwan",
+      "aliases": [
+        "Formosa",
+        "República da China"
+      ]
+    },
+    "PRK": {
+      "name": "Coreia do Norte",
+      "aliases": [
+        "North Korea",
+        "RPDC",
+        "Coréia do Norte"
+      ]
+    },
+    "KOR": {
+      "name": "Coreia do Sul",
+      "aliases": [
+        "South Korea",
+        "Coréia do Sul",
+        "República da Coreia"
+      ]
+    },
+    "GNQ": {
+      "name": "Guiné Equatorial",
+      "aliases": [
+        "Equatorial Guinea"
+      ]
+    },
+    "GNB": {
+      "name": "Guiné-Bissau",
+      "aliases": [
+        "Guiné Bissau",
+        "Guinea-Bissau"
+      ]
+    },
+    "GIN": {
+      "name": "Guiné",
+      "aliases": [
+        "Guiné-Conacri",
+        "Guinea",
+        "Guinea-Conakry"
+      ]
+    },
+    "GUY": {
+      "name": "Guiana",
+      "aliases": [
+        "Guyana",
+        {
+          "alias": "Guiana Inglesa",
+          "scope": "colonial"
+        }
+      ]
+    },
+    "SUR": {
+      "name": "Suriname",
+      "aliases": [
+        {
+          "alias": "Guiana Holandesa",
+          "scope": "colonial"
+        }
+      ]
+    },
+    "LKA": {
+      "name": "Sri Lanka",
+      "aliases": [
+        {
+          "alias": "Ceilão",
+          "scope": "nome até 1972"
+        }
+      ]
+    },
+    "KHM": {
+      "name": "Camboja",
+      "aliases": [
+        "Cambodia",
+        "Kampuchea"
+      ]
+    },
+    "THA": {
+      "name": "Tailândia",
+      "aliases": [
+        "Thailand",
+        {
+          "alias": "Sião",
+          "scope": "nome até 1939"
+        }
+      ]
+    },
+    "BFA": {
+      "name": "Burkina Faso",
+      "aliases": [
+        {
+          "alias": "Alto Volta",
+          "scope": "nome até 1984"
+        }
+      ]
+    },
+    "ZWE": {
+      "name": "Zimbábue",
+      "aliases": [
+        "Zimbabwe",
+        {
+          "alias": "Rodésia",
+          "scope": "nome até 1979–80"
+        }
+      ]
+    },
+    "ZMB": {
+      "name": "Zâmbia",
+      "aliases": [
+        "Zambia",
+        {
+          "alias": "Rodésia do Norte",
+          "scope": "colonial"
+        }
+      ]
+    },
+    "BWA": {
+      "name": "Botsuana",
+      "aliases": [
+        "Botswana",
+        {
+          "alias": "Bechuanalândia",
+          "scope": "colonial"
+        }
+      ]
+    },
+    "LSO": {
+      "name": "Lesoto",
+      "aliases": [
+        "Lesotho",
+        {
+          "alias": "Basutolândia",
+          "scope": "colonial"
+        }
+      ]
+    },
+    "TZA": {
+      "name": "Tanzânia",
+      "aliases": [
+        "Tanzania",
+        "República Unida da Tanzânia"
+      ]
+    },
+    "BIH": {
+      "name": "Bósnia e Herzegovina",
+      "aliases": [
+        "Bósnia-Herzegovina",
+        "Bosnia and Herzegovina",
+        "Bósnia"
+      ]
+    },
+    "MDA": {
+      "name": "Moldávia",
+      "aliases": [
+        "Moldova",
+        "República da Moldávia"
+      ]
+    },
+    "KGZ": {
+      "name": "Quirguistão",
+      "aliases": [
+        "Quirguízia",
+        "Kyrgyzstan"
+      ]
+    },
+    "TJK": {
+      "name": "Tajiquistão",
+      "aliases": [
+        "Tadjiquistão",
+        "Tajikistan"
+      ]
+    },
+    "KAZ": {
+      "name": "Cazaquistão",
+      "aliases": [
+        "Kazakhstan"
+      ]
+    },
+    "AZE": {
+      "name": "Azerbaijão",
+      "aliases": [
+        "Azerbaijan"
+      ]
+    },
+    "GEO": {
+      "name": "Geórgia",
+      "aliases": [
+        "Georgia",
+        "Sakartvelo"
+      ]
+    },
+    "SAU": {
+      "name": "Arábia Saudita",
+      "aliases": [
+        "Saudi Arabia"
+      ]
+    },
+    "ARE": {
+      "name": "Emirados Árabes Unidos",
+      "aliases": [
+        "EAU",
+        "UAE",
+        "Emirados"
+      ]
+    },
+    "QAT": {
+      "name": "Catar",
+      "aliases": [
+        "Qatar"
+      ]
+    },
+    "KWT": {
+      "name": "Kuwait",
+      "aliases": [
+        "Kuweit",
+        "Coveite"
+      ]
+    },
+    "SSD": {
+      "name": "Sudão do Sul",
+      "aliases": [
+        "South Sudan"
+      ]
+    },
+    "SDN": {
+      "name": "Sudão",
+      "aliases": [
+        "Sudan"
+      ]
+    },
+    "ERI": {
+      "name": "Eritreia",
+      "aliases": [
+        "Eritrea",
+        "Eritréia"
+      ]
+    },
+    "ETH": {
+      "name": "Etiópia",
+      "aliases": [
+        "Ethiopia",
+        {
+          "alias": "Abissínia",
+          "scope": "histórico"
+        }
+      ]
+    },
+    "SOM": {
+      "name": "Somália",
+      "aliases": [
+        "Somalia",
+        "Somalilândia (não reconhecida)"
+      ]
+    },
+    "CYP": {
+      "name": "Chipre",
+      "aliases": [
+        "Cyprus",
+        "Chipre do Norte (não reconhecido)"
+      ]
+    },
+    "DEU": {
+      "name": "Alemanha",
+      "aliases": [
+        "Germany",
+        "Deutschland"
+      ]
+    },
+    "CHE": {
+      "name": "Suíça",
+      "aliases": [
+        "Switzerland",
+        "Schweiz",
+        "Suisse"
+      ]
+    },
+    "AUT": {
+      "name": "Áustria",
+      "aliases": [
+        "Austria",
+        "Österreich"
+      ]
+    },
+    "HRV": {
+      "name": "Croácia",
+      "aliases": [
+        "Croatia",
+        "Hrvatska"
+      ]
+    },
+    "ALB": {
+      "name": "Albânia",
+      "aliases": [
+        "Albania",
+        "Shqipëria"
+      ]
+    },
+    "GRC": {
+      "name": "Grécia",
+      "aliases": [
+        "Greece",
+        "Hellas",
+        "Hélade"
+      ]
+    },
+    "MAR": {
+      "name": "Marrocos",
+      "aliases": [
+        "Morocco",
+        "Maroc"
+      ]
+    },
+    "DZA": {
+      "name": "Argélia",
+      "aliases": [
+        "Algeria",
+        "Algérie"
+      ]
+    },
+    "EGY": {
+      "name": "Egito",
+      "aliases": [
+        "Egypt",
+        "Egipto"
+      ]
+    },
+    "LBY": {
+      "name": "Líbia",
+      "aliases": [
+        "Libya"
+      ]
+    },
+    "TUN": {
+      "name": "Tunísia",
+      "aliases": [
+        "Tunisia"
+      ]
+    },
+    "TUR": {
+      "name": "Turquia",
+      "aliases": [
+        "Turkey",
+        "Türkiye"
+      ]
+    },
+    "SYR": {
+      "name": "Síria",
+      "aliases": [
+        "Syria"
+      ]
+    },
+    "IRQ": {
+      "name": "Iraque",
+      "aliases": [
+        "Iraq",
+        {
+          "alias": "Mesopotâmia",
+          "scope": "região histórica"
+        }
+      ]
+    },
+    "JOR": {
+      "name": "Jordânia",
+      "aliases": [
+        "Jordan"
+      ]
+    },
+    "LBN": {
+      "name": "Líbano",
+      "aliases": [
+        "Lebanon",
+        "Liban"
+      ]
+    },
+    "ISR": {
+      "name": "Israel",
+      "aliases": []
+    },
+    "AFG": {
+      "name": "Afeganistão",
+      "aliases": [
+        "Afghanistan"
+      ]
+    },
+    "PAK": {
+      "name": "Paquistão",
+      "aliases": [
+        "Pakistan"
+      ]
+    },
+    "IND": {
+      "name": "Índia",
+      "aliases": [
+        "India",
+        "Bharat"
+      ]
+    },
+    "NPL": {
+      "name": "Nepal",
+      "aliases": []
+    },
+    "BTN": {
+      "name": "Butão",
+      "aliases": [
+        "Bhutan"
+      ]
+    },
+    "BGD": {
+      "name": "Bangladesh",
+      "aliases": [
+        "Bangladexe",
+        {
+          "alias": "Paquistão Oriental",
+          "scope": "1955–1971"
+        }
+      ]
+    },
+    "LAO": {
+      "name": "Laos",
+      "aliases": [
+        "Lao",
+        "República Democrática Popular do Laos"
+      ]
+    },
+    "MNG": {
+      "name": "Mongólia",
+      "aliases": [
+        "Mongolia"
+      ]
+    },
+    "MYS": {
+      "name": "Malásia",
+      "aliases": [
+        "Malaysia"
+      ]
+    },
+    "IDN": {
+      "name": "Indonésia",
+      "aliases": [
+        "Indonesia"
+      ]
+    },
+    "PNG": {
+      "name": "Papua-Nova Guiné",
+      "aliases": [
+        "Papua Nova Guiné",
+        "Papua New Guinea"
+      ]
+    },
+    "BRN": {
+      "name": "Brunei",
+      "aliases": [
+        "Brunei Darussalam"
+      ]
+    },
+    "PHL": {
+      "name": "Filipinas",
+      "aliases": [
+        "Philippines"
+      ]
+    },
+    "JPN": {
+      "name": "Japão",
+      "aliases": [
+        "Japan",
+        "Nippon"
+      ]
+    },
+    "SGP": {
+      "name": "Singapura",
+      "aliases": [
+        "Singapore",
+        "Cingapura"
+      ]
+    },
+    "NGA": {
+      "name": "Nigéria",
+      "aliases": [
+        "Nigeria"
+      ]
+    },
+    "NER": {
+      "name": "Níger",
+      "aliases": [
+        "Niger"
+      ]
+    },
+    "TCD": {
+      "name": "Chade",
+      "aliases": [
+        "Chad",
+        "Tchad"
+      ]
+    },
+    "CMR": {
+      "name": "Camarões",
+      "aliases": [
+        "Cameroon",
+        "Cameroun"
+      ]
+    },
+    "GAB": {
+      "name": "Gabão",
+      "aliases": [
+        "Gabon"
+      ]
+    },
+    "AGO": {
+      "name": "Angola",
+      "aliases": []
+    },
+    "NAM": {
+      "name": "Namíbia",
+      "aliases": [
+        "Namibia",
+        {
+          "alias": "Sudoeste Africano",
+          "scope": "até 1990"
+        }
+      ]
+    },
+    "ZAF": {
+      "name": "África do Sul",
+      "aliases": [
+        "South Africa"
+      ]
+    },
+    "MOZ": {
+      "name": "Moçambique",
+      "aliases": [
+        "Mozambique"
+      ]
+    },
+    "RWA": {
+      "name": "Ruanda",
+      "aliases": [
+        "Rwanda"
+      ]
+    },
+    "BDI": {
+      "name": "Burundi",
+      "aliases": []
+    },
+    "UGA": {
+      "name": "Uganda",
+      "aliases": []
+    },
+    "MRT": {
+      "name": "Mauritânia",
+      "aliases": [
+        "Mauritania"
+      ]
+    },
+    "MLI": {
+      "name": "Mali",
+      "aliases": [
+        {
+          "alias": "Sudão Francês",
+          "scope": "colonial"
+        }
+      ]
+    },
+    "SEN": {
+      "name": "Senegal",
+      "aliases": []
+    },
+    "GMB": {
+      "name": "Gâmbia",
+      "aliases": [
+        "Gambia",
+        "The Gambia"
+      ]
+    },
+    "SLE": {
+      "name": "Serra Leoa",
+      "aliases": [
+        "Sierra Leone"
+      ]
+    },
+    "LBR": {
+      "name": "Libéria",
+      "aliases": [
+        "Liberia"
+      ]
+    },
+    "GHA": {
+      "name": "Gana",
+      "aliases": [
+        "Ghana",
+        {
+          "alias": "Costa do Ouro",
+          "scope": "colonial"
+        }
+      ]
+    },
+    "TGO": {
+      "name": "Togo",
+      "aliases": []
+    },
+    "BRA": {
+      "name": "Brasil",
+      "aliases": [
+        "Brazil"
+      ]
+    },
+    "ARG": {
+      "name": "Argentina",
+      "aliases": []
+    },
+    "URY": {
+      "name": "Uruguai",
+      "aliases": [
+        "Uruguay"
+      ]
+    },
+    "PRY": {
+      "name": "Paraguai",
+      "aliases": [
+        "Paraguay"
+      ]
+    },
+    "BOL": {
+      "name": "Bolívia",
+      "aliases": [
+        "Bolivia",
+        "Estado Plurinacional da Bolívia"
+      ]
+    },
+    "PER": {
+      "name": "Peru",
+      "aliases": [
+        "Perú"
+      ]
+    },
+    "ECU": {
+      "name": "Equador",
+      "aliases": [
+        "Ecuador"
+      ]
+    },
+    "COL": {
+      "name": "Colômbia",
+      "aliases": [
+        "Colombia"
+      ]
+    },
+    "VEN": {
+      "name": "Venezuela",
+      "aliases": []
+    },
+    "CHL": {
+      "name": "Chile",
+      "aliases": []
+    },
+    "MEX": {
+      "name": "México",
+      "aliases": [
+        "Mexico"
+      ]
+    },
+    "GTM": {
+      "name": "Guatemala",
+      "aliases": []
+    },
+    "BLZ": {
+      "name": "Belize",
+      "aliases": [
+        {
+          "alias": "Honduras Britânicas",
+          "scope": "colonial"
+        }
+      ]
+    },
+    "HND": {
+      "name": "Honduras",
+      "aliases": []
+    },
+    "SLV": {
+      "name": "El Salvador",
+      "aliases": [
+        "Salvador"
+      ]
+    },
+    "NIC": {
+      "name": "Nicarágua",
+      "aliases": [
+        "Nicaragua"
+      ]
+    },
+    "CRI": {
+      "name": "Costa Rica",
+      "aliases": []
+    },
+    "PAN": {
+      "name": "Panamá",
+      "aliases": [
+        "Panama"
+      ]
+    },
+    "HTI": {
+      "name": "Haiti",
+      "aliases": []
+    },
+    "DOM": {
+      "name": "República Dominicana",
+      "aliases": [
+        "Dominican Republic"
+      ]
+    },
+    "CAN": {
+      "name": "Canadá",
+      "aliases": [
+        "Canada"
+      ]
+    },
+    "FRA": {
+      "name": "França",
+      "aliases": [
+        "France"
+      ]
+    },
+    "ESP": {
+      "name": "Espanha",
+      "aliases": [
+        "Spain",
+        "España"
+      ]
+    },
+    "PRT": {
+      "name": "Portugal",
+      "aliases": []
+    },
+    "ITA": {
+      "name": "Itália",
+      "aliases": [
+        "Italy",
+        "Italia"
+      ]
+    },
+    "BEL": {
+      "name": "Bélgica",
+      "aliases": [
+        "Belgium",
+        "Belgique",
+        "België"
+      ]
+    },
+    "LUX": {
+      "name": "Luxemburgo",
+      "aliases": [
+        "Luxembourg"
+      ]
+    },
+    "DNK": {
+      "name": "Dinamarca",
+      "aliases": [
+        "Denmark",
+        "Danmark"
+      ]
+    },
+    "NOR": {
+      "name": "Noruega",
+      "aliases": [
+        "Norway",
+        "Norge"
+      ]
+    },
+    "SWE": {
+      "name": "Suécia",
+      "aliases": [
+        "Sweden",
+        "Sverige"
+      ]
+    },
+    "FIN": {
+      "name": "Finlândia",
+      "aliases": [
+        "Finland",
+        "Suomi"
+      ]
+    },
+    "LTU": {
+      "name": "Lituânia",
+      "aliases": [
+        "Lithuania",
+        "Lietuva"
+      ]
+    },
+    "UKR": {
+      "name": "Ucrânia",
+      "aliases": [
+        "Ukraine",
+        "Ukraina"
+      ]
+    },
+    "HUN": {
+      "name": "Hungria",
+      "aliases": [
+        "Hungary",
+        "Magyarország"
+      ]
+    },
+    "SVK": {
+      "name": "Eslováquia",
+      "aliases": [
+        "Slovakia"
+      ]
+    },
+    "BGR": {
+      "name": "Bulgária",
+      "aliases": [
+        "Bulgaria"
+      ]
+    },
+    "MNE": {
+      "name": "Montenegro",
+      "aliases": [
+        "Crna Gora"
+      ]
+    },
+    "AND": {
+      "name": "Andorra",
+      "aliases": []
+    },
+    "LIE": {
+      "name": "Liechtenstein",
+      "aliases": []
+    },
+    "SMR": {
+      "name": "San Marino",
+      "aliases": [
+        "São Marinho"
+      ]
+    },
+    "VAT": {
+      "name": "Vaticano",
+      "aliases": [
+        "Santa Sé",
+        "Cidade do Vaticano",
+        "Holy See"
+      ]
+    },
+    "OMN": {
+      "name": "Omã",
+      "aliases": [
+        "Oman",
+        {
+          "alias": "Mascate e Omã",
+          "scope": "até 1970"
+        }
+      ]
+    },
+    "AUS": {
+      "name": "Austrália",
+      "aliases": [
+        "Australia"
+      ]
+    },
+    "NZL": {
+      "name": "Nova Zelândia",
+      "aliases": [
+        "New Zealand",
+        "Aotearoa"
+      ]
+    },
+    "CUB": {
+      "name": "Cuba",
+      "aliases": []
+    },
+    "ISL": {
+      "name": "Islândia",
+      "aliases": [
+        "Iceland"
+      ]
+    },
+    "COM": {
+      "name": "Comores",
+      "aliases": [
+        "Comoros"
+      ]
+    },
+    "CPV": {
+      "name": "Cabo Verde",
+      "aliases": [
+        "Cape Verde"
+      ]
+    },
+    "STP": {
+      "name": "São Tomé e Príncipe",
+      "aliases": []
+    },
+    "SYC": {
+      "name": "Seicheles",
+      "aliases": [
+        "Seychelles"
+      ]
+    },
+    "MDV": {
+      "name": "Maldivas",
+      "aliases": [
+        "Maldives"
+      ]
+    },
+    "FJI": {
+      "name": "Fiji",
+      "aliases": [
+        "Fíji"
+      ]
+    },
+    "SLB": {
+      "name": "Ilhas Salomão",
+      "aliases": [
+        "Solomon Islands"
+      ]
+    },
+    "VUT": {
+      "name": "Vanuatu",
+      "aliases": []
+    },
+    "BHS": {
+      "name": "Bahamas",
+      "aliases": [
+        "The Bahamas"
+      ]
+    }
+  },
+  "subunits": {
+    "GRL": {
+      "name": "Groenlândia",
+      "aliases": [
+        "Greenland",
+        "Kalaallit Nunaat"
+      ]
+    },
+    "HKG": {
+      "name": "Hong Kong",
+      "aliases": [
+        "Hong Kong S.A.R.",
+        "Xianggang"
+      ]
+    },
+    "MAC": {
+      "name": "Macau",
+      "aliases": [
+        "Macao"
+      ]
+    },
+    "GIB": {
+      "name": "Gibraltar",
+      "aliases": []
+    },
+    "ESB": {
+      "name": "Deceleia (Base Soberana)",
+      "aliases": [
+        "Dhekelia"
+      ]
+    },
+    "WSB": {
+      "name": "Acrotíri (Base Soberana)",
+      "aliases": [
+        "Akrotiri"
+      ]
+    },
+    "MAF": {
+      "name": "São Martinho (parte francesa)",
+      "aliases": [
+        "Saint-Martin"
+      ]
+    },
+    "SXM": {
+      "name": "São Martinho (parte neerlandesa)",
+      "aliases": [
+        "Sint Maarten"
+      ]
+    },
+    "USG": {
+      "name": "Baía de Guantánamo",
+      "aliases": [
+        "Guantánamo",
+        "Guantanamo"
+      ]
+    },
+    "PRI": {
+      "name": "Porto Rico",
+      "aliases": [
+        "Puerto Rico"
+      ]
+    },
+    "FLK": {
+      "name": "Ilhas Malvinas",
+      "aliases": [
+        "Falklands",
+        "Ilhas Falkland",
+        "Islas Malvinas"
+      ]
+    },
+    "CYM": {
+      "name": "Ilhas Cayman",
+      "aliases": [
+        "Ilhas Caimão",
+        "Cayman Islands"
+      ]
+    },
+    "NCL": {
+      "name": "Nova Caledônia",
+      "aliases": [
+        "Nova Caledónia",
+        "New Caledonia"
+      ]
+    },
+    "KOS": {
+      "name": "Kosovo (não reconhecido pelo Brasil)",
+      "aliases": [
+        "Kosovo",
+        "Kosova"
+      ]
+    },
+    "ALD": {
+      "name": "Åland",
+      "aliases": [
+        "Aland",
+        "Ilhas Åland"
+      ]
+    }
+  },
+  "components": [
+    {
+      "jurisdiction": "RUS",
+      "point": [
+        20.5,
+        54.7
+      ],
+      "name": "Kaliningrado",
+      "aliases": [
+        "Kaliningrad",
+        "Königsberg"
+      ]
+    },
+    {
+      "jurisdiction": "AZE",
+      "point": [
+        45.4,
+        39.2
+      ],
+      "name": "Naquichevão",
+      "aliases": [
+        "Nakhchivan",
+        "Nakhichevan",
+        "Naxçıvan"
+      ]
+    },
+    {
+      "jurisdiction": "AGO",
+      "point": [
+        12.4,
+        -5.1
+      ],
+      "name": "Cabinda",
+      "aliases": []
+    },
+    {
+      "jurisdiction": "TLS",
+      "point": [
+        124.3,
+        -9.25
+      ],
+      "name": "Oecusse",
+      "aliases": [
+        "Oe-Cusse Ambeno",
+        "Ambeno"
+      ]
+    },
+    {
+      "jurisdiction": "OMN",
+      "point": [
+        56.25,
+        26.2
+      ],
+      "name": "Musandam",
+      "aliases": []
+    },
+    {
+      "jurisdiction": "USA",
+      "point": [
+        -150.0,
+        64.0
+      ],
+      "name": "Alasca",
+      "aliases": [
+        "Alaska"
+      ]
+    },
+    {
+      "jurisdiction": "ESP",
+      "point": [
+        -5.32,
+        35.89
+      ],
+      "name": "Ceuta",
+      "aliases": []
+    },
+    {
+      "jurisdiction": "ESP",
+      "point": [
+        -2.95,
+        35.29
+      ],
+      "name": "Melilla",
+      "aliases": []
+    },
+    {
+      "jurisdiction": "FRA",
+      "point": [
+        -53.0,
+        4.0
+      ],
+      "name": "Guiana Francesa",
+      "aliases": [
+        "French Guiana",
+        "Guyane"
+      ]
+    },
+    {
+      "jurisdiction": "GBR",
+      "point": [
+        -6.6,
+        54.6
+      ],
+      "name": "Irlanda do Norte",
+      "aliases": [
+        "Northern Ireland",
+        "Ulster"
+      ]
+    },
+    {
+      "jurisdiction": "GBR",
+      "point": [
+        -5.35,
+        36.14
+      ],
+      "name": "Gibraltar",
+      "aliases": []
+    },
+    {
+      "jurisdiction": "PSE",
+      "point": [
+        34.4,
+        31.42
+      ],
+      "name": "Faixa de Gaza",
+      "aliases": [
+        "Gaza",
+        "Gaza Strip"
+      ]
+    },
+    {
+      "jurisdiction": "PSE",
+      "point": [
+        35.25,
+        32.0
+      ],
+      "name": "Cisjordânia",
+      "aliases": [
+        "West Bank",
+        "Margem Ocidental"
+      ]
+    },
+    {
+      "jurisdiction": "BRN",
+      "point": [
+        115.15,
+        4.65
+      ],
+      "name": "Temburong",
+      "aliases": []
+    },
+    {
+      "jurisdiction": "MYS",
+      "point": [
+        116.0,
+        5.0
+      ],
+      "name": "Malásia Oriental (Bornéu)",
+      "aliases": [
+        "Sabah",
+        "Sarawak",
+        "Bornéu malaio"
+      ]
+    },
+    {
+      "jurisdiction": "IDN",
+      "point": [
+        114.0,
+        0.0
+      ],
+      "name": "Kalimantan (Bornéu indonésio)",
+      "aliases": [
+        "Kalimantan",
+        "Bornéu indonésio"
+      ]
+    },
+    {
+      "jurisdiction": "IDN",
+      "point": [
+        139.0,
+        -4.0
+      ],
+      "name": "Papua (Nova Guiné indonésia)",
+      "aliases": [
+        "Papua Ocidental",
+        "Irian Jaya",
+        "Nova Guiné Ocidental"
+      ]
+    },
+    {
+      "jurisdiction": "IDN",
+      "point": [
+        124.0,
+        -9.9
+      ],
+      "name": "Timor Ocidental",
+      "aliases": [
+        "West Timor"
+      ]
+    },
+    {
+      "jurisdiction": "NLD",
+      "point": [
+        -63.05,
+        18.03
+      ],
+      "name": "São Martinho (parte neerlandesa)",
+      "aliases": [
+        "Sint Maarten"
+      ]
+    },
+    {
+      "jurisdiction": "FRA",
+      "point": [
+        -63.07,
+        18.08
+      ],
+      "name": "São Martinho (parte francesa)",
+      "aliases": [
+        "Saint-Martin"
+      ]
+    },
+    {
+      "jurisdiction": "TUR",
+      "point": [
+        26.56,
+        41.68
+      ],
+      "name": "Trácia oriental (Turquia europeia)",
+      "aliases": [
+        "Trácia turca",
+        "Turquia europeia"
+      ]
+    },
+    {
+      "jurisdiction": "DNK",
+      "point": [
+        -42.0,
+        72.0
+      ],
+      "name": "Groenlândia",
+      "aliases": [
+        "Greenland"
+      ]
+    },
+    {
+      "jurisdiction": "MYS",
+      "point": [
+        101.69,
+        3.14
+      ],
+      "name": "Malásia Peninsular",
+      "aliases": [
+        "Malaia",
+        "Península Malaia (Malásia)"
+      ]
+    },
+    {
+      "jurisdiction": "DNK",
+      "point": [
+        9.4,
+        56.2
+      ],
+      "name": "Jutlândia (Dinamarca continental)",
+      "aliases": [
+        "Jutland",
+        "Jylland"
+      ]
+    },
+    {
+      "jurisdiction": "CHL",
+      "point": [
+        -69.6,
+        -53.8
+      ],
+      "name": "Terra do Fogo (parte chilena)",
+      "aliases": [
+        "Tierra del Fuego chilena"
+      ]
+    },
+    {
+      "jurisdiction": "ARG",
+      "point": [
+        -67.5,
+        -54.3
+      ],
+      "name": "Terra do Fogo (parte argentina)",
+      "aliases": [
+        "Tierra del Fuego argentina"
+      ]
+    },
+    {
+      "jurisdiction": "CYP",
+      "point": [
+        33.778,
+        34.983
+      ],
+      "name": "Ormídia (enclave cipriota em Deceleia)",
+      "aliases": [
+        "Ormideia"
+      ]
+    },
+    {
+      "jurisdiction": "CYP",
+      "point": [
+        33.746,
+        35.008
+      ],
+      "name": "Xylotymbou (enclave cipriota em Deceleia)",
+      "aliases": [
+        "Xylotympou"
+      ]
+    },
+    {
+      "jurisdiction": "MWI",
+      "point": [
+        34.708,
+        -12.062
+      ],
+      "name": "Ilha Likoma",
+      "aliases": [
+        "Likoma"
+      ]
+    },
+    {
+      "jurisdiction": "MWI",
+      "point": [
+        34.595,
+        -12.018
+      ],
+      "name": "Ilha Chizumulu",
+      "aliases": [
+        "Chizumulu"
+      ]
+    },
+    {
+      "jurisdiction": "NLD",
+      "point": [
+        3.768,
+        51.314
+      ],
+      "name": "Flandres Zelandesa",
+      "aliases": [
+        "Zeeuws-Vlaanderen",
+        "Flandres Zelandesas"
+      ]
+    },
+    {
+      "jurisdiction": "OMN",
+      "point": [
+        56.272,
+        25.272
+      ],
+      "name": "Madha (enclave omanense)",
+      "aliases": [
+        "Madha"
+      ]
+    },
+    {
+      "jurisdiction": "ARE",
+      "point": [
+        56.273,
+        25.266
+      ],
+      "name": "Nahwa (enclave emiradense)",
+      "aliases": [
+        "Nahwa"
+      ]
+    },
+    {
+      "jurisdiction": "UZB",
+      "point": [
+        71.088,
+        40.002
+      ],
+      "name": "Sokh (enclave uzbeque)",
+      "aliases": [
+        "Soʻx",
+        "So'x"
+      ]
+    },
+    {
+      "jurisdiction": "UZB",
+      "point": [
+        71.734,
+        39.941
+      ],
+      "name": "Shakhimardan (enclave uzbeque)",
+      "aliases": [
+        "Shohimardon"
+      ]
+    },
+    {
+      "jurisdiction": "TJK",
+      "point": [
+        70.592,
+        39.831
+      ],
+      "name": "Vorukh (enclave tadjique)",
+      "aliases": [
+        "Voruj"
+      ]
+    },
+    {
+      "jurisdiction": "LTU",
+      "point": [
+        21.064,
+        55.468
+      ],
+      "name": "Istmo da Curlândia (parte lituana)",
+      "aliases": [
+        "Curonian Spit",
+        "Neringa"
+      ]
+    },
+    {
+      "jurisdiction": "DEU",
+      "point": [
+        13.982,
+        53.972
+      ],
+      "name": "Usedom (parte alemã)",
+      "aliases": [
+        "Usedom"
+      ]
+    },
+    {
+      "jurisdiction": "ESP",
+      "point": [
+        1.969,
+        42.46
+      ],
+      "name": "Llívia (enclave espanhol)",
+      "aliases": [
+        "Llivia"
+      ]
+    },
+    {
+      "jurisdiction": "ARM",
+      "point": [
+        45.513,
+        40.633
+      ],
+      "name": "Artsvashen (enclave armênio)",
+      "aliases": [
+        "Artsvashen",
+        "Başkənd"
+      ]
+    },
+    {
+      "jurisdiction": "HRV",
+      "point": [
+        18.09,
+        42.65
+      ],
+      "name": "Dubrovnik (exclave croata)",
+      "aliases": [
+        "Dubrovnik",
+        "Dalmácia meridional"
+      ]
+    },
+    {
+      "jurisdiction": "USA",
+      "point": [
+        -123.069,
+        48.985
+      ],
+      "name": "Point Roberts",
+      "aliases": [
+        "Point Roberts"
+      ]
+    },
+    {
+      "jurisdiction": "IDN",
+      "point": [
+        117.842,
+        4.106
+      ],
+      "name": "Sebatik (parte indonésia)",
+      "aliases": [
+        "Sebatik"
+      ]
+    },
+    {
+      "jurisdiction": "MYS",
+      "point": [
+        117.755,
+        4.204
+      ],
+      "name": "Sebatik (parte malaia)",
+      "aliases": [
+        "Sebatik"
+      ]
+    },
+    {
+      "jurisdiction": "NIC",
+      "point": [
+        -83.673,
+        10.933
+      ],
+      "name": "Laguna Harbor Head",
+      "aliases": [
+        "Harbor Head"
+      ]
+    },
+    {
+      "jurisdiction": "CAN",
+      "point": [
+        -67.128,
+        46.498
+      ],
+      "name": "Canadá (margem sul do São Lourenço)",
+      "aliases": []
+    }
+  ]
+}

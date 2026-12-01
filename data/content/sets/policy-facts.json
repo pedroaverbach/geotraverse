@@ -1,0 +1,84 @@
+{
+  "facts": [
+    {
+      "id": "fact:bra-reconhece-palestina",
+      "statement": "O Brasil reconhece o Estado da Palestina nas fronteiras de 1967 desde 1º de dezembro de 2010, data da carta do Presidente Lula ao Presidente Mahmoud Abbas. O reconhecimento foi anunciado em nota do Itamaraty de 3 de dezembro de 2010.",
+      "sources": [
+        {
+          "title": "Resenha de Política Exterior do Brasil nº 107 (2º semestre de 2010) — \"Reconhecimento do Estado palestino nas fronteiras de 1967\" (03/12/2010)",
+          "organization": "Ministério das Relações Exteriores (publicação hospedada pela FUNAG)",
+          "url": "https://funag.gov.br/chdd/images/Resenhas/Novas/resenha107_2_2010.pdf",
+          "accessed": "2026-11-30",
+          "supports": "Nota oficial (p. 354): por carta do Presidente Lula a Mahmoud Abbas, em 1º de dezembro de 2010, o governo brasileiro reconheceu o Estado palestino nas fronteiras de 1967, em resposta a pedido de Abbas de 24/11/2010. As cartas dos dois presidentes estão reproduzidas na sequência."
+        },
+        {
+          "title": "Decreto nº 12.432, de 11 de abril de 2025 — Promulga o Acordo de Livre Comércio entre o Mercosul e o Estado da Palestina",
+          "organization": "Câmara dos Deputados — Legislação Informatizada",
+          "url": "https://www2.camara.leg.br/legin/fed/decret/2025/decreto-12432-11-abril-2025-797319-norma-pe.html",
+          "accessed": "2026-11-30",
+          "supports": "Ato oficial recente (DOU de 14/04/2025) em que o Brasil promulga um acordo com o \"Estado da Palestina\", o que mostra que o reconhecimento continua em vigor."
+        }
+      ],
+      "verified": true,
+      "notes": "Datas: o reconhecimento é de 1º/12/2010 (carta) e a nota pública do Itamaraty é de 3/12/2010. A página bilateral do Itamaraty (gov.br/mre) exigiu verificação humana (CAPTCHA) e não pôde ser aberta."
+    },
+    {
+      "id": "fact:bra-nao-reconhece-kosovo",
+      "statement": "O Brasil não reconhece a independência declarada unilateralmente pelo Kosovo em 2008. A posição brasileira é de apoio à integridade territorial da Sérvia, nos termos da Resolução 1244 (1999) do Conselho de Segurança da ONU.",
+      "sources": [
+        {
+          "title": "Mensagem (SF) nº 6, de 2025 (nº 123/2025 na origem) — indicação de Maria Clara de Abreu Rada para Embaixadora do Brasil na Sérvia, com informações do MRE",
+          "organization": "Senado Federal / Presidência da República / Ministério das Relações Exteriores",
+          "url": "https://legis.senado.leg.br/sdleg-getter/documento?dm=9929146",
+          "accessed": "2026-11-30",
+          "supports": "O informe do MRE anexo à mensagem (2025) cita a posição de princípio brasileira em favor da integridade territorial da Sérvia, nos termos da Resolução 1244/99 do CSNU, e a atuação contrária ao ingresso do Kosovo em foros multilaterais (p. 15 do PDF). Também se refere ao Kosovo como \"território não reconhecido pelo Brasil\" (p. 16 do PDF)."
+        },
+        {
+          "title": "Minister Đurić thanks Brazil for principled support on the issue of Kosovo and Metohija",
+          "organization": "Ministério das Relações Exteriores da Sérvia (mfa.gov.rs)",
+          "url": "https://mfa.gov.rs/en/press-service/statements/minister-djuric-thanks-brazil-principled-support-issue-kosovo-and-metohija",
+          "accessed": "2026-11-30",
+          "supports": "Em 27/06/2025, o chanceler sérvio agradece ao Brasil o apoio de princípio à preservação da integridade territorial da Sérvia (relato do lado sérvio)."
+        },
+        {
+          "title": "Brazil not ready to acknowledge unilateral independence of Kosovo",
+          "organization": "Governo da República da Sérvia (srbija.gov.rs)",
+          "url": "https://www.srbija.gov.rs/vest/en/44733/brazil-not-ready-to-acknowledge-unilateral-independence-of-kosovo.php",
+          "accessed": "2026-11-30",
+          "supports": "Em 01/04/2008, após reunião com o chanceler Celso Amorim, o chanceler sérvio relata a relutância do Brasil em reconhecer o Kosovo (origem histórica da posição)."
+        }
+      ],
+      "verified": true,
+      "notes": "A fonte brasileira primária aberta é o informe do MRE enviado ao Senado em 2025. A página bilateral do Itamaraty (gov.br/mre) exigiu CAPTCHA e não pôde ser aberta. Não foi encontrado nenhum sinal de mudança da posição até a data de referência. Essa posição é coerente com o grafo, que trata o Kosovo como parte da Sérvia (SRB)."
+    },
+    {
+      "id": "fact:bwa-zmb-kazungula",
+      "statement": "Botsuana e Zâmbia têm uma fronteira curtíssima em Kazungula, no Rio Zambeze, de cerca de 150 m entre as duas tríplices fronteiras com a Namíbia e o Zimbábue. A Ponte de Kazungula (cerca de 923 m) liga os dois países sobre o Zambeze e foi inaugurada em 10 de maio de 2021.",
+      "sources": [
+        {
+          "title": "Double Tripoint in Southern Africa",
+          "organization": "NASA Earth Observatory (science.nasa.gov)",
+          "url": "https://science.nasa.gov/earth/earth-observatory/double-tripoint-in-southern-africa-85867",
+          "accessed": "2026-11-30",
+          "supports": "No Rio Zambeze, as duas tríplices fronteiras (Botsuana–Zâmbia–Namíbia e Botsuana–Zâmbia–Zimbábue) ficam separadas por cerca de 150 m (490 pés). Imagem de 13/05/2015; página atualizada em 31/01/2026."
+        },
+        {
+          "title": "US$259m Kazungula Bridge and One Stop Border Post commissioned, paving way for enhanced SADC integration",
+          "organization": "Comunidade de Desenvolvimento da África Austral (SADC)",
+          "url": "https://www.sadc.int/latest-news/us259m-kazungula-bridge-and-one-stop-border-post-commissioned-paving-way-enhanced-sadc",
+          "accessed": "2026-11-30",
+          "supports": "A ponte sobre o Rio Zambeze e os postos de fronteira únicos entre Botsuana e Zâmbia foram inaugurados em 10 de maio de 2021 pelos presidentes Mokgweetsi Masisi e Edgar Lungu."
+        },
+        {
+          "title": "Inauguration du pont transfrontalier de Kazungula",
+          "organization": "Direction générale du Trésor (Ministério da Economia da França)",
+          "url": "https://www.tresor.economie.gouv.fr/Articles/2021/05/14/inauguration-du-pont-transfrontalier-de-kazungula",
+          "accessed": "2026-11-30",
+          "supports": "Ponte inaugurada na segunda-feira, 10 de maio de 2021, ligando Botsuana e Zâmbia sobre o Zambeze; 923 m de comprimento e 18,5 m de largura."
+        }
+      ],
+      "verified": true,
+      "notes": "O CIA World Factbook não pôde ser usado: em https://www.cia.gov/the-world-factbook/ a CIA informa que a publicação foi descontinuada (\"has sunset\", 04/02/2026), e a página de Botsuana não exibe mais os dados de fronteira. O comprimento de cerca de 150 m vem da NASA e é aproximado. A SADC dá 929 para o comprimento da ponte (sem unidade); o Tesouro francês dá 923 m. A extensão da ponte não é o comprimento da fronteira: a ponte é bem mais longa que o trecho de fronteira."
+    }
+  ]
+}

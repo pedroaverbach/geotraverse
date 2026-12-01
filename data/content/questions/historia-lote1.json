@@ -1,0 +1,1376 @@
+{
+  "questions": [
+    {
+      "id": "q-hist-0001",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Em 1991, a República Socialista Federativa da Iugoslávia era formada por seis repúblicas. Quais Estados hoje membros da ONU cujo território integrava a Iugoslávia socialista em 1991 correspondem a essas repúblicas? (Kosovo, então província autônoma de uma das repúblicas e hoje sem assento na ONU, não conta como resposta separada.)",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:SVN",
+        "country:HRV",
+        "country:BIH",
+        "country:SRB",
+        "country:MNE",
+        "country:MKD"
+      ],
+      "map": null,
+      "explanation": "A federação iugoslava reunia seis repúblicas — Eslovênia, Croácia, Bósnia e Herzegovina, Sérvia, Montenegro e Macedônia — e duas províncias autônomas, Kosovo e Voivodina, ambas dentro da Sérvia. Eslovênia e Croácia declararam independência no mesmo dia, 25 de junho de 1991, e a crise da federação se transformou em guerras que duraram até 1995. Montenegro foi a última a se separar, entrando na ONU em 2006. Kosovo não é membro da ONU, e o jogo segue a posição brasileira, que não reconhece sua independência e o conta como parte da Sérvia.",
+      "hints": [
+        "Conte as repúblicas federadas, não as províncias autônomas.",
+        "Duas delas declararam independência no mesmo dia de junho de 1991; outra só se separou em 2006."
+      ],
+      "primary_concept_id": "concept:dissolucao-da-iugoslavia",
+      "secondary_concept_ids": [
+        "concept:estados-sucessores"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:SVN",
+        "country:HRV",
+        "country:BIH",
+        "country:SRB",
+        "country:MNE",
+        "country:MKD"
+      ],
+      "sources": [
+        {
+          "title": "The Conflicts",
+          "organization": "International Criminal Tribunal for the former Yugoslavia (ICTY)",
+          "url": "https://www.icty.org/en/about/what-former-yugoslavia/conflicts",
+          "accessed": "2026-11-30",
+          "supports": "Composição da RSFI (seis repúblicas e duas províncias autônomas da Sérvia) e independência de Eslovênia e Croácia em 25/6/1991"
+        },
+        {
+          "title": "Member States",
+          "organization": "Nações Unidas",
+          "url": "https://www.un.org/en/about-us/member-states",
+          "accessed": "2026-11-30",
+          "supports": "As seis repúblicas sucessoras são membros da ONU (Montenegro admitido em 28/6/2006); Kosovo não consta da lista"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferida no site do TPII ('The Conflicts') a lista das seis repúblicas e das duas províncias autônomas e a data de 25/6/1991; conferida na lista oficial de Estados-membros da ONU a presença das seis (com datas de admissão) e a ausência de Kosovo. A exclusão de Kosovo segue também data/policy/land-policy.json."
+    },
+    {
+      "id": "q-hist-0002",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Qual tratado do pós-Primeira Guerra fixou as fronteiras da Hungria independente, deixando fora delas cerca de dois terços do território do antigo Reino da Hungria — inclusive a Transilvânia, entregue à Romênia?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:trianon"
+      ],
+      "map": null,
+      "explanation": "O Tratado de Trianon, de 4 de junho de 1920, foi a paz dos Aliados com a Hungria após o colapso da monarquia austro-húngara. A Hungria perdeu cerca de dois terços de seu território e população: a Transilvânia e parte do Banato foram para a Romênia, a Eslováquia e a Rutênia para a Tchecoslováquia, a Croácia-Eslavônia para o Reino dos Sérvios, Croatas e Eslovenos e o Burgenland para a Áustria. Como muitos magiares ficaram fora das novas fronteiras, a Hungria passou imediatamente a lutar pela revisão do tratado; recuperou parte dessas áreas no início da Segunda Guerra, mas voltou às linhas de Trianon pelo Tratado de Paris de 1947.",
+      "hints": [
+        "Foi um dos tratados da Conferência de Paz de Paris, cada um firmado com um país vencido diferente.",
+        "Leva o nome de um palácio situado no parque de Versalhes."
+      ],
+      "primary_concept_id": "treaty:trianon",
+      "secondary_concept_ids": [
+        "concept:dissolucao-da-austria-hungria",
+        "concept:revisionismo-territorial"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "treaty:trianon",
+        "country:HUN",
+        "country:ROU",
+        "treaty:tratados-de-paris-1947"
+      ],
+      "sources": [
+        {
+          "title": "Trianon, Treaty of",
+          "organization": "The Columbia Encyclopedia, 6th ed. (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/doc/1E1-TrianonTr.html",
+          "accessed": "2026-11-30",
+          "supports": "Data, partes, perdas territoriais (cerca de 2/3), Estados beneficiados, revisionismo e retorno às fronteiras em 1947"
+        },
+        {
+          "title": "World War I Peace Treaties",
+          "organization": "Encyclopedia of Genocide and Crimes Against Humanity (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/world-war-i-peace-treaties",
+          "accessed": "2026-11-30",
+          "supports": "Data de assinatura (4/6/1920)"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferidos na Columbia Encyclopedia (Encyclopedia.com) data, local, perda de cerca de dois terços do território e da população, destino de Transilvânia, Eslováquia/Rutênia, Croácia-Eslavônia e Burgenland, e o retorno às fronteiras em 1947; data confirmada também na Encyclopedia of Genocide and Crimes Against Humanity."
+    },
+    {
+      "id": "q-hist-0003",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Qual tratado, assinado em agosto de 1920 entre os Aliados e o governo do sultão otomano, previa o reconhecimento de uma Armênia independente — com fronteira a ser arbitrada pelo presidente dos EUA — e um processo que poderia levar à independência curda, mas nunca chegou a ser aplicado?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:sevres"
+      ],
+      "map": null,
+      "explanation": "O Tratado de Sèvres (10 de agosto de 1920) desmembrava o Império Otomano: as províncias árabes passavam ao sistema de mandatos, os Estreitos ficavam sob uma comissão internacional e a Turquia reconhecia a Armênia como Estado livre e independente. Os artigos 62 a 64 previam autonomia para as áreas curdas a leste do Eufrates, com possibilidade de independência por decisão da Liga das Nações. Os nacionalistas de Mustafa Kemal rejeitaram o tratado e lançaram-se em guerras contra a Grécia e a Armênia para recuperar os territórios perdidos; Sèvres nunca foi ratificado nem aplicado e acabou substituído pelo Tratado de Lausanne (1923).",
+      "hints": [
+        "Foi o tratado de paz dos Aliados com o Império Otomano derrotado na Primeira Guerra.",
+        "Leva o nome de uma cidade francesa conhecida por sua manufatura de porcelana."
+      ],
+      "primary_concept_id": "treaty:sevres",
+      "secondary_concept_ids": [
+        "concept:dissolucao-do-imperio-otomano",
+        "concept:questao-curda",
+        "concept:questao-armenia"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:oriente-medio",
+        "region:europa"
+      ],
+      "entity_ids": [
+        "treaty:sevres",
+        "treaty:lausanne",
+        "country:TUR",
+        "country:ARM"
+      ],
+      "sources": [
+        {
+          "title": "Treaty of Sèvres",
+          "organization": "Encyclopedia of the Modern Middle East and North Africa, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/topic/Treaty_of_Sevres.aspx",
+          "accessed": "2026-11-30",
+          "supports": "Data, partes, mandatos, Estreitos, não ratificação e substituição por Lausanne"
+        },
+        {
+          "title": "Treaty of Sèvres (excertos: artigos 88–93 e 230)",
+          "organization": "Armenian National Institute",
+          "url": "https://www.armenian-genocide.org/Affirmation.236/current_category.49/offset.50/affirmation_detail.html",
+          "accessed": "2026-11-30",
+          "supports": "Artigos 88–89: reconhecimento da Armênia e arbitragem da fronteira pelo presidente dos EUA"
+        },
+        {
+          "title": "Traité de Sèvres (1920)",
+          "organization": "L'aménagement linguistique dans le monde — CEFAN, Université Laval",
+          "url": "https://axl.cefan.ulaval.ca/asie/turquie-sevres.htm",
+          "accessed": "2026-11-30",
+          "supports": "Artigos 62–64 (autonomia e eventual independência curda) e substituição por Lausanne"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferidos: verbete da Encyclopedia of the Modern Middle East and North Africa (data, cláusulas gerais, não ratificação, Lausanne); texto dos artigos 88–93 no site do Armenian National Institute; resumo dos artigos 62–64 e da rejeição kemalista no site da CEFAN/Université Laval."
+    },
+    {
+      "id": "q-hist-0004",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Ordene cronologicamente, do mais antigo ao mais recente, os tratados de paz que os Aliados firmaram com estes vencidos da Primeira Guerra Mundial: a Hungria, a Turquia (o acordo definitivo, não o de 1920), a Alemanha e a Áustria.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:versalhes",
+        "treaty:saint-germain",
+        "treaty:trianon",
+        "treaty:lausanne"
+      ],
+      "map": null,
+      "explanation": "Versalhes (28 de junho de 1919) tratou da Alemanha, e Saint-Germain-en-Laye (10 de setembro de 1919), da Áustria. A paz com a Hungria, em Trianon, só veio em 4 de junho de 1920, depois de um ano de turbulência no país. Com os otomanos, o Tratado de Sèvres (agosto de 1920) foi rejeitado pelos nacionalistas turcos, e apenas o Tratado de Lausanne (24 de julho de 1923) fechou o ciclo, após a vitória kemalista — o que mostra que a paz de 1919 não foi um ato único, mas uma série de acordos separados.",
+      "hints": [
+        "O primeiro foi assinado no Salão dos Espelhos de um palácio real francês.",
+        "O último só veio depois que uma guerra de independência anulou o tratado anterior com o mesmo país."
+      ],
+      "primary_concept_id": "concept:tratados-da-primeira-guerra",
+      "secondary_concept_ids": [
+        "concept:dissolucao-da-austria-hungria",
+        "concept:dissolucao-do-imperio-otomano"
+      ],
+      "difficulty": 4,
+      "region_ids": [
+        "region:europa",
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "treaty:versalhes",
+        "treaty:saint-germain",
+        "treaty:trianon",
+        "treaty:lausanne",
+        "treaty:sevres"
+      ],
+      "sources": [
+        {
+          "title": "World War I Peace Treaties",
+          "organization": "Encyclopedia of Genocide and Crimes Against Humanity (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/world-war-i-peace-treaties",
+          "accessed": "2026-11-30",
+          "supports": "Datas de Versalhes (28/6/1919), Saint-Germain (10/9/1919), Trianon (4/6/1920), Sèvres (10/8/1920) e Lausanne (24/7/1923)"
+        },
+        {
+          "title": "Versailles, Treaty of",
+          "organization": "Dictionary of American History (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/history/modern-europe/treaties-and-alliances/treaty-versailles",
+          "accessed": "2026-11-30",
+          "supports": "Versalhes assinado em 28/6/1919 no Salão dos Espelhos"
+        },
+        {
+          "title": "Saint-Germain, treaty of",
+          "organization": "The Oxford Companion to British History (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/history/modern-europe/treaties-and-alliances/treaty-saint-germain",
+          "accessed": "2026-11-30",
+          "supports": "Saint-Germain: paz com a Áustria em 10/9/1919"
+        },
+        {
+          "title": "Lausanne Conference",
+          "organization": "The Oxford Companion to British History (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/history/modern-europe/british-and-irish-history/lausanne-conference",
+          "accessed": "2026-11-30",
+          "supports": "Lausanne (24/7/1923) substituiu Sèvres"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Datas conferidas no verbete 'World War I Peace Treaties' e cruzadas com os verbetes específicos de Versalhes (Dictionary of American History), Saint-Germain e Lausanne (Oxford Companion to British History). Ordem inequívoca: jun/1919 < set/1919 < jun/1920 < jul/1923."
+    },
+    {
+      "id": "q-hist-0005",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Qual acordo, rubricado em Ohio (EUA) em novembro de 1995 e assinado em Paris em dezembro, encerrou a guerra na Bósnia e organizou o país em duas entidades — a Federação da Bósnia e Herzegovina e a República Srpska?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:dayton"
+      ],
+      "map": null,
+      "explanation": "O Acordo-Quadro Geral para a Paz na Bósnia e Herzegovina foi rubricado em Dayton em 21 de novembro de 1995 e assinado em Paris em 14 de dezembro pela Bósnia e Herzegovina, pela Croácia e pela República Federal da Iugoslávia, que firmou em nome da República Srpska as partes que lhe diziam respeito. Ele manteve a Bósnia como Estado soberano dentro de suas fronteiras internacionais, mas dividido em duas entidades. Os combates haviam cessado em outubro de 1995, três meses depois do genocídio de Srebrenica.",
+      "hints": [
+        "O acordo leva o nome da cidade americana onde foi negociado, não da cidade onde foi assinado.",
+        "Além da Bósnia, assinaram a Croácia e a República Federal da Iugoslávia."
+      ],
+      "primary_concept_id": "treaty:dayton",
+      "secondary_concept_ids": [
+        "concept:dissolucao-da-iugoslavia",
+        "concept:guerra-da-bosnia"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "treaty:dayton",
+        "country:BIH",
+        "country:HRV",
+        "country:SRB",
+        "event:genocidio-de-srebrenica"
+      ],
+      "sources": [
+        {
+          "title": "Bosnia and Herzegovina — UNMIBH — Background",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/unmibh/background.html",
+          "accessed": "2026-11-30",
+          "supports": "Datas de rubrica (21/11/1995) e assinatura (14/12/1995), signatários, duas entidades e fim dos combates em 11/10/1995"
+        },
+        {
+          "title": "About the 1995 Genocide in Srebrenica",
+          "organization": "Nações Unidas",
+          "url": "https://www.un.org/en/observances/srebrenica-genocide-commemoration-day/about",
+          "accessed": "2026-11-30",
+          "supports": "Data do genocídio de Srebrenica (julho de 1995)"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferidos na página de background da UNMIBH (ONU) as datas, os signatários, o papel da RFI pela República Srpska e as duas entidades; data de Srebrenica conferida na página da ONU sobre o genocídio."
+    },
+    {
+      "id": "q-hist-0006",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Qual crime de massa, cometido em julho de 1995 por forças sérvio-bósnias num enclave do leste da Bósnia que o Conselho de Segurança declarara 'área segura' em 1993, foi qualificado como genocídio tanto pelo Tribunal Penal Internacional para a ex-Iugoslávia quanto pela Corte Internacional de Justiça?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "event"
+      ],
+      "correct_entity_ids": [
+        "event:genocidio-de-srebrenica"
+      ],
+      "map": null,
+      "explanation": "Em 11 de julho de 1995, forças comandadas por Ratko Mladić tomaram Srebrenica, declarada 'área segura' pela Resolução 819 (1993) e guarnecida por um pequeno contingente da UNPROFOR. Até 8 mil homens e meninos bósnios muçulmanos foram mortos ou desapareceram, executados de forma sistemática, e cerca de 30 mil mulheres, crianças e idosos foram transferidos à força. Em 2004 a Câmara de Apelações do TPII confirmou que houve genocídio (caso Krstić), conclusão também adotada pela CIJ. Kofi Annan disse que a tragédia assombraria para sempre a história da ONU, e em 2024 a Assembleia Geral instituiu o 11 de julho como dia internacional de reflexão sobre o genocídio.",
+      "hints": [
+        "O enclave, no leste da Bósnia, era protegido apenas por um pequeno contingente da UNPROFOR.",
+        "O comandante sérvio-bósnio da operação, Ratko Mladić, foi condenado pelo crime."
+      ],
+      "primary_concept_id": "event:genocidio-de-srebrenica",
+      "secondary_concept_ids": [
+        "concept:genocidio",
+        "concept:guerra-da-bosnia",
+        "concept:areas-seguras-da-onu"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "event:genocidio-de-srebrenica",
+        "country:BIH",
+        "event:cerco-de-sarajevo"
+      ],
+      "sources": [
+        {
+          "title": "About the 1995 Genocide in Srebrenica",
+          "organization": "Nações Unidas",
+          "url": "https://www.un.org/en/observances/srebrenica-genocide-commemoration-day/about",
+          "accessed": "2026-11-30",
+          "supports": "Resolução 819, queda em 11/7/1995, até 8 mil vítimas, 30 mil transferidos, qualificação pelo TPII e pela CIJ, declaração de Annan e resolução 78/282 (2024)"
+        },
+        {
+          "title": "Appeals Chamber Judgement in the Case the Prosecutor v. Radislav Krstić (comunicado de 19/4/2004)",
+          "organization": "International Criminal Tribunal for the former Yugoslavia (ICTY)",
+          "url": "https://www.icty.org/en/press/appeals-chamber-judgement-case-prosecutor-v-radislav-krstic",
+          "accessed": "2026-11-30",
+          "supports": "Câmara de Apelações do TPII (19/4/2004): 'genocide was committed in Srebrenica in 1995'"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferidos na página oficial da ONU sobre o genocídio de Srebrenica (números, datas, resoluções e qualificação por TPII e CIJ) e no comunicado do TPII sobre o acórdão de apelação Krstić. Tema sensível: números citados como 'até 8 mil', conforme a ONU."
+    },
+    {
+      "id": "q-hist-0007",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Em 8 de dezembro de 1991, numa residência isolada numa floresta perto de Brest, os líderes de três repúblicas soviéticas assinaram o acordo que declarava que a URSS deixara de existir e criava a Comunidade de Estados Independentes. Quais Estados atuais correspondem a essas três repúblicas signatárias?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:RUS",
+        "country:UKR",
+        "country:BLR"
+      ],
+      "map": null,
+      "explanation": "O Acordo de Belavezha foi assinado por Boris Iéltsin (Rússia), Leonid Kravchuk (Ucrânia) e Stanislau Shushkevich (Belarus). Os signatários alegaram ter autoridade para dissolver a URSS por serem as três fundadoras da União de 1922 que ainda existiam. Ainda em dezembro, outras oito repúblicas aderiram à CEI, e em 25 de dezembro de 1991 a bandeira soviética foi arriada do Kremlin. Curiosamente, Ucrânia e Belarus já tinham assento próprio na ONU desde 1945, ao lado da URSS.",
+      "hints": [
+        "Pense nas repúblicas eslavas da União Soviética.",
+        "Os signatários alegaram ser as fundadoras restantes do tratado da União de 1922."
+      ],
+      "primary_concept_id": "concept:dissolucao-da-urss",
+      "secondary_concept_ids": [
+        "treaty:acordo-de-belavezha",
+        "concept:estados-sucessores"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:RUS",
+        "country:UKR",
+        "country:BLR",
+        "treaty:acordo-de-belavezha"
+      ],
+      "sources": [
+        {
+          "title": "Belovezh Accords",
+          "organization": "Encyclopedia of Russian History, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/belovezh-accords",
+          "accessed": "2026-11-30",
+          "supports": "Data, local, signatários, argumento das fundadoras de 1922, adesão de mais oito repúblicas e arriamento da bandeira em 25/12/1991"
+        },
+        {
+          "title": "Belavezha Agreement",
+          "organization": "Internet Encyclopedia of Ukraine — Canadian Institute of Ukrainian Studies",
+          "url": "https://www.encyclopediaofukraine.com/pages%5CB%5CE%5CBelavezhaAgreement.htm",
+          "accessed": "2026-11-30",
+          "supports": "Signatários (Shushkevich, Iéltsin, Kravchuk) e conteúdo dos documentos"
+        },
+        {
+          "title": "Member States",
+          "organization": "Nações Unidas",
+          "url": "https://www.un.org/en/about-us/member-states",
+          "accessed": "2026-11-30",
+          "supports": "Ucrânia e Belarus admitidas na ONU em 24/10/1945"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferidos no verbete da Encyclopedia of Russian History (Gale) e na Internet Encyclopedia of Ukraine os signatários, a data e o conteúdo; datas de admissão de Ucrânia e Belarus conferidas na lista de membros da ONU."
+    },
+    {
+      "id": "q-hist-0008",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Ordene cronologicamente, do mais antigo ao mais recente, estes marcos da perseguição e do extermínio dos judeus pelo regime nazista: (a) a reunião de altos funcionários numa vila nos arredores de Berlim para coordenar a 'Solução Final'; (b) a revolta armada de judeus no maior gueto da Europa ocupada pelos alemães; (c) as leis raciais anunciadas durante um comício do Partido Nazista; (d) o pogrom em toda a Alemanha que destruiu mais de 1.400 sinagogas.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": [
+        "event"
+      ],
+      "correct_entity_ids": [
+        "event:leis-de-nuremberg",
+        "event:noite-dos-cristais",
+        "event:conferencia-de-wannsee",
+        "event:levante-do-gueto-de-varsovia"
+      ],
+      "map": null,
+      "explanation": "As Leis de Nuremberg (15 de setembro de 1935) deram base legal à exclusão dos judeus da cidadania alemã. A Noite dos Cristais (9–10 de novembro de 1938) marcou a passagem à violência aberta em escala nacional, com sinagogas incendiadas e cerca de 26 mil homens judeus enviados a campos de concentração. Em 20 de janeiro de 1942, a Conferência de Wannsee coordenou entre os órgãos do Estado a 'Solução Final', quando os fuzilamentos em massa no Leste já estavam em curso. O Levante do Gueto de Varsóvia, iniciado em 19 de abril de 1943, foi a maior revolta judaica da guerra e foi esmagado em maio.",
+      "hints": [
+        "A sequência vai da exclusão legal à violência aberta e, depois, ao extermínio coordenado.",
+        "Dois dos episódios ocorreram antes da Segunda Guerra; dois, durante."
+      ],
+      "primary_concept_id": "concept:holocausto",
+      "secondary_concept_ids": [
+        "concept:genocidio"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "event:leis-de-nuremberg",
+        "event:noite-dos-cristais",
+        "event:conferencia-de-wannsee",
+        "event:levante-do-gueto-de-varsovia",
+        "event:massacre-de-babi-yar"
+      ],
+      "sources": [
+        {
+          "title": "The Nuremberg Race Laws",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/nuremberg-laws",
+          "accessed": "2026-11-30",
+          "supports": "Leis de Nuremberg anunciadas em 15/9/1935 num comício do partido"
+        },
+        {
+          "title": "Kristallnacht",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/kristallnacht",
+          "accessed": "2026-11-30",
+          "supports": "Noite dos Cristais em 9–10/11/1938; mais de 1.400 sinagogas; cerca de 26 mil presos"
+        },
+        {
+          "title": "Wannsee Conference and the \"Final Solution\"",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/wannsee-conference-and-the-final-solution",
+          "accessed": "2026-11-30",
+          "supports": "Conferência de Wannsee em 20/1/1942, numa vila do subúrbio de Berlim"
+        },
+        {
+          "title": "Warsaw Ghetto Uprising",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/warsaw-ghetto-uprising",
+          "accessed": "2026-11-30",
+          "supports": "Levante do Gueto de Varsóvia de 19/4 a 16/5/1943; maior revolta judaica da guerra; maior gueto da Europa ocupada"
+        },
+        {
+          "title": "Mass Shootings at Babyn Yar (Babi Yar)",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/kiev-and-babi-yar",
+          "accessed": "2026-11-30",
+          "supports": "Fuzilamentos em massa de setembro de 1941, anteriores a Wannsee"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Cada data foi conferida no verbete correspondente da Holocaust Encyclopedia (USHMM). Ordem inequívoca: 1935 < 1938 < 1942 < 1943. Os eventos são descritos sem o nome no enunciado para exigir identificação além da ordenação."
+    },
+    {
+      "id": "q-hist-0009",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Durante o genocídio armênio, comboios de deportados da Anatólia eram conduzidos a pé até campos no deserto, no sul do Império Otomano. Entre abril e dezembro de 1916, dois desses locais — Ras ul-Ayn, ao norte, e Deir ez-Zor, às margens do Eufrates — tornaram-se cenário de massacres sistemáticos. Em que Estado atual ficam ambos?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:SYR"
+      ],
+      "map": null,
+      "explanation": "Na segunda fase do genocídio, em 1916, o governo do Comitê União e Progresso (os Jovens Turcos) ordenou a liquidação dos deportados concentrados ao longo do Eufrates e em Deir ez-Zor, no deserto sírio; os massacres em Ras ul-Ayn e Deir ez-Zor custaram centenas de milhares de vidas. Segundo o Museu Memorial do Holocausto dos EUA, entre 664 mil e 1,2 milhão de armênios otomanos morreram em 1915–1916, muitos nas regiões desérticas do sul do império ou a caminho delas — hoje norte e leste da Síria, Iraque e norte da Arábia Saudita. A República da Turquia reconhece as mortes, mas rejeita oficialmente a qualificação de genocídio e as apresenta como consequência de uma realocação em tempo de guerra — posição contestada pela documentação reunida por historiadores e instituições de memória.",
+      "hints": [
+        "Os deportados eram empurrados para o sul, rumo às províncias árabes do império.",
+        "O Eufrates atravessa esse país depois de sair da Turquia e antes de entrar no Iraque."
+      ],
+      "primary_concept_id": "event:genocidio-armenio",
+      "secondary_concept_ids": [
+        "concept:genocidio",
+        "concept:dissolucao-do-imperio-otomano"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "event:genocidio-armenio",
+        "country:SYR",
+        "country:TUR",
+        "country:ARM"
+      ],
+      "sources": [
+        {
+          "title": "The Extermination of Ottoman Armenians by the Young Turk Regime (1915-1916)",
+          "organization": "Sciences Po — Mass Violence and Resistance (Online Encyclopedia of Mass Violence)",
+          "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/extermination-ottoman-armenians-young-turk-regime-1915-1916.html",
+          "accessed": "2026-11-30",
+          "supports": "Deportações para Der el-Zor no deserto sírio; massacres sistemáticos em Ras ul-Ayn e Der el-Zor de abril a dezembro de 1916, com centenas de milhares de mortos; ordem de liquidação de fevereiro de 1916"
+        },
+        {
+          "title": "The Armenian Genocide (1915-16): Overview",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview",
+          "accessed": "2026-11-30",
+          "supports": "Período, número de vítimas, perpetradores e regiões desérticas hoje no norte e leste da Síria"
+        },
+        {
+          "title": "The Events of 1915 and the Turkish-Armenian Controversy over History: An Overview",
+          "organization": "Ministério das Relações Exteriores da República da Turquia",
+          "url": "https://www.mfa.gov.tr/the-events-of-1915-and-the-turkish-armenian-controversy-over-history_-an-overview.en.mfa",
+          "accessed": "2026-11-30",
+          "supports": "Posição oficial turca de não aceitar o termo 'genocídio'"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Fontes independentes cruzadas: cronologia da Sciences Po (Mass Violence and Resistance) e verbete do USHMM, para os fatos; página do Ministério das Relações Exteriores da Turquia, para a posição oficial turca, apresentada como posição de Estado e distinguida da evidência histórica."
+    },
+    {
+      "id": "q-hist-0010",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Entre as guerras mundiais, a Tchecoslováquia reunia as terras tchecas (Boêmia, Morávia e parte da Silésia austríaca) e duas regiões tomadas do antigo Reino da Hungria: a de maioria eslovaca e, no extremo leste, a Rutênia Subcarpática. Em quais Estados atuais estão hoje essas regiões?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:CZE",
+        "country:SVK",
+        "country:UKR"
+      ],
+      "map": null,
+      "explanation": "Criada em 1918 sobre os escombros da Áustria-Hungria, a Tchecoslováquia ia da Boêmia, a oeste, à Rutênia Subcarpática, no extremo leste, que manteve pelo Tratado de Trianon. A Hungria anexou a Rutênia em março de 1939, e, depois da guerra, um acordo de 29 de junho de 1945 transferiu a região da Tchecoslováquia restaurada para a Ucrânia soviética — hoje é a província (oblast) da Transcarpátia, no sudoeste da Ucrânia. O restante do país deu origem à Tchéquia e à Eslováquia, admitidas na ONU em janeiro de 1993.",
+      "hints": [
+        "A região mais oriental foi anexada pela Hungria em 1939.",
+        "Em 1945, essa região foi transferida para uma república da União Soviética."
+      ],
+      "primary_concept_id": "concept:fronteiras-da-tchecoslovaquia",
+      "secondary_concept_ids": [
+        "concept:estados-sucessores",
+        "concept:dissolucao-da-austria-hungria"
+      ],
+      "difficulty": 4,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:CZE",
+        "country:SVK",
+        "country:UKR",
+        "treaty:trianon"
+      ],
+      "sources": [
+        {
+          "title": "Czechoslovakia",
+          "organization": "United States Holocaust Memorial Museum — Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/czechoslovakia",
+          "accessed": "2026-11-30",
+          "supports": "Composição da Tchecoslováquia entre as guerras e anexação húngara da Rutênia Subcarpática em março de 1939"
+        },
+        {
+          "title": "Transcarpathia",
+          "organization": "Internet Encyclopedia of Ukraine — Canadian Institute of Ukrainian Studies",
+          "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CT%5CR%5CTranscarpathia.htm",
+          "accessed": "2026-11-30",
+          "supports": "Acordo de 29/6/1945 transferindo a Transcarpátia para a RSS da Ucrânia; oblast corresponde à Rutênia Subcarpática de 1919–38"
+        },
+        {
+          "title": "Transcarpathian Region",
+          "organization": "The Columbia Encyclopedia, 6th ed. (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/transcarpathian-region",
+          "accessed": "2026-11-30",
+          "supports": "Transcarpátia é hoje uma província do sudoeste da Ucrânia"
+        },
+        {
+          "title": "Trianon, Treaty of",
+          "organization": "The Columbia Encyclopedia, 6th ed. (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/doc/1E1-TrianonTr.html",
+          "accessed": "2026-11-30",
+          "supports": "Trianon: a Tchecoslováquia ficou com a Eslováquia e a Rutênia"
+        },
+        {
+          "title": "Member States",
+          "organization": "Nações Unidas",
+          "url": "https://www.un.org/en/about-us/member-states",
+          "accessed": "2026-11-30",
+          "supports": "Tchéquia e Eslováquia admitidas na ONU em 19/1/1993"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Composição interbélica conferida no USHMM; transferência de 1945 conferida na Internet Encyclopedia of Ukraine e na Encyclopaedia Judaica; situação atual da Transcarpátia na Columbia Encyclopedia; datas de admissão na ONU. O enunciado fala de regiões (não de cada hectare) para evitar ambiguidade com pequenos ajustes de fronteira posteriores."
+    },
+    {
+      "id": "q-hist-0011",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Em que ano um golpe em Chipre apoiado pelo regime militar grego derrubou o arcebispo Makarios e, cinco dias depois, a Turquia desembarcou tropas na ilha — crise que também precipitou a queda da ditadura em Atenas?",
+      "answer_type": "year",
+      "answer_categories": [],
+      "correct_number": 1974,
+      "number_tolerance": 0,
+      "map": null,
+      "explanation": "Em 15 de julho de 1974, a Guarda Nacional cipriota, apoiada pelo governo militar grego, derrubou Makarios; em 20 de julho a Turquia invadiu a ilha, alegando defender os cipriotas turcos e restaurar a legalidade. No mesmo dia, o Conselho de Segurança aprovou a Resolução 353, mas uma segunda ofensiva turca, em agosto, levou à ocupação de cerca de um terço da ilha. Em Atenas, o fracasso do golpe e o risco de guerra com a Turquia provocaram a ruptura dentro da junta, e Konstantinos Karamanlis voltou do exílio para assumir como primeiro-ministro em 24 de julho.",
+      "hints": [
+        "Foi na década em que caíram as ditaduras do sul da Europa.",
+        "O golpe e a invasão ocorreram em julho, com cinco dias de intervalo."
+      ],
+      "primary_concept_id": "event:invasao-turca-de-chipre",
+      "secondary_concept_ids": [
+        "concept:questao-de-chipre",
+        "concept:mudanca-de-regime"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa",
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "event:invasao-turca-de-chipre",
+        "country:CYP",
+        "country:TUR",
+        "country:GRC"
+      ],
+      "sources": [
+        {
+          "title": "Foreign Relations of the United States, 1969–1976, Volume XVI, Document 18 (nota editorial sobre Chipre, 1974)",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/historicaldocuments/frus1969-76v16/d18",
+          "accessed": "2026-11-30",
+          "supports": "Golpe de 15/7/1974, invasão de 20/7, Resolução 353 e segunda ofensiva de agosto com ocupação de cerca de um terço da ilha"
+        },
+        {
+          "title": "Foreign Relations of the United States, 1969–1976, Volume XXX, Document 17 (nota editorial)",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/historicaldocuments/frus1969-76v30/d17",
+          "accessed": "2026-11-30",
+          "supports": "Fracasso do golpe e risco de guerra levaram à crise política na Grécia; generais deixaram de obedecer a Ioannides e Karamanlis voltou e assumiu como primeiro-ministro em 24/7/1974"
+        },
+        {
+          "title": "Foreign Relations of the United States, 1977–1980, Volume XXI, Document 163",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/historicaldocuments/frus1977-80v21/d163",
+          "accessed": "2026-11-30",
+          "supports": "Justificativa turca de restaurar a legalidade"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Datas e sequência conferidas em notas editoriais e documentos da série Foreign Relations of the United States (Office of the Historian). A alegação turca é apresentada como alegação."
+    },
+    {
+      "id": "q-hist-0012",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Qual acordo de março de 1975 fixou o talvegue do Shatt al-Arab como fronteira entre Irã e Iraque — encerrando a crise aberta quando o Irã denunciou o tratado de 1937 — e foi renunciado pelo Iraque em setembro de 1980, pouco antes de invadir o Irã?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:acordo-de-argel-1975"
+      ],
+      "map": null,
+      "explanation": "O tratado de 1937 mantinha a fronteira, em quase todo o percurso, na margem iraniana do Shatt al-Arab, deixando o canal sob controle iraquiano; o Irã o denunciou em 1969, e seguiram-se choques fronteiriços a partir de 1971. Em 6 de março de 1975, com mediação argelina, os dois países anunciaram a adoção do talvegue como fronteira, formalizada num tratado assinado em Bagdá em junho. Em setembro de 1980, o Iraque renunciou ao acordo e invadiu o Irã, iniciando uma guerra que só terminaria em 1988; desde 1990, porém, os dois países observam de fato o talvegue como fronteira.",
+      "hints": [
+        "O rio em questão é formado pela confluência do Tigre e do Eufrates.",
+        "Foi anunciado numa capital norte-africana, com mediação do país anfitrião."
+      ],
+      "primary_concept_id": "treaty:acordo-de-argel-1975",
+      "secondary_concept_ids": [
+        "conflict:guerra-ira-iraque",
+        "concept:fronteiras-fluviais"
+      ],
+      "difficulty": 4,
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "treaty:acordo-de-argel-1975",
+        "country:IRN",
+        "country:IRQ",
+        "conflict:guerra-ira-iraque"
+      ],
+      "sources": [
+        {
+          "title": "Algiers Agreement (1975)",
+          "organization": "Encyclopedia of the Modern Middle East and North Africa, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/algiers-agreement-1975",
+          "accessed": "2026-11-30",
+          "supports": "Anúncio de 6/3/1975, talvegue, denúncia iraniana do tratado de 1937 em 1969, choques desde 1971, tratado de Bagdá, renúncia iraquiana em setembro de 1980 e observância de fato desde 1990"
+        },
+        {
+          "title": "United Nations Iran-Iraq Military Observer Group (UNIIMOG) — Background",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/uniimogbackgr.html",
+          "accessed": "2026-11-30",
+          "supports": "Início da guerra em setembro de 1980 e cessar-fogo de 1988"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferidos no verbete 'Algiers Agreement (1975)' da Encyclopedia of the Modern Middle East and North Africa e na página da UNIIMOG (ONU). O detalhe sobre o fim do apoio iraniano aos curdos foi deixado de fora por não constar das fontes abertas. Distrator homônimo cadastrado: Acordo de Argel (2000)."
+    },
+    {
+      "id": "q-hist-0013",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Em que ano entrou em vigor o cessar-fogo que encerrou a Guerra Irã–Iraque, com base na Resolução 598 do Conselho de Segurança? Pense na sequência: o Iraque saiu da guerra com dívidas enormes com credores do Golfo, e a recusa do Kuwait em perdoá-las está entre as causas da invasão do emirado.",
+      "answer_type": "year",
+      "answer_categories": [],
+      "correct_number": 1988,
+      "number_tolerance": 0,
+      "map": null,
+      "explanation": "A Resolução 598 foi aprovada em julho de 1987, mas o Irã só a aceitou formalmente em 17 de julho de 1988, e o cessar-fogo entrou em vigor em 20 de agosto de 1988, supervisionado pela missão da ONU UNIIMOG. O Iraque terminou a guerra com o Estado intacto, mas devendo cerca de 37 bilhões de dólares a credores do Golfo. Saddam Hussein exigiu que Kuwait e Emirados perdoassem a dívida; diante da recusa kuwaitiana, e somando antigas disputas sobre as ilhas Warbah e Bubiyan, o Iraque invadiu o Kuwait em 2 de agosto de 1990, o que levou à Guerra do Golfo de 1991.",
+      "hints": [
+        "O Irã aceitou a resolução poucas semanas depois de um cruzador americano derrubar por engano um avião comercial iraniano.",
+        "Foi no fim da mesma década em que a guerra começou."
+      ],
+      "primary_concept_id": "conflict:guerra-ira-iraque",
+      "secondary_concept_ids": [
+        "conflict:guerra-do-golfo",
+        "concept:causalidade-de-conflitos"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "conflict:guerra-ira-iraque",
+        "conflict:guerra-do-golfo",
+        "country:IRN",
+        "country:IRQ",
+        "country:KWT"
+      ],
+      "sources": [
+        {
+          "title": "United Nations Iran-Iraq Military Observer Group (UNIIMOG) — Background",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/uniimogbackgr.html",
+          "accessed": "2026-11-30",
+          "supports": "Resolução 598 (1987), aceitação iraniana em 17/7/1988, abate do avião iraniano em 3/7/1988 e cessar-fogo em 20/8/1988"
+        },
+        {
+          "title": "The Gulf War, 1991",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1989-1992/gulf-war",
+          "accessed": "2026-11-30",
+          "supports": "Dívidas iraquianas (US$ 37 bilhões), recusa do Kuwait, disputa sobre Warbah e Bubiyan e invasão de 2/8/1990"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferidos na página de background da UNIIMOG (ONU) e no texto 'The Gulf War, 1991' do Office of the Historian. Tolerância zero porque a pergunta testa a ligação causal entre o fim da guerra (1988) e a invasão do Kuwait (1990)."
+    },
+    {
+      "id": "q-hist-0014",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Qual documento de julho de 1953, firmado por comandantes militares — e não por governos —, suspendeu as hostilidades na península coreana, criou uma faixa desmilitarizada de 4 km de largura e nunca foi substituído por um tratado de paz?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:armisticio-da-coreia"
+      ],
+      "map": null,
+      "explanation": "O Acordo de Armistício foi assinado em Panmunjom em 27 de julho de 1953 pelo comandante do Comando da ONU, de um lado, e pelos comandantes do Exército Popular da Coreia e dos Voluntários do Povo Chinês, do outro. Por ser um documento puramente militar, nenhum Estado é signatário. Ele suspendeu as hostilidades, retirou as forças de uma faixa de 4 mil metros — a Zona Desmilitarizada —, organizou a troca de prisioneiros e criou a Comissão Militar do Armistício. Como não é um tratado de paz, a guerra iniciada em 1950 nunca foi encerrada formalmente.",
+      "hints": [
+        "Seus signatários foram o Comando da ONU, o Exército Popular da Coreia e os 'voluntários' chineses.",
+        "O nome do documento descreve uma suspensão das hostilidades, não a paz."
+      ],
+      "primary_concept_id": "treaty:armisticio-da-coreia",
+      "secondary_concept_ids": [
+        "concept:guerra-da-coreia",
+        "concept:guerra-fria"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "treaty:armisticio-da-coreia",
+        "country:KOR",
+        "country:PRK"
+      ],
+      "sources": [
+        {
+          "title": "Armistice Agreement for the Restoration of the South Korean State (1953)",
+          "organization": "U.S. National Archives — Milestone Documents",
+          "url": "https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state",
+          "accessed": "2026-11-30",
+          "supports": "Data, local, signatários militares, ausência de Estados signatários, zona de 4.000 m, comissão militar e ausência de tratado de paz"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferido na página 'Milestone Documents' dos Arquivos Nacionais dos EUA, que reproduz e comenta o texto do armistício. Distratores relevantes no catálogo: Acordos de Genebra (1954) e Acordos de Paz de Paris (1973)."
+    },
+    {
+      "id": "q-hist-0015",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Depois da queda da guarnição francesa de Dien Bien Phu, quais acordos de 1954 estabeleceram um cessar-fogo na Indochina e a divisão provisória do Vietnã no paralelo 17?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:acordos-de-genebra-1954"
+      ],
+      "map": null,
+      "explanation": "Em 7 de maio de 1954, Dien Bien Phu caiu após quatro meses de cerco pelas forças de Ho Chi Minh, e a França decidiu sair da região. Em meados de 1954, França, Viet Minh, Estados Unidos e China reuniram-se numa conferência que produziu dois acordos: um cessar-fogo com a divisão temporária do Vietnã no paralelo 17, com as forças francesas no Sul e as de Ho Chi Minh no Norte, e o compromisso de que nenhuma das metades aderiria a alianças externas. A divisão, pensada como provisória, abriu caminho para o envolvimento crescente dos EUA no Vietnã do Sul, que só terminaria duas décadas depois.",
+      "hints": [
+        "Foram negociados numa conferência internacional numa cidade suíça.",
+        "Laos e Camboja já eram independentes; a questão central era o Vietnã."
+      ],
+      "primary_concept_id": "treaty:acordos-de-genebra-1954",
+      "secondary_concept_ids": [
+        "concept:descolonizacao",
+        "concept:guerra-fria"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "treaty:acordos-de-genebra-1954",
+        "country:VNM",
+        "country:FRA",
+        "country:LAO",
+        "country:KHM"
+      ],
+      "sources": [
+        {
+          "title": "Dien Bien Phu & the Fall of French Indochina, 1954",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1953-1960/dien-bien-phu",
+          "accessed": "2026-11-30",
+          "supports": "Queda de Dien Bien Phu em 7/5/1954, conferência de meados de 1954, os dois acordos, paralelo 17, independência de Laos (1949) e Camboja (1953) e compromisso crescente dos EUA"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferido no texto 'Dien Bien Phu & the Fall of French Indochina, 1954' do Office of the Historian. Distrator homônimo cadastrado: Acordos de Genebra (1988)."
+    },
+    {
+      "id": "q-hist-0016",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Em que ano a porção oriental do Paquistão se separou e formou um novo Estado, depois da repressão do exército paquistanês aos protestos, da fuga em massa de refugiados para a Índia e de uma guerra indo-paquistanesa iniciada em dezembro?",
+      "answer_type": "year",
+      "answer_categories": [],
+      "correct_number": 1971,
+      "number_tolerance": 0,
+      "map": null,
+      "explanation": "A Partição de 1947 criara um Paquistão em duas partes não contíguas, com a mesma religião majoritária, mas línguas e culturas muito diferentes. Nas eleições de 1970, um partido que defendia a autonomia do Leste venceu com ampla maioria, mas foi impedido de governar e seu líder foi preso; a repressão militar aos protestos provocou um êxodo maciço para a Índia. Guerrilheiros do Leste, apoiados pela Índia, enfrentaram o exército paquistanês, e, após ataques aéreos paquistaneses contra a Índia, a guerra aberta começou em 3 de dezembro, resultando na secessão e na criação de Bangladesh.",
+      "hints": [
+        "Foi a terceira guerra entre Índia e Paquistão.",
+        "No mesmo ano, a Índia assinou um tratado de assistência mútua com a União Soviética."
+      ],
+      "primary_concept_id": "concept:independencia-de-bangladesh",
+      "secondary_concept_ids": [
+        "concept:particao-da-india",
+        "concept:secessao"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "country:BGD",
+        "country:PAK",
+        "country:IND"
+      ],
+      "sources": [
+        {
+          "title": "The South Asia Crisis and the Founding of Bangladesh, 1971",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1969-1976/south-asia",
+          "accessed": "2026-11-30",
+          "supports": "Partição de 1947, eleições de 1970, repressão, refugiados, guerra a partir de 3 de dezembro, tratado indo-soviético de agosto de 1971 e secessão em 1971"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferido no texto 'The South Asia Crisis and the Founding of Bangladesh, 1971' do Office of the Historian."
+    },
+    {
+      "id": "q-hist-0017",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Qual país africano tornou-se independente em 1993, depois que um referendo observado pela ONU registrou votação quase unânime pela separação, encerrando três décadas de luta armada contra o vizinho que anexara o território em 1962?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:ERI"
+      ],
+      "map": null,
+      "explanation": "Colônia italiana desde 1890, a Eritreia foi federada à Etiópia por decisão da ONU no início dos anos 1950, mas a Etiópia esvaziou sua autonomia e a anexou formalmente em 1962; a luta armada pela independência começara em 1961. Após a queda do regime militar etíope (o Derg) em maio de 1991, a Frente Popular de Libertação da Eritreia formou um governo provisório e organizou o referendo de 23 a 25 de abril de 1993, em que 98,5% dos eleitores registrados votaram pela independência. A Eritreia entrou na ONU em 28 de maio de 1993, mas a fronteira mal definida com a Etiópia levou a uma nova guerra em 1998–2000.",
+      "hints": [
+        "Seu litoral no Mar Vermelho pesou nos interesses estratégicos dos EUA quando a ONU decidiu o destino do território.",
+        "A guerra de fronteira de 1998–2000 com o antigo ocupante terminou com um acordo assinado em Argel."
+      ],
+      "primary_concept_id": "concept:descolonizacao",
+      "secondary_concept_ids": [
+        "concept:secessao",
+        "concept:autodeterminacao"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:africa"
+      ],
+      "entity_ids": [
+        "country:ERI",
+        "country:ETH",
+        "treaty:acordo-de-argel-2000"
+      ],
+      "sources": [
+        {
+          "title": "Eritrea",
+          "organization": "Worldmark Encyclopedia of Nations (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/places/africa/eritrea-political-geography/eritrea",
+          "accessed": "2026-11-30",
+          "supports": "Colonização italiana (1890), federação, anexação em 1962, luta armada desde 1961, referendo de abril de 1993 (98,5%) e interesses estratégicos no Mar Vermelho"
+        },
+        {
+          "title": "Member States",
+          "organization": "Nações Unidas",
+          "url": "https://www.un.org/en/about-us/member-states",
+          "accessed": "2026-11-30",
+          "supports": "Admissão da Eritreia na ONU em 28/5/1993"
+        },
+        {
+          "title": "UNMEE: United Nations Mission in Ethiopia and Eritrea — Background",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/unmee/background.html",
+          "accessed": "2026-11-30",
+          "supports": "Guerra iniciada em maio de 1998 e acordo de Argel de 12/12/2000"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferidos no verbete 'Eritrea' do Worldmark Encyclopedia of Nations, na lista de membros da ONU e no background da UNMEE. As fontes divergem sobre o ano exato de início da federação (1951/1952); por isso a explicação diz 'início dos anos 1950'."
+    },
+    {
+      "id": "q-hist-0018",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Qual país administrou o antigo Sudoeste Africano alemão como mandato da Liga das Nações a partir de 1920 e manteve a ocupação mesmo depois que a Assembleia Geral da ONU revogou o mandato (1966) e a Corte Internacional de Justiça declarou ilegal sua presença (1971), até a independência da Namíbia em 1990?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:ZAF"
+      ],
+      "map": null,
+      "explanation": "Tropas sul-africanas derrotaram as forças alemãs no território em 1915, e em 1920 a Liga das Nações conferiu à África do Sul um mandato de classe C sobre o Sudoeste Africano. Após 1945, Pretória tentou incorporá-lo como quinta província e planejou dividi-lo em 'homelands'; a ONU revogou o mandato em 1966, e a SWAPO adotou a luta armada. A saída só veio quando os acordos de 22 de dezembro de 1988, em Nova York, entre Angola, Cuba e África do Sul, vincularam a retirada cubana de Angola à aplicação do plano da Resolução 435: a Namíbia tornou-se independente em 21 de março de 1990.",
+      "hints": [
+        "A potência ocupante aplicava o apartheid em seu próprio território.",
+        "A solução dependeu da retirada das tropas cubanas de Angola."
+      ],
+      "primary_concept_id": "concept:descolonizacao",
+      "secondary_concept_ids": [
+        "concept:mandatos-da-liga-das-nacoes",
+        "treaty:acordos-de-nova-york-1988"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:africa"
+      ],
+      "entity_ids": [
+        "country:ZAF",
+        "country:NAM",
+        "country:AGO",
+        "treaty:acordos-de-nova-york-1988"
+      ],
+      "sources": [
+        {
+          "title": "Namibia — UNTAG — Background (full text)",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/untagFT.htm",
+          "accessed": "2026-11-30",
+          "supports": "Mandato de 1920, revogação em 1966, parecer da CIJ de 1971, tentativa de incorporação, plano de 'homelands', Resolução 435, acordos de 22/12/1988 e independência em 21/3/1990"
+        },
+        {
+          "title": "Mozambique — ONUMOZ — Background (full text)",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/onumozFT.htm",
+          "accessed": "2026-11-30",
+          "supports": "Referência ao regime de apartheid sul-africano"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferido no background completo da UNTAG (ONU), que cobre toda a cronologia do mandato à independência; a menção ao apartheid na dica foi conferida no background da ONUMOZ."
+    },
+    {
+      "id": "q-hist-0019",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Quais acordos, concluídos em março de 1962 entre o governo francês e representantes do governo provisório argelino (FLN), estabeleceram o cessar-fogo de 19 de março e definiram a solução — independência em cooperação com a França — a ser submetida ao voto de autodeterminação?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:acordos-de-evian"
+      ],
+      "map": null,
+      "explanation": "As negociações ocorreram de 7 a 18 de março de 1962, e o cessar-fogo entrou em vigor ao meio-dia de 19 de março em todo o território argelino. Em 8 de abril de 1962, os eleitores franceses ratificaram os acordos com cerca de 90% dos votos, e a solução negociada foi submetida ao escrutínio de autodeterminação dos argelinos, que levou à independência ainda em 1962. O cessar-fogo não encerrou a violência: milhares de antigos soldados e auxiliares muçulmanos do exército francês, os harkis, foram mortos depois dele, e a escolha do 19 de março como data de memória foi objeto de longo debate parlamentar na França.",
+      "hints": [
+        "Os acordos levam o nome da cidade francesa onde foram negociados, famosa por sua água mineral.",
+        "A data do cessar-fogo foi proposta na França como dia nacional de lembrança das vítimas da guerra."
+      ],
+      "primary_concept_id": "treaty:acordos-de-evian",
+      "secondary_concept_ids": [
+        "concept:descolonizacao",
+        "concept:guerra-da-argelia"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:africa",
+        "region:europa"
+      ],
+      "entity_ids": [
+        "treaty:acordos-de-evian",
+        "country:DZA",
+        "country:FRA"
+      ],
+      "sources": [
+        {
+          "title": "Rapport n° 3527 relatif à la reconnaissance du 19 mars comme journée nationale du souvenir... de la guerre d'Algérie",
+          "organization": "Assemblée nationale (França)",
+          "url": "https://www.assemblee-nationale.fr/11/rapports/r3527.asp",
+          "accessed": "2026-11-30",
+          "supports": "Datas das negociações (7–18/3/1962) e do cessar-fogo (19/3), referendo francês de 8/4/1962 (90,7%), declaração geral sobre independência em cooperação, mortes de harkis após o cessar-fogo e debate sobre o 19 de março"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferido no relatório n° 3527 da Assembleia Nacional francesa, que reproduz a declaração geral de Évian. A data exata do referendo argelino e da independência não foi citada por não constar da fonte aberta."
+    },
+    {
+      "id": "q-hist-0020",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Qual acordo de paz, concluído em agosto de 1993 numa cidade da Tanzânia entre o governo de Ruanda e a Frente Patriótica Ruandesa, previa um governo de transição de base ampla e a integração dos dois exércitos — e foi atropelado pelo genocídio iniciado em abril de 1994?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:acordos-de-arusha"
+      ],
+      "map": null,
+      "explanation": "As negociações, mediadas pela Tanzânia e pela OUA, terminaram em 4 de agosto de 1993 com um acordo que previa governo democraticamente eleito, governo de transição de base ampla até as eleições, retorno dos refugiados e integração das forças armadas das duas partes. A ONU criou a UNAMIR em outubro de 1993 para apoiar sua implementação, mas as instituições de transição nunca foram instaladas. Em 6 de abril de 1994, o avião do presidente Juvénal Habyarimana caiu em Kigali em circunstâncias não esclarecidas, e seguiram-se o genocídio — entre 500 mil e 1 milhão de vítimas, sobretudo da minoria tutsi e hutus moderados — e a retomada da guerra.",
+      "hints": [
+        "A mesma cidade foi escolhida depois como sede do Tribunal Penal Internacional para Ruanda.",
+        "A missão de paz da ONU criada para apoiá-lo foi a UNAMIR."
+      ],
+      "primary_concept_id": "treaty:acordos-de-arusha",
+      "secondary_concept_ids": [
+        "event:genocidio-de-ruanda",
+        "concept:grandes-lagos"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:africa"
+      ],
+      "entity_ids": [
+        "treaty:acordos-de-arusha",
+        "event:genocidio-de-ruanda",
+        "country:RWA",
+        "country:TZA"
+      ],
+      "sources": [
+        {
+          "title": "Rwanda — UNAMIR — Background (full text)",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/unamirFT.htm",
+          "accessed": "2026-11-30",
+          "supports": "Conclusão em 4/8/1993, cláusulas, criação da UNAMIR, não instalação das instituições de transição, queda do avião em 6/4/1994, número e perfil das vítimas e escolha de Arusha como sede do TPIR"
+        },
+        {
+          "title": "United Nations Observer Mission Uganda-Rwanda (UNOMUR) — Background",
+          "organization": "United Nations Peacekeeping",
+          "url": "https://peacekeeping.un.org/sites/default/files/past/unomurbackgr.html",
+          "accessed": "2026-11-30",
+          "supports": "Mediação e cláusulas do acordo"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferido no background completo da UNAMIR e no da UNOMUR (ONU). A causa da queda do avião é descrita como não esclarecida, conforme a ONU."
+    },
+    {
+      "id": "q-hist-0021",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Ordene os países pela data do golpe que inaugurou sua última ditadura militar (ou cívico-militar) na Guerra Fria, do mais antigo ao mais recente: Chile, Argentina, Brasil e Uruguai.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:BRA",
+        "country:URY",
+        "country:CHL",
+        "country:ARG"
+      ],
+      "map": null,
+      "explanation": "O Brasil abriu o ciclo com a deposição de João Goulart em 31 de março de 1964 — golpe que oficiais chilenos estudaram em agosto de 1973 como referência. No Uruguai, em 27 de junho de 1973, um decreto dissolveu as duas câmaras do Parlamento e iniciou uma ditadura cívico-militar. Em 11 de setembro de 1973 veio o golpe de Augusto Pinochet contra Salvador Allende, e em 24 de março de 1976 os militares assumiram o poder na Argentina, depondo Isabel Perón. Esses regimes cooperaram na repressão transnacional da Operação Condor, formalizada entre o fim de 1975 e o início de 1976.",
+      "hints": [
+        "Um dos golpes ocorreu ainda nos anos 1960; os outros, nos anos 1970.",
+        "Dois deles aconteceram no mesmo ano, com menos de três meses de diferença."
+      ],
+      "primary_concept_id": "concept:ditaduras-do-cone-sul",
+      "secondary_concept_ids": [
+        "concept:mudanca-de-regime",
+        "concept:guerra-fria"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "country:BRA",
+        "country:URY",
+        "country:CHL",
+        "country:ARG"
+      ],
+      "sources": [
+        {
+          "title": "No aniversário do golpe de 1964, senadores divergem sobre governo militar",
+          "organization": "Agência Senado — Senado Federal",
+          "url": "https://www12.senado.leg.br/noticias/materias/2020/03/31/no-aniversario-do-golpe-de-1964-senadores-divergem-sobre-governo-militar",
+          "accessed": "2026-11-30",
+          "supports": "31 de março de 1964: derrubada do governo de João Goulart"
+        },
+        {
+          "title": "27 de junio de 1973: memoria para la democracia",
+          "organization": "Ministerio de Educación y Cultura (Uruguai) — Archivo General de la Nación",
+          "url": "https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/27-junio-1973-memoria-para-democracia",
+          "accessed": "2026-11-30",
+          "supports": "27/6/1973: Decreto 464/973 dissolve as câmaras e inicia ditadura cívico-militar"
+        },
+        {
+          "title": "Brazil Abetted Overthrow of Allende in Chile",
+          "organization": "National Security Archive (George Washington University)",
+          "url": "https://nsarchive.gwu.edu/briefing-book/chile/2021-04-01/brazil-aided-abetted-overthrow-salvador-allende-chile",
+          "accessed": "2026-11-30",
+          "supports": "Golpe de 11/9/1973 no Chile e estudo do golpe brasileiro de 1964 por oficiais chilenos"
+        },
+        {
+          "title": "Kissinger to the Argentine Generals in 1976: \"If there are things that have to be done, you should do them quickly\"",
+          "organization": "National Security Archive (George Washington University)",
+          "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB133/index.htm",
+          "accessed": "2026-11-30",
+          "supports": "Governo militar argentino assumiu em 24 de março (1976)"
+        },
+        {
+          "title": "On 30th Anniversary of Argentine Coup: New Declassified Details on Repression and U.S. Support for Military Dictatorship",
+          "organization": "National Security Archive (George Washington University)",
+          "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB185/index.htm",
+          "accessed": "2026-11-30",
+          "supports": "Golpe militar argentino de 1976 e fragilidade de Isabel Perón"
+        },
+        {
+          "title": "Operation Condor: A Network of Transnational Repression 50 Years Later",
+          "organization": "National Security Archive (George Washington University)",
+          "url": "https://nsarchive.gwu.edu/briefing-book/southern-cone/2025-11-26/operation-condor-network-transnational-repression-50-years",
+          "accessed": "2026-11-30",
+          "supports": "Criação da Operação Condor (Santiago, fim de 1975; documento fundador assinado em janeiro de 1976)"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Cada data conferida em fonte própria: Agência Senado (Brasil), Ministério de Educação e Cultura do Uruguai, e briefing books do National Security Archive (Chile, Argentina, Condor). Ordem inequívoca: mar/1964 < jun/1973 < set/1973 < mar/1976. Critério 'última ditadura' evita ambiguidade com golpes anteriores na Argentina."
+    },
+    {
+      "id": "q-hist-0022",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Quais tratados, assinados em 7 de setembro de 1977, previram a extinção da Zona do Canal em 1979 e a transferência do canal interoceânico ao Panamá em 31 de dezembro de 1999, garantindo aos EUA o direito de defender sua neutralidade?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:tratados-torrijos-carter"
+      ],
+      "map": null,
+      "explanation": "Os EUA haviam obtido os direitos sobre a faixa do canal pelo Tratado Hay-Bunau-Varilla, de 1903, negociado logo após a independência do Panamá em relação à Colômbia, que Washington apoiara com navios de guerra. A presença americana tornou-se fonte de atrito, e as negociações iniciadas nos anos 1960 resultaram em dois tratados: o de Neutralidade, que permite aos EUA defender militarmente a neutralidade do canal, e o do Canal do Panamá, que extinguiu a Zona em 1º de outubro de 1979 e transferiu o canal em 31 de dezembro de 1999. O Senado americano os ratificou em 1978, ambos por 68 votos a 32, numa vitória apertada.",
+      "hints": [
+        "Foram dois tratados assinados juntos: um sobre neutralidade, outro sobre a transferência.",
+        "Substituíram o regime criado pelo tratado de 1903, negociado por um engenheiro francês em nome do Panamá."
+      ],
+      "primary_concept_id": "treaty:tratados-torrijos-carter",
+      "secondary_concept_ids": [
+        "concept:soberania-territorial",
+        "concept:canais-interoceanicos"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "treaty:tratados-torrijos-carter",
+        "treaty:tratado-hay-bunau-varilla",
+        "country:PAN",
+        "country:USA"
+      ],
+      "sources": [
+        {
+          "title": "The Panama Canal and the Torrijos-Carter Treaties",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1977-1980/panama-canal",
+          "accessed": "2026-11-30",
+          "supports": "Assinatura em 7/9/1977, conteúdo dos dois tratados, datas de 1979 e 1999, negociações desde os anos 1960 e ratificação por 68 a 32"
+        },
+        {
+          "title": "Building the Panama Canal, 1903–1914",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1899-1913/panama-canal",
+          "accessed": "2026-11-30",
+          "supports": "Independência do Panamá em 1903 com apoio naval dos EUA e Tratado Hay-Bunau-Varilla"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferidos nos textos do Office of the Historian sobre os Tratados Torrijos-Carter e sobre a construção do canal (1903–1914)."
+    },
+    {
+      "id": "q-hist-0023",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Depois de perder o litoral na Guerra do Pacífico, setores bolivianos passaram a ver um porto no rio Paraguai como forma de recuperar o acesso ao mar. Qual guerra, travada entre 1932 e 1935 contra um vizinho também sem litoral, terminou com a maior parte do território disputado nas mãos do adversário?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "conflict"
+      ],
+      "correct_entity_ids": [
+        "conflict:guerra-do-chaco"
+      ],
+      "map": null,
+      "explanation": "A Guerra do Chaco começou em junho de 1932, com choques entre postos bolivianos e paraguaios no Chaco Boreal, região vasta, inóspita e pouco povoada que ambos viam como fonte potencial de riqueza. Apesar da população maior, a Bolívia sofreu sucessivas derrotas diante das tropas de José Félix Estigarribia; o cessar-fogo de junho de 1935 e o tratado de 1938 deixaram ao Paraguai a maior parte do Chaco. A guerra matou cerca de 57 mil bolivianos e 36 mil paraguaios e ajudou a derrubar os governos dos dois países.",
+      "hints": [
+        "O território disputado era uma planície semiárida a oeste do rio Paraguai.",
+        "A guerra tem o mesmo nome da grande região natural que também se estende pela Argentina."
+      ],
+      "primary_concept_id": "conflict:guerra-do-chaco",
+      "secondary_concept_ids": [
+        "conflict:guerra-do-pacifico",
+        "concept:acesso-ao-mar"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "conflict:guerra-do-chaco",
+        "conflict:guerra-do-pacifico",
+        "country:BOL",
+        "country:PRY",
+        "treaty:tratado-de-paz-do-chaco"
+      ],
+      "sources": [
+        {
+          "title": "Chaco War",
+          "organization": "Encyclopedia of Latin American History and Culture, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/chaco-war",
+          "accessed": "2026-11-30",
+          "supports": "Motivação boliviana do porto no rio Paraguai, início em junho de 1932, campanha de Estigarribia, cessar-fogo de 1935, fim formal em 1938, resultado territorial, baixas e queda de governos"
+        },
+        {
+          "title": "War of the Pacific",
+          "organization": "Encyclopedia of Latin American History and Culture, Gale (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/war-pacific",
+          "accessed": "2026-11-30",
+          "supports": "Perda boliviana para o Chile na Guerra do Pacífico"
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferido no verbete 'Chaco War' da Encyclopedia of Latin American History and Culture (Gale), com a Guerra do Pacífico conferida no verbete correspondente da mesma obra."
+    }
+  ]
+}

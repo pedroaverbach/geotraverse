@@ -1,0 +1,1115 @@
+{
+  "questions": [
+    {
+      "id": "q-phys-0001",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "map_locate",
+      "prompt": "Identifique o estreito destacado no mapa.",
+      "answer_type": "single_entity",
+      "answer_categories": ["strait", "channel", "sound"],
+      "correct_entity_ids": ["strait:strait-of-magellan"],
+      "map": { "highlight_entity_ids": ["strait:strait-of-magellan"], "focus_bbox": [-78, -57, -63, -49] },
+      "explanation": "O Estreito de Magalhães, em águas chilenas, separa a porção continental da América do Sul do arquipélago da Terra do Fogo e liga os oceanos Atlântico e Pacífico. Tem cerca de 570 km de extensão e, no ponto mais estreito, apenas uns 2 km de largura. Por ser abrigado, permite evitar os mares tempestuosos ao redor do Cabo Horn, e até a abertura do Canal do Panamá (1914) foi a principal passagem natural entre os dois oceanos.",
+      "hints": [
+        "Fica no extremo sul do continente americano, inteiramente em águas de um único país.",
+        "Foi atravessado em 1520 durante a primeira viagem de circum-navegação do globo."
+      ],
+      "primary_concept_id": "strait:strait-of-magellan",
+      "secondary_concept_ids": ["island:tierra-del-fuego", "concept:passagem-interoceanica"],
+      "difficulty": 2,
+      "region_ids": ["region:americas"],
+      "entity_ids": ["strait:strait-of-magellan", "island:tierra-del-fuego", "country:CHL"],
+      "sources": [
+        {
+          "title": "Tierra del Fuego (Image of the Day)",
+          "organization": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/tierra-del-fuego-3335/",
+          "published": "2003-04-01",
+          "accessed": "2026-11-30",
+          "supports": "Fernão de Magalhães navegou em 1520 entre a Terra do Fogo e o continente, pelo estreito que leva seu nome."
+        },
+        {
+          "title": "Tierra del Fuego and Cape Horn (Image of the Day)",
+          "organization": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/tierra-del-fuego-and-cape-horn-83713",
+          "published": "2014-05-26",
+          "accessed": "2026-11-30",
+          "supports": "Navios evitam os mares agitados do Cabo Horn usando o estreito abrigado no lado interno da Terra do Fogo."
+        },
+        {
+          "title": "Strait of Magellan",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Strait_of_Magellan",
+          "accessed": "2026-11-30",
+          "supports": "Separa o continente da Terra do Fogo, liga Atlântico e Pacífico, ~570 km de extensão, ~2 km no ponto mais estreito, no Chile; principal rota antes do Canal do Panamá (1914)."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Abertas as páginas da NASA Earth Observatory (2003 e 2014) e o verbete da Wikipedia. Geometria do Natural Earth renderizada e conferida: o polígono acompanha o canal entre o continente e a Terra do Fogo."
+    },
+    {
+      "id": "q-phys-0002",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "map_locate",
+      "prompt": "Identifique o estreito destacado no mapa.",
+      "answer_type": "single_entity",
+      "answer_categories": ["strait", "channel", "sound"],
+      "correct_entity_ids": ["strait:bass-strait"],
+      "map": { "highlight_entity_ids": ["strait:bass-strait"], "focus_bbox": [138, -45, 154, -34] },
+      "explanation": "O Estreito de Bass separa a Tasmânia do estado de Vitória e é a ligação marítima mais direta entre a Grande Baía Australiana e o Mar da Tasmânia. É raso, com profundidade média em torno de 60 m, e formou-se há cerca de 8 mil anos, quando a subida do mar após a última glaciação inundou a Planície Bassiana, a ponte terrestre que unia a Tasmânia ao continente. Sob ele há bacias sedimentares de rifte, como as de Bass e de Gippsland, com campos de gás e petróleo.",
+      "hints": [
+        "Separa a maior ilha de um país-continente do restante do seu território.",
+        "No último máximo glacial era uma planície emersa que permitia ir a pé até a Tasmânia."
+      ],
+      "primary_concept_id": "strait:bass-strait",
+      "secondary_concept_ids": ["island:mainland-tasmania", "concept:ponte-terrestre-glacial"],
+      "difficulty": 2,
+      "region_ids": ["region:oceania"],
+      "entity_ids": ["strait:bass-strait", "island:mainland-tasmania", "sea:tasman-sea", "gulf:great-australian-bight", "country:AUS"],
+      "sources": [
+        {
+          "title": "Regional Geology of the Bass Basin",
+          "organization": "Geoscience Australia",
+          "url": "https://www.ga.gov.au/scientific-topics/energy/province-sedimentary-basin-geology/petroleum/acreagerelease/bass",
+          "accessed": "2026-11-30",
+          "supports": "A Bacia de Bass, de rifte, fica sob o Estreito de Bass, entre o norte da Tasmânia e o sul de Vitória; a Bacia de Gippsland fica a nordeste; há descobertas de gás (campo Yolla)."
+        },
+        {
+          "title": "Bass Strait",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bass_Strait",
+          "accessed": "2026-11-30",
+          "supports": "Separa a Tasmânia de Vitória; liga a Grande Baía Australiana ao Mar da Tasmânia; profundidade média ~60 m; formado há ~8 mil anos pela inundação da Planície Bassiana; campos de Gippsland."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Aberta a página da Geoscience Australia sobre a Bacia de Bass (localização e petróleo/gás) e o verbete da Wikipedia (dimensões e formação pós-glacial). Geometria NE renderizada: polígono cobre bem o estreito."
+    },
+    {
+      "id": "q-phys-0003",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "map_locate",
+      "prompt": "Identifique o estreito destacado no mapa.",
+      "answer_type": "single_entity",
+      "answer_categories": ["strait", "channel", "sound"],
+      "correct_entity_ids": ["strait:makassar-strait"],
+      "map": { "highlight_entity_ids": ["strait:makassar-strait"], "focus_bbox": [108, -9, 128, 6] },
+      "explanation": "O Estreito de Macáçar separa Bornéu (Kalimantan) de Celebes (Sulawesi), na Indonésia, e liga o Mar de Celebes, ao norte, ao Mar de Java, ao sul. É o principal caminho do Fluxo Indonésio (Indonesian Throughflow), a corrente que leva água quente do Pacífico para o Índico: medições do Lamont-Doherty indicam que passam por ali cerca de 77% a 85% do total. É também uma rota de navegação importante no Sudeste Asiático.",
+      "hints": [
+        "Fica entre duas das maiores ilhas do arquipélago indonésio.",
+        "É a principal via da água do Pacífico que atravessa a Indonésia rumo ao Índico."
+      ],
+      "primary_concept_id": "strait:makassar-strait",
+      "secondary_concept_ids": ["concept:fluxo-indonesio", "island:borneo", "island:sulawesi"],
+      "difficulty": 3,
+      "region_ids": ["region:asia"],
+      "entity_ids": ["strait:makassar-strait", "island:borneo", "island:sulawesi", "sea:celebes-sea", "sea:java-sea", "country:IDN"],
+      "sources": [
+        {
+          "title": "Makassar Strait",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Makassar_Strait",
+          "accessed": "2026-11-30",
+          "supports": "Estreito entre Bornéu e Sulawesi, ligando o Mar de Celebes (norte) ao Mar de Java (sul); rota de navegação regional."
+        },
+        {
+          "title": "Monitoring the Indonesian Throughflow",
+          "organization": "Lamont-Doherty Earth Observatory, Columbia University",
+          "url": "https://ocp.ldeo.columbia.edu/res/div/ocp/projects/MITF/Makassar_Strait_Mooring.html",
+          "accessed": "2026-11-30",
+          "supports": "O Estreito de Macáçar é o caminho de 80–85% do fluxo indonésio total, que leva água do Pacífico ao Índico."
+        },
+        {
+          "title": "Makassar Strait Throughflow Seasonal and Interannual Variability: An Overview (Gordon et al., JGR Oceans)",
+          "organization": "NOAA Institutional Repository",
+          "url": "https://repository.library.noaa.gov/view/noaa/53273",
+          "published": "2019",
+          "accessed": "2026-11-30",
+          "supports": "O fluxo pelo estreito é de ~12–13 Sv, cerca de 77% do Fluxo Indonésio total."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Abertos o verbete da Wikipedia (localização e mares), a página do projeto de monitoramento do LDEO/Columbia e o resumo de Gordon et al. (2019) no repositório da NOAA (fração do fluxo). A faixa 77–85% reflete as duas fontes. Geometria NE renderizada e conferida."
+    },
+    {
+      "id": "q-phys-0004",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "map_locate",
+      "prompt": "Identifique o deserto destacado no mapa.",
+      "answer_type": "single_entity",
+      "answer_categories": ["desert"],
+      "correct_entity_ids": ["desert:taklamakan"],
+      "map": { "highlight_entity_ids": ["desert:taklamakan"], "focus_bbox": [70, 33, 96, 46] },
+      "explanation": "O Taklamakan ocupa o interior da Bacia do Tarim, no noroeste da China, cercado pelo Kunlun a sudoeste, pelo Planalto do Tibete a sudeste e pelo Tian Shan ao norte. As montanhas bloqueiam quase toda a umidade das monções asiáticas e das tempestades árticas, e a região está entre as mais distantes do oceano no planeta: o centro do deserto recebe menos de 10 mm de chuva por ano. Cobre cerca de 259 mil km², até 85% dos quais em dunas móveis.",
+      "hints": [
+        "É um dos grandes desertos de areia da Ásia, numa bacia fechada muito longe de qualquer oceano.",
+        "Fica no noroeste da China, entre o Tian Shan ao norte e o Kunlun ao sul."
+      ],
+      "primary_concept_id": "desert:taklamakan",
+      "secondary_concept_ids": ["basin:tarim-basin", "concept:sombra-orografica"],
+      "difficulty": 3,
+      "region_ids": ["region:asia"],
+      "entity_ids": ["desert:taklamakan", "basin:tarim-basin", "mountain_range:kunlun-mountains", "mountain_range:tian-shan", "plateau:tibetan-plateau", "country:CHN"],
+      "sources": [
+        {
+          "title": "Dust over the Tarim Basin (Image of the Day)",
+          "organization": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/dust-over-the-tarim-basin-4352",
+          "published": "2004-03-30",
+          "accessed": "2026-11-30",
+          "supports": "Bacia do Tarim cercada por Kunlun, Planalto do Tibete e Tian Shan; montanhas bloqueiam a umidade; centro do deserto com menos de 10 mm/ano; ~259.000 km², até 85% em dunas."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Aberta a página da NASA Earth Observatory, que confirma posição, molduras montanhosas, aridez e área. Geometria NE renderizada: polígono compacto no centro da Bacia do Tarim."
+    },
+    {
+      "id": "q-phys-0005",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "map_locate",
+      "prompt": "Identifique a cordilheira destacada no mapa.",
+      "answer_type": "single_entity",
+      "answer_categories": ["mountain_range"],
+      "correct_entity_ids": ["mountain_range:zagros-mountains"],
+      "map": { "highlight_entity_ids": ["mountain_range:zagros-mountains"], "focus_bbox": [40, 23, 62, 40] },
+      "explanation": "Os Montes Zagros estendem-se por mais de 1.500 km, do leste da Turquia até o Golfo de Omã, atravessando o oeste e o sudoeste do Irã e acompanhando a margem nordeste do Golfo Pérsico. Formaram-se pela convergência entre as placas Arábica e Eurasiática, que dobra a borda da placa Eurasiática em cristas paralelas ao limite entre as placas. A convergência continua, a cerca de 25 mm por ano.",
+      "hints": [
+        "É a principal cordilheira do oeste e do sudoeste do Irã.",
+        "Corre paralela ao Golfo Pérsico e resulta da colisão da placa Arábica com a Eurasiática."
+      ],
+      "primary_concept_id": "mountain_range:zagros-mountains",
+      "secondary_concept_ids": ["concept:colisao-arabia-eurasia", "gulf:persian-gulf"],
+      "difficulty": 3,
+      "region_ids": ["region:oriente-medio"],
+      "entity_ids": ["mountain_range:zagros-mountains", "gulf:persian-gulf", "gulf:gulf-of-oman", "country:IRN", "country:TUR"],
+      "sources": [
+        {
+          "title": "The Persian Gulf (Image of the Day)",
+          "organization": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/the-persian-gulf-8354/",
+          "published": "2008-01-02",
+          "accessed": "2026-11-30",
+          "supports": "A placa Arábica avança para nordeste contra a Eurasiática, cuja borda se dobra e forma os Montes Zagros, no Irã, paralelos ao limite entre placas."
+        },
+        {
+          "title": "Plate Tectonic Stories: Zagros Mountains, Iran",
+          "organization": "The Geological Society of London",
+          "url": "https://www.geolsoc.org.uk/science-and-policy/plate-tectonic-stories/zagros-ramge/",
+          "accessed": "2026-11-30",
+          "supports": "Extensão de mais de 1.500 km do leste da Turquia ao Golfo de Omã; convergência Arábia–Eurásia contínua, ~25 mm/ano."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Abertas a página da NASA (mecanismo tectônico e localização) e a da Geological Society (extensão e taxa de convergência). Geometria NE renderizada: faixa NO–SE paralela ao Golfo Pérsico."
+    },
+    {
+      "id": "q-phys-0006",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "map_locate",
+      "prompt": "Identifique o lago destacado no mapa.",
+      "answer_type": "single_entity",
+      "answer_categories": ["lake"],
+      "correct_entity_ids": ["lake:tanganyika"],
+      "map": { "highlight_entity_ids": ["lake:tanganyika"], "focus_bbox": [24, -15, 38, 0] },
+      "explanation": "O Lago Tanganica ocupa o fundo do ramo ocidental do Sistema de Riftes da África Oriental e é compartilhado por Burundi, República Democrática do Congo, Tanzânia e Zâmbia. Com profundidade máxima de cerca de 1.470 m e volume de aproximadamente 17.800 km³, está entre os lagos mais profundos e volumosos do mundo. Seu único emissário, o rio Lukuga, segue para oeste e alimenta o rio Congo, que deságua no Atlântico.",
+      "hints": [
+        "É um lago de rifte longo e estreito, dividido entre quatro países.",
+        "Drena para a bacia do Congo, e não para a do Nilo."
+      ],
+      "primary_concept_id": "lake:tanganyika",
+      "secondary_concept_ids": ["concept:rifte-africano-ocidental", "river:lukuga"],
+      "difficulty": 2,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["lake:tanganyika", "river:lukuga", "country:BDI", "country:COD", "country:TZA", "country:ZMB"],
+      "sources": [
+        {
+          "title": "World Lake Database: Lake Tanganyika (AFR-06)",
+          "organization": "International Lake Environment Committee Foundation (ILEC)",
+          "url": "https://wldb.ilec.or.jp/Lake/AFR-06",
+          "accessed": "2026-11-30",
+          "supports": "Países ribeirinhos (Burundi, RD Congo, Tanzânia, Zâmbia); profundidade máxima 1.470 m; volume 17.800 km³; situado no Rifte Ocidental; único efluente, o Lukuga, segue para o rio Congo (Zaire), que drena para o Atlântico."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Aberta a ficha do lago na World Lake Database (ILEC), que sustenta todos os números e a drenagem pelo Lukuga. Geometria NE renderizada; o enquadramento inclui parte do Lago Niassa/Malawi como referência sem destaque."
+    },
+    {
+      "id": "q-phys-0007",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "map_locate",
+      "prompt": "Identifique a cordilheira destacada no mapa (o sistema montanhoso como um todo, não um de seus setores).",
+      "answer_type": "single_entity",
+      "answer_categories": ["mountain_range"],
+      "correct_entity_ids": ["mountain_range:carpathian-mountains"],
+      "map": { "highlight_entity_ids": ["mountain_range:carpathian-mountains"], "focus_bbox": [10, 40, 32, 53] },
+      "explanation": "Os Cárpatos formam um arco de cerca de 1.500 km na Europa Central e Oriental: começam na Eslováquia e no sul da Polônia, passam pela Ucrânia e, na Romênia, contornam a Transilvânia num grande semicírculo até terminar no Danúbio, perto de Orșova. A planície panônica fica a sudoeste do arco. Sete países são partes da Convenção dos Cárpatos (Tchéquia, Eslováquia, Polônia, Hungria, Ucrânia, Romênia e Sérvia), e a cordilheira abriga as maiores florestas primárias da Europa.",
+      "hints": [
+        "Forma um grande arco na Europa Central e Oriental e termina junto ao Danúbio.",
+        "Seus setores leste e sul contornam a Transilvânia, na Romênia."
+      ],
+      "primary_concept_id": "mountain_range:carpathian-mountains",
+      "secondary_concept_ids": ["concept:arco-carpatico", "river:danube"],
+      "difficulty": 3,
+      "region_ids": ["region:europa"],
+      "entity_ids": ["mountain_range:carpathian-mountains", "river:danube", "country:SVK", "country:POL", "country:UKR", "country:ROU"],
+      "sources": [
+        {
+          "title": "Carpathian Mountains",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Carpathian_Mountains",
+          "accessed": "2026-11-30",
+          "supports": "Arco de ~1.500 km; começa na Eslováquia e sul da Polônia; contorna a Transilvânia em semicírculo; termina no Danúbio perto de Orșova; planície panônica a sudoeste."
+        },
+        {
+          "title": "Framework Convention on the Protection and Sustainable Development of the Carpathians",
+          "organization": "InforMEA (Portal da ONU sobre Acordos Ambientais Multilaterais)",
+          "url": "https://www.informea.org/en/treaties/carpathian-convention",
+          "accessed": "2026-11-30",
+          "supports": "Partes da Convenção: Tchéquia, Hungria, Polônia, Romênia, Sérvia, Eslováquia e Ucrânia (adotada em Kyiv, 2003)."
+        },
+        {
+          "title": "Carpathian Biodiversity Framework",
+          "organization": "Secretariado da Convenção sobre Diversidade Biológica (CBD)",
+          "url": "https://www.cbd.int/article/carpathian-biodiversity-framework",
+          "published": "2023-10-14",
+          "accessed": "2026-11-30",
+          "supports": "Os Cárpatos abrigam as maiores florestas primárias (pristine forests) da Europa."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Abertos o verbete da Wikipedia (forma e extensão do arco), a página da InforMEA (partes da convenção) e o artigo da CBD (florestas). O catálogo tem também 'Cárpatos do Sul' e 'Montanhas Tatra' como setores; o enunciado pede o sistema inteiro, e o polígono NE destacado cobre o arco completo (renderizado e conferido)."
+    },
+    {
+      "id": "q-phys-0008",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "map_locate",
+      "prompt": "Identifique a cordilheira (escarpa) destacada no mapa.",
+      "answer_type": "single_entity",
+      "answer_categories": ["mountain_range"],
+      "correct_entity_ids": ["mountain_range:drakensberg"],
+      "map": { "highlight_entity_ids": ["mountain_range:drakensberg"], "focus_bbox": [14, -36, 36, -20] },
+      "explanation": "O Drakensberg é a porção oriental da Grande Escarpa que circunda o planalto central sul-africano e se estende por mais de 1.000 km, do Cabo Oriental, ao longo da fronteira com o Lesoto, até Mpumalanga e Limpopo. O trecho mais alto, de basalto, fica na fronteira África do Sul–Lesoto, onde o Thabana Ntlenyana atinge 3.482 m. A região é a principal área produtora de água de alta qualidade da África do Sul e abriga o Parque Maloti-Drakensberg, patrimônio mundial transfronteiriço.",
+      "hints": [
+        "É a borda oriental da grande escarpa que separa o planalto interior da faixa costeira voltada ao Índico.",
+        "Seu trecho mais alto contorna o Lesoto e culmina no Thabana Ntlenyana."
+      ],
+      "primary_concept_id": "mountain_range:drakensberg",
+      "secondary_concept_ids": ["concept:grande-escarpa", "peak:thabana-ntlenyana"],
+      "difficulty": 3,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["mountain_range:drakensberg", "peak:thabana-ntlenyana", "country:ZAF", "country:LSO"],
+      "sources": [
+        {
+          "title": "Drakensberg",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Drakensberg",
+          "accessed": "2026-11-30",
+          "supports": "Parte oriental da Grande Escarpa; mais de 1.000 km do Cabo Oriental até Mpumalanga/Limpopo; trecho mais alto na fronteira com o Lesoto; Thabana Ntlenyana, 3.482 m."
+        },
+        {
+          "title": "Maloti-Drakensberg Park | World Heritage Outlook",
+          "organization": "IUCN",
+          "url": "https://worldheritageoutlook.iucn.org/node/1114",
+          "accessed": "2026-11-30",
+          "supports": "Sítio transfronteiriço Lesoto–África do Sul; escarpas de basalto; principal área produtora de água de alta qualidade da África do Sul."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Abertos o verbete da Wikipedia e a ficha da IUCN. O polígono NE (renderizado) segue a Grande Escarpa do Cabo Oriental até Limpopo, coerente com a definição ampla usada na explicação."
+    },
+    {
+      "id": "q-phys-0009",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "map_locate",
+      "prompt": "Identifique a cordilheira destacada no mapa.",
+      "answer_type": "single_entity",
+      "answer_categories": ["mountain_range"],
+      "correct_entity_ids": ["mountain_range:sierra-madre-occidental"],
+      "map": { "highlight_entity_ids": ["mountain_range:sierra-madre-occidental"], "focus_bbox": [-120, 15, -95, 35] },
+      "explanation": "A Sierra Madre Ocidental percorre cerca de 1.500 km de noroeste a sudeste pelo oeste do México, aproximadamente paralela à costa do Pacífico e ao Golfo da Califórnia, cruzando estados como Sonora, Chihuahua, Sinaloa e Durango. É essencialmente um planalto elevado de rochas vulcânicas, sobretudo ignimbritas, profundamente entalhado por cânions (barrancas), dos quais o mais conhecido é a Barranca del Cobre, em Chihuahua. Suas encostas oeste e leste correspondem, historicamente, aos núcleos de povoamento de Sonora e de Chihuahua.",
+      "hints": [
+        "É a cordilheira mais extensa do noroeste mexicano e acompanha o Golfo da Califórnia.",
+        "Nela fica a Barranca del Cobre, um sistema de cânions em Chihuahua."
+      ],
+      "primary_concept_id": "mountain_range:sierra-madre-occidental",
+      "secondary_concept_ids": ["concept:planalto-ignimbritico", "gulf:gulf-of-california"],
+      "difficulty": 3,
+      "region_ids": ["region:americas"],
+      "entity_ids": ["mountain_range:sierra-madre-occidental", "gulf:gulf-of-california", "country:MEX"],
+      "sources": [
+        {
+          "title": "Sierra Madre Occidental",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sierra_Madre_Occidental",
+          "accessed": "2026-11-30",
+          "supports": "~1.500 km NO–SE, paralela ao Pacífico e ao Golfo da Califórnia; estados atravessados; planalto de rochas vulcânicas (ignimbritas); Barranca del Cobre em Chihuahua."
+        },
+        {
+          "title": "Archaeology and Prehistory of Northwest Mexico: A 'Rough Essay' (D. Phillips)",
+          "organization": "University of New Mexico",
+          "url": "https://www.unm.edu/~dap/nwm/setting.html",
+          "accessed": "2026-11-30",
+          "supports": "A serra é um grande bloco soerguido de tufo, recortado por cânions (Barranca del Cobre); seus flancos oeste e leste foram os núcleos de Sonora e de Chihuahua."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Abertos o verbete da Wikipedia (extensão, orientação, estados, geologia) e o ensaio de D. Phillips na UNM (bloco de tufo, barrancas, relação Sonora/Chihuahua). Britannica bloqueou acesso automatizado. Geometria NE renderizada: faixa NO–SE a leste do Golfo da Califórnia; Sierra Madre Oriental e del Sur existem no catálogo como distratores."
+    },
+    {
+      "id": "q-phys-0010",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "map_locate",
+      "prompt": "Identifique o golfo destacado no mapa.",
+      "answer_type": "single_entity",
+      "answer_categories": ["gulf", "bay", "sea"],
+      "correct_entity_ids": ["gulf:gulf-of-carpentaria"],
+      "map": { "highlight_entity_ids": ["gulf:gulf-of-carpentaria"], "focus_bbox": [128, -22, 148, -8] },
+      "explanation": "O Golfo de Carpentária é um mar raso no norte da Austrália, cercado em três lados pelo continente: a Terra de Arnhem e a ilha Groote Eylandt a oeste e a Península do Cabo York a leste. Ao norte abre-se para o Mar de Arafura, entre a Austrália e a Nova Guiné, e sua profundidade máxima é de apenas cerca de 69 m. No auge da última glaciação, há uns 18 mil anos, o golfo e a plataforma de Sahul estavam emersos, com um grande lago raso no centro. O nome foi dado por Abel Tasman em 1644, em homenagem a Pieter de Carpentier, governador-geral das Índias Orientais Holandesas.",
+      "hints": [
+        "Fica entre as duas grandes penínsulas do norte australiano.",
+        "Abre-se ao norte para o Mar de Arafura; Groote Eylandt é sua maior ilha."
+      ],
+      "primary_concept_id": "gulf:gulf-of-carpentaria",
+      "secondary_concept_ids": ["concept:mar-epicontinental", "sea:arafura-sea"],
+      "difficulty": 3,
+      "region_ids": ["region:oceania"],
+      "entity_ids": ["gulf:gulf-of-carpentaria", "peninsula:arnhem-land", "peninsula:cape-york-peninsula", "sea:arafura-sea", "country:AUS"],
+      "sources": [
+        {
+          "title": "Gulf of Carpentaria",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gulf_of_Carpentaria",
+          "accessed": "2026-11-30",
+          "supports": "Cercado em três lados pelo continente; Terra de Arnhem e Groote Eylandt a oeste, Cabo York a leste; abre-se ao Mar de Arafura; profundidade máxima 69 m; emerso no último máximo glacial, com lago central."
+        },
+        {
+          "title": "Place Names Register Extract: Gulf of Carpentaria (Place Id 13322)",
+          "organization": "Northern Territory Government – Place Names Committee",
+          "url": "https://www.ntlis.nt.gov.au/placenames/print_extract.jsp?id=13322",
+          "accessed": "2026-11-30",
+          "supports": "Golfo nomeado por Abel Tasman em abril de 1644 em homenagem a Pieter de Carpentier, governador-geral das Índias Orientais Holandesas (1623–1627)."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Abertos o verbete da Wikipedia (geografia, profundidade, paleogeografia) e o registro oficial de topônimos do Território do Norte (origem do nome). Tentativas em Britannica e Geoscience Australia não trouxeram o texto. Geometria NE renderizada e conferida."
+    },
+    {
+      "id": "q-phys-0011",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "De qual lago, situado no planalto do noroeste da Etiópia (região de Amhara), sai o Nilo Azul?",
+      "answer_type": "single_entity",
+      "answer_categories": ["lake"],
+      "correct_entity_ids": ["lake:tana"],
+      "map": null,
+      "explanation": "O Lago Tana, a cerca de 1.788 m de altitude nas Terras Altas da Etiópia, é o maior lago do país e o principal reservatório do Nilo Azul (Abay), que deixa o lago pelo seu canto sudeste. É raso, com profundidade média em torno de 14 m, e o nível é regulado por uma barragem na saída. Rio abaixo, o fluxo passa pelas cataratas do Nilo Azul e por uma usina hidrelétrica.",
+      "hints": [
+        "É um lago grande, mas raso: profundidade média de cerca de 14 m.",
+        "É o maior lago etíope, com a cidade de Bahir Dar em suas margens."
+      ],
+      "primary_concept_id": "lake:tana",
+      "secondary_concept_ids": ["river:blue-nile", "concept:nascente-do-nilo-azul"],
+      "difficulty": 3,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["lake:tana", "river:blue-nile", "country:ETH"],
+      "sources": [
+        {
+          "title": "Lake Tana, source of the Blue Nile",
+          "organization": "European Space Agency (ESA)",
+          "url": "https://www.esa.int/Our_Activities/Observing_the_Earth/Lake_Tana_source_of_the_Blue_Nile",
+          "published": "2004-11-05",
+          "accessed": "2026-11-30",
+          "supports": "Maior lago da Etiópia; principal reservatório do Nilo Azul, que sai pelo canto sudeste; ~1.788 m de altitude no planalto de Amhara; profundidade média ~14 m."
+        },
+        {
+          "title": "Lake Tana",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lake_Tana",
+          "accessed": "2026-11-30",
+          "supports": "Lago em Amhara, maior da Etiópia, drena para o Nilo Azul; barragem de controle na saída; cataratas do Nilo Azul e usina a jusante; Bahir Dar entre as localidades ribeirinhas."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Abertas a página da ESA (2004) e o verbete da Wikipedia. As áreas informadas divergem entre fontes (a ESA traz 2.156 km², provavelmente erro), por isso a explicação não cita área."
+    },
+    {
+      "id": "q-phys-0012",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Qual cordilheira acompanha a costa sul do Mar Cáspio, no norte do Irã, separando as planícies litorâneas úmidas e florestadas das terras áridas do interior iraniano?",
+      "answer_type": "single_entity",
+      "answer_categories": ["mountain_range"],
+      "correct_entity_ids": ["mountain_range:elburz-mountains"],
+      "map": null,
+      "explanation": "Os Montes Elburz (Alborz) estendem-se da fronteira com o Azerbaijão ao longo das costas oeste e sul do Mar Cáspio e depois inflectem para nordeste, rumo ao Khorasan. Funcionam como divisor climático: as encostas norte são úmidas e cobertas pelas florestas hircanianas, enquanto as encostas sul, voltadas ao interior, são semiáridas ou áridas. Ali fica o Damavand, vulcão adormecido e ponto mais alto do Irã, com cerca de 5.600 m.",
+      "hints": [
+        "É a cordilheira do norte do Irã, distinta da que acompanha o Golfo Pérsico.",
+        "O vulcão Damavand, ponto culminante do Irã, faz parte dela."
+      ],
+      "primary_concept_id": "mountain_range:elburz-mountains",
+      "secondary_concept_ids": ["concept:barreira-orografica", "peak:damavand", "sea:caspian-sea"],
+      "difficulty": 3,
+      "region_ids": ["region:oriente-medio"],
+      "entity_ids": ["mountain_range:elburz-mountains", "sea:caspian-sea", "peak:damavand", "country:IRN"],
+      "sources": [
+        {
+          "title": "Snowcapped Mount Damavand (Image of the Day)",
+          "organization": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/snowcapped-mount-damavand-153923/",
+          "published": "2025-02-09",
+          "accessed": "2026-11-30",
+          "supports": "Os Montes Alborz separam as planícies costeiras mais úmidas do Cáspio dos desertos ao sul; Damavand é vulcão adormecido e o ponto mais alto do Irã (~5.600 m)."
+        },
+        {
+          "title": "Mt. Damavand, Iran (Image of the Day)",
+          "organization": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/mt-damavand-iran-5267/",
+          "published": "2005-02-21",
+          "accessed": "2026-11-30",
+          "supports": "Damavand é um estratovulcão jovem da cordilheira Alborz, que margeia o Mar Cáspio ao norte."
+        },
+        {
+          "title": "Alborz",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alborz",
+          "accessed": "2026-11-30",
+          "supports": "Extensão da fronteira do Azerbaijão ao longo das costas oeste e sul do Cáspio até o Khorasan; encostas norte úmidas (florestas hircanianas) e sul semiáridas/áridas."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Abertas duas páginas da NASA Earth Observatory e o verbete da Wikipedia. A altitude do Damavand varia entre fontes (5.610–5.670 m), por isso a explicação usa 'cerca de 5.600 m'."
+    },
+    {
+      "id": "q-phys-0013",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Qual planalto, o mais extenso do planeta depois do Tibete, ocupa uma área de drenagem interior entre as cadeias ocidental e oriental dos Andes, sobretudo na Bolívia?",
+      "answer_type": "single_entity",
+      "answer_categories": ["plateau"],
+      "correct_entity_ids": ["plateau:altiplano"],
+      "map": null,
+      "explanation": "O Altiplano é o planalto elevado mais extenso do mundo fora do Tibete, com altitude média em torno de 3.750 m, entre as cadeias ocidental e oriental dos Andes. A maior parte fica na Bolívia, com o norte no Peru e franjas no Chile e na Argentina. É uma área endorreica: seus rios não chegam ao oceano, e ali estão o Lago Titicaca e salares como o de Uyuni, o maior do mundo, deixados por grandes lagos do Pleistoceno que secaram.",
+      "hints": [
+        "Seus rios não chegam ao oceano.",
+        "Ali ficam o Lago Titicaca e o Salar de Uyuni."
+      ],
+      "primary_concept_id": "plateau:altiplano",
+      "secondary_concept_ids": ["concept:bacia-endorreica", "lake:titicaca", "desert:salar-de-uyuni"],
+      "difficulty": 3,
+      "region_ids": ["region:americas"],
+      "entity_ids": ["plateau:altiplano", "lake:titicaca", "desert:salar-de-uyuni", "mountain_range:andes", "country:BOL", "country:PER"],
+      "sources": [
+        {
+          "title": "Altiplano",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altiplano",
+          "accessed": "2026-11-30",
+          "supports": "Planalto mais extenso fora do Tibete; altitude média ~3.750 m; maior parte na Bolívia, norte no Peru, franjas no Chile e Argentina; área de drenagem interior; Titicaca e Salar de Uyuni."
+        },
+        {
+          "title": "Salt Playas of the Bolivian Altiplano (PIA03749)",
+          "organization": "NASA Jet Propulsion Laboratory",
+          "url": "https://www.jpl.nasa.gov/images/pia03749-salt-playas-of-the-bolivian-altiplano/",
+          "published": "2003-01-08",
+          "accessed": "2026-11-30",
+          "supports": "O Altiplano fica entre as cadeias oriental e ocidental dos Andes; o Salar de Uyuni é a maior e mais alta playa do mundo, formada após a secagem de um grande lago pleistocênico."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Abertos o verbete da Wikipedia (extensão, países, endorreísmo) e a página do JPL/NASA (posição entre as cordilheiras e Salar de Uyuni)."
+    },
+    {
+      "id": "q-phys-0014",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Qual estreito separa a ilha de Sacalina do continente asiático, ligando o Mar do Japão, ao sul, ao Mar de Okhotsk, ao norte?",
+      "answer_type": "single_entity",
+      "answer_categories": ["strait", "channel", "sound"],
+      "correct_entity_ids": ["strait:strait-of-tartary"],
+      "map": null,
+      "explanation": "O Estreito da Tartária (ou Estreito Tártaro) separa Sacalina do território continental do Extremo Oriente russo ao longo de cerca de 630 km, com largura de 7 a 23 km. Sua parte mais estreita, o Estreito de Nevelskoy, fica ao sul da foz do Amur; ao norte, o liman (estuário) do Amur recebe água doce do rio e abre caminho para o Mar de Okhotsk. O estreito permanece congelado durante cerca de metade do ano.",
+      "hints": [
+        "É uma passagem longa e estreita, com as duas margens no mesmo país.",
+        "Sua porção norte recebe as águas do rio Amur."
+      ],
+      "primary_concept_id": "strait:strait-of-tartary",
+      "secondary_concept_ids": ["island:sakhalin", "river:amur"],
+      "difficulty": 4,
+      "region_ids": ["region:asia"],
+      "entity_ids": ["strait:strait-of-tartary", "island:sakhalin", "sea:sea-of-japan", "sea:sea-of-okhotsk", "river:amur", "country:RUS"],
+      "sources": [
+        {
+          "title": "Strait of Tartary in Autumn (Image of the Day)",
+          "organization": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/strait-of-tartary-in-autumn-150619",
+          "published": "2022-11-18",
+          "accessed": "2026-11-30",
+          "supports": "Estreito entre o continente russo e Sacalina, ligando o Mar do Japão ao de Okhotsk; a parte norte (liman do Amur) recebe água doce do Amur; congelado cerca de metade do ano."
+        },
+        {
+          "title": "Strait of Tartary",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Strait_of_Tartary",
+          "accessed": "2026-11-30",
+          "supports": "~632 km de comprimento, 7–23 km de largura; parte mais estreita é o Estreito de Nevelskoy, ao sul da foz do Amur."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Abertas a página da NASA Earth Observatory (2022) e o verbete da Wikipedia. Pergunta textual de propósito: a geometria NE de strait:strait-of-tartary cobre só o trecho norte (≈51,9–53,4°N), inadequada para destaque em mapa."
+    },
+    {
+      "id": "q-phys-0015",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Qual cordilheira acompanha por cerca de 1.600 km a costa ocidental da Índia, interceptando os ventos úmidos da monção de sudoeste e deixando o planalto do interior em sombra de chuva?",
+      "answer_type": "single_entity",
+      "answer_categories": ["mountain_range"],
+      "correct_entity_ids": ["mountain_range:western-ghats"],
+      "accepted_alternatives": [["mountain_range:western-ghats-1730072703"]],
+      "map": null,
+      "explanation": "Os Gates Ocidentais (Sahyadri) estendem-se das proximidades do rio Tapti até o extremo sul da península indiana, paralelos ao Mar Arábico, por estados como Maharashtra, Goa, Karnataka, Kerala e Tamil Nadu. Ao forçar a ascensão dos ventos da monção de sudoeste, provocam chuvas orográficas intensas no litoral oeste; o ar que cruza a crista já perdeu a umidade, e o Planalto do Decão, a leste, fica em sombra de chuva. O ponto mais alto é o Anamudi, com 2.695 m.",
+      "hints": [
+        "Separa uma estreita planície litorânea do grande planalto do interior peninsular.",
+        "Seu ponto mais alto é o Anamudi, com cerca de 2.700 m."
+      ],
+      "primary_concept_id": "mountain_range:western-ghats",
+      "secondary_concept_ids": ["concept:chuva-orografica", "concept:moncao", "plateau:deccan-plateau"],
+      "difficulty": 3,
+      "region_ids": ["region:asia"],
+      "entity_ids": ["mountain_range:western-ghats", "plateau:deccan-plateau", "sea:arabian-sea", "country:IND"],
+      "sources": [
+        {
+          "title": "Western Ghats | World Heritage Outlook",
+          "organization": "IUCN",
+          "url": "https://worldheritageoutlook.iucn.org/node/1171",
+          "accessed": "2026-11-30",
+          "supports": "Cordilheira de ~1.600 km ao longo da costa oeste da Índia; estados abrangidos; barreira que intercepta os ventos carregados de chuva da monção."
+        },
+        {
+          "title": "Western Ghats",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Western_Ghats",
+          "accessed": "2026-11-30",
+          "supports": "Do rio Tapti ao sul da península, paralela ao Mar Arábico; chuva orográfica no litoral e sombra de chuva sobre o Decão; Anamudi, 2.695 m."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Abertas a ficha da IUCN e o verbete da Wikipedia. O catálogo tem duas entidades 'Gates Ocidentais' (porção principal e trecho sul, ne_id 1730072703); ambas são aceitas."
+    },
+    {
+      "id": "q-phys-0016",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Qual sistema montanhoso do leste australiano funciona como divisor de águas entre os rios que correm para o Pacífico e os que drenam para o interior e para a Bacia Murray-Darling?",
+      "answer_type": "single_entity",
+      "answer_categories": ["mountain_range"],
+      "correct_entity_ids": ["mountain_range:great-dividing-range"],
+      "map": null,
+      "explanation": "A Grande Cordilheira Divisória (Great Dividing Range) coroa as Terras Altas Orientais, que acompanham a maior parte da costa leste da Austrália, e separa os rios que vão para o Pacífico ou o Estreito de Bass daqueles que drenam para o interior e para a Bacia Murray-Darling. Em muitos trechos o divisor é pouco marcado, porque o relevo é de planaltos; as maiores altitudes, acima de 1.800 m, ficam nas Snowy Mountains e nos Alpes Vitorianos, onde está o Monte Kosciuszko. A erosão da borda leste esculpiu a Grande Escarpa, que vai do Cabo York ao sudeste de Vitória.",
+      "hints": [
+        "Em sua porção sul estão as Snowy Mountains e o ponto mais alto do continente australiano.",
+        "Paralela à costa leste, separa a estreita faixa litorânea das planícies do interior."
+      ],
+      "primary_concept_id": "mountain_range:great-dividing-range",
+      "secondary_concept_ids": ["concept:divisor-de-aguas", "basin:murray-darling-basin"],
+      "difficulty": 2,
+      "region_ids": ["region:oceania"],
+      "entity_ids": ["mountain_range:great-dividing-range", "basin:murray-darling-basin", "peak:mount-kosciuszko", "country:AUS"],
+      "sources": [
+        {
+          "title": "The long history of Australian landforms",
+          "organization": "Geoscience Australia",
+          "url": "https://ga.gov.au/scientific-topics/national-location-information/landforms/australian-landforms-and-their-history",
+          "accessed": "2026-11-30",
+          "supports": "O Grande Divisor separa os rios que fluem para oeste e norte dos que vão ao Pacífico; Grande Escarpa do Cabo York ao sudeste de Vitória; Kosciuszko nas montanhas do sul das Terras Altas Orientais."
+        },
+        {
+          "title": "1301.0 – Year Book Australia, 2009–10 (Geography of Australia)",
+          "organization": "Australian Bureau of Statistics",
+          "url": "https://www.abs.gov.au/ausstats/abs@.nsf/0/047D4BA4016F7A0BCA25773700169C25",
+          "accessed": "2026-11-30",
+          "supports": "A Great Dividing Range separa os rios que drenam para o interior ou para a Bacia Murray-Darling dos que vão ao Pacífico ou ao Estreito de Bass; divisor pouco pronunciado; altitudes acima de 1.800 m nas Snowy Mountains e Alpes Vitorianos."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Abertas a página da Geoscience Australia e o Year Book da ABS (2009–10). Atenção de interface: no catálogo a entidade se chama 'Cordilheira australiana' (aliases Great Dividing Range / Gran Cordillera Divisoria); 'Grande Cordilheira Divisória' não é alias."
+    },
+    {
+      "id": "q-phys-0017",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Qual estreito separa a ilha dinamarquesa de Zelândia da província sueca da Escânia, ligando o Kattegat ao Mar Báltico?",
+      "answer_type": "single_entity",
+      "answer_categories": ["strait", "channel", "sound"],
+      "correct_entity_ids": ["sound:resund"],
+      "map": null,
+      "explanation": "O Öresund (Øresund em dinamarquês; 'the Sound' em inglês) forma a fronteira entre Dinamarca e Suécia e, com o Grande Belt e o Pequeno Belt, compõe os estreitos dinamarqueses que conectam o Báltico ao Kattegat. Tem cerca de 118 km de comprimento e apenas 4 km no ponto mais estreito, entre Helsingør e Helsingborg. É raso (média de 12 m) e estratificado: a água salobra do Báltico sai pela superfície, enquanto a água salgada do Kattegat entra pelo fundo. A Ponte do Öresund, inaugurada em 2000, liga Copenhague a Malmö.",
+      "hints": [
+        "Faz parte dos estreitos dinamarqueses e forma a fronteira entre dois países escandinavos.",
+        "É atravessado pela ponte que liga Copenhague a Malmö."
+      ],
+      "primary_concept_id": "sound:resund",
+      "secondary_concept_ids": ["concept:estreitos-dinamarqueses", "sea:baltic-sea", "sea:kattegat"],
+      "difficulty": 3,
+      "region_ids": ["region:europa"],
+      "entity_ids": ["sound:resund", "island:zealand", "sea:kattegat", "sea:baltic-sea", "country:DNK", "country:SWE"],
+      "sources": [
+        {
+          "title": "The Sound: Biodiversity, threats, and transboundary protection (Perry et al.)",
+          "organization": "Oceana",
+          "url": "https://europe.oceana.org/wp-content/uploads/sites/26/the_sound_biodiversity_threats_and_transboundary_protection_2017.pdf",
+          "published": "2017",
+          "accessed": "2026-11-30",
+          "supports": "Estreito entre Dinamarca e Suécia, 4 km no ponto mais estreito; com os Belts forma os estreitos dinamarqueses entre Báltico e Kattegat; profundidade média 12 m; água salobra sai pela superfície e água salgada entra pelo fundo."
+        },
+        {
+          "title": "Øresund",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/%C3%98resund",
+          "accessed": "2026-11-30",
+          "supports": "Separa Zelândia (Dinamarca) da Escânia (Suécia); 118 km de comprimento; ponto mais estreito entre Helsingør e Helsingborg; Ponte do Öresund (2000) liga Copenhague a Malmö."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Aberto o relatório da Oceana (2017; lidas as pp. 1–8) e o verbete da Wikipedia. No catálogo a entidade é do tipo 'sound'; por isso answer_categories inclui strait, channel e sound."
+    },
+    {
+      "id": "q-phys-0018",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Considere apenas o curso principal do rio Mekong, da nascente no Planalto do Tibete até o delta. Selecione todos os países que ele atravessa ou dos quais serve de fronteira.",
+      "answer_type": "entity_set",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:CHN", "country:MMR", "country:LAO", "country:THA", "country:KHM", "country:VNM"],
+      "map": null,
+      "explanation": "O Mekong nasce no Planalto do Tibete e atravessa a província chinesa de Yunnan, onde se chama Lancang. Ao sair da China, forma por cerca de 100 km a fronteira Mianmar–Laos até a tríplice fronteira com a Tailândia (Triângulo Dourado) e depois marca longos trechos da fronteira Laos–Tailândia. Em seguida corta o Camboja e chega ao Mar da China Meridional por um delta no sul do Vietnã, após cerca de 4.800 km.",
+      "hints": [
+        "São seis países, do Tibete ao delta.",
+        "O rio passa pelo Triângulo Dourado, onde três desses países se encontram."
+      ],
+      "primary_concept_id": "river:mekong",
+      "secondary_concept_ids": ["concept:rio-fronteirico", "concept:bacia-transfronteirica"],
+      "difficulty": 3,
+      "region_ids": ["region:asia"],
+      "entity_ids": ["river:mekong", "sea:south-china-sea", "country:CHN", "country:MMR", "country:LAO", "country:THA", "country:KHM", "country:VNM"],
+      "sources": [
+        {
+          "title": "Annual Flood Report 2005 – 2.1 Catchment geography",
+          "organization": "Mekong River Commission (arquivo IW:LEARN)",
+          "url": "https://archive.iwlearn.net/mrcmekong.org/flood_report/2005/the_flood1.htm",
+          "published": "2005",
+          "accessed": "2026-11-30",
+          "supports": "O Mekong percorre ~4.800 km até o Mar da China Meridional; países: China, Mianmar, Laos, Tailândia, Camboja e Vietnã; fronteiras se encontram no Triângulo Dourado."
+        },
+        {
+          "title": "World Atlas: the Rivers of the World – Mekong, Lancang, Mê Kông",
+          "organization": "Euratlas",
+          "url": "https://euratlas.net/geography/world/rivers/mekong.html",
+          "accessed": "2026-11-30",
+          "supports": "Países do curso: China, Birmânia (Mianmar), Tailândia, Laos, Camboja e Vietnã; foz no Mar da China Meridional."
+        },
+        {
+          "title": "Mekong",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mekong",
+          "accessed": "2026-11-30",
+          "supports": "Lancang na China; ~100 km de fronteira Mianmar–Laos até a tríplice fronteira com a Tailândia; trechos longos de fronteira Laos–Tailândia; Camboja e sul do Vietnã."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Lista conferida em três fontes abertas e concordantes (MRC 2005, Euratlas, Wikipedia). Critério: curso principal, atravessa e/ou serve de fronteira. A página atual do MRC e a Britannica não puderam ser lidas (conteúdo ausente / 403)."
+    },
+    {
+      "id": "q-phys-0019",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Considere apenas o curso principal do rio Níger, da nascente ao delta (sem afluentes). Selecione todos os países que ele atravessa ou dos quais serve de fronteira.",
+      "answer_type": "entity_set",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:GIN", "country:MLI", "country:NER", "country:BEN", "country:NGA"],
+      "map": null,
+      "explanation": "O Níger nasce nas terras altas da Guiné, a apenas uns 240 km do Atlântico, mas corre para nordeste, atravessa o Mali, onde forma o Delta Interior, e descreve uma grande curva antes de entrar no país homônimo. Seus últimos cerca de 150 km antes da Nigéria formam a fronteira Níger–Benin. Na Nigéria recebe o Benue, seu principal afluente, em Lokoja, e deságua no Golfo da Guiné por um vasto delta. Países da bacia que o curso principal não toca ficam fora da resposta.",
+      "hints": [
+        "São cinco países; o rio nasce perto do Atlântico, mas segue primeiro para o interior.",
+        "Um deles é tocado apenas num trecho de fronteira, pouco antes de o rio entrar no país onde deságua."
+      ],
+      "primary_concept_id": "river:niger",
+      "secondary_concept_ids": ["concept:rio-fronteirico", "river:benue"],
+      "difficulty": 3,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["river:niger", "river:benue", "country:GIN", "country:MLI", "country:NER", "country:BEN", "country:NGA"],
+      "sources": [
+        {
+          "title": "Niger River (Research Starters)",
+          "organization": "EBSCO",
+          "url": "https://ebsco.com/research-starters/geography-and-cartography/niger-river",
+          "accessed": "2026-11-30",
+          "supports": "Curso por Guiné, Mali, Níger, Benin (fronteira) e Nigéria; nasce a ~240 km do Atlântico; Delta Interior; grande delta no Golfo da Guiné; ~4.180 km."
+        },
+        {
+          "title": "Irrigation potential in Africa: A basin approach (FAO Land and Water Bulletin 4) – The Niger River basin",
+          "organization": "FAO",
+          "url": "https://www.fao.org/4/W4347E/w4347e0i.htm",
+          "published": "1997",
+          "accessed": "2026-11-30",
+          "supports": "Nasce na Guiné, passa pelo Mali (delta interior) e pelo Níger; os últimos 150 km antes da Nigéria formam a fronteira Níger–Benin; o Benue conflui em Lokoja; deságua no Golfo da Guiné."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Lista conferida em duas fontes abertas independentes (EBSCO Research Starters e boletim da FAO de 1997), concordantes nos cinco países. Critério: curso principal, atravessa e/ou fronteira."
+    },
+    {
+      "id": "q-phys-0020",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Considere apenas o curso principal do rio Danúbio, da nascente na Floresta Negra até o delta no Mar Negro. Selecione todos os países que ele atravessa ou dos quais serve de fronteira, inclusive trechos muito curtos de margem.",
+      "answer_type": "entity_set",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:DEU", "country:AUT", "country:SVK", "country:HUN", "country:HRV", "country:SRB", "country:ROU", "country:BGR", "country:MDA", "country:UKR"],
+      "map": null,
+      "explanation": "O Danúbio, com cerca de 2.850 km, nasce na Floresta Negra, na Alemanha, e passa por (ou faz fronteira com) dez países: Alemanha, Áustria, Eslováquia, Hungria, Croácia, Sérvia, Romênia, Bulgária, Moldávia e Ucrânia. Em vários trechos o rio é fronteira internacional; a Moldávia, por exemplo, toca-o apenas num trecho curtíssimo de margem perto de Galați. Perto da foz, divide-se nos braços Chilia, Sulina e Sfântu Gheorghe, que formam o delta no Mar Negro.",
+      "hints": [
+        "São dez países, da Europa Central ao Mar Negro.",
+        "Não esqueça um país cuja margem no rio é curtíssima, perto da cidade de Galați."
+      ],
+      "primary_concept_id": "river:danube",
+      "secondary_concept_ids": ["concept:rio-fronteirico", "concept:rio-internacional"],
+      "difficulty": 4,
+      "region_ids": ["region:europa"],
+      "entity_ids": ["river:danube", "sea:black-sea", "country:DEU", "country:AUT", "country:SVK", "country:HUN", "country:HRV", "country:SRB", "country:ROU", "country:BGR", "country:MDA", "country:UKR"],
+      "sources": [
+        {
+          "title": "Danube River (Research Starters)",
+          "organization": "EBSCO",
+          "url": "https://www.ebsco.com/research-starters/environmental-sciences/danube-river",
+          "accessed": "2026-11-30",
+          "supports": "Países: Alemanha, Áustria, Eslováquia, Hungria, Croácia, Sérvia, Bulgária, Romênia, Moldávia e Ucrânia; nasce na Floresta Negra; braços Chilia, Sulina e Sfântu Gheorghe no delta; ~2.850 km."
+        },
+        {
+          "title": "Danube",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Danube",
+          "accessed": "2026-11-30",
+          "supports": "Dez países em ordem de fluxo, incluindo a Moldávia pelo trecho curto perto de Galați; nascente em Donaueschingen; delta no Mar Negro."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Lista conferida em duas fontes abertas e concordantes (EBSCO e Wikipedia). As páginas do ICPDR deram 403; os membros da Comissão do Danúbio (mesmos dez Estados) apareceram só em resultado de busca e não foram usados como fonte. Critério explícito inclui trechos curtos de margem (Moldávia)."
+    },
+    {
+      "id": "q-phys-0021",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Selecione todos os países atravessados pela Cordilheira dos Andes.",
+      "answer_type": "entity_set",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:VEN", "country:COL", "country:ECU", "country:PER", "country:BOL", "country:CHL", "country:ARG"],
+      "map": null,
+      "explanation": "Os Andes, a mais longa cordilheira continental do mundo (de cerca de 7.000 a 7.600 km, conforme a fonte), atravessam sete países: Venezuela, Colômbia, Equador, Peru, Bolívia, Chile e Argentina. Mais de cinquenta picos andinos superam 6.000 m, e o ponto culminante é o Aconcágua, na Argentina, com cerca de 6.961 m.",
+      "hints": [
+        "São sete países, incluindo um com costa no Caribe.",
+        "Um dos países andinos não tem litoral."
+      ],
+      "primary_concept_id": "mountain_range:andes",
+      "secondary_concept_ids": ["concept:cordilheira-transnacional"],
+      "difficulty": 2,
+      "region_ids": ["region:americas"],
+      "entity_ids": ["mountain_range:andes", "peak:aconcagua", "country:VEN", "country:COL", "country:ECU", "country:PER", "country:BOL", "country:CHL", "country:ARG"],
+      "sources": [
+        {
+          "title": "Longest continental mountain range",
+          "organization": "Guinness World Records",
+          "url": "https://www.guinnessworldrecords.com/world-records/longest-continental-mountain-range",
+          "accessed": "2026-11-30",
+          "supports": "Os Andes são a cordilheira continental mais longa (7.600 km), abrangem sete países e têm mais de cinquenta picos acima de 6.000 m."
+        },
+        {
+          "title": "Andes",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andes",
+          "accessed": "2026-11-30",
+          "supports": "Os sete países: Argentina, Chile, Bolívia, Peru, Equador, Colômbia e Venezuela; Aconcágua, 6.961 m."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Guinness confirma o número (sete) e a Wikipedia nomeia os países; as duas fontes concordam. O comprimento varia entre fontes, por isso a explicação dá a faixa."
+    },
+    {
+      "id": "q-phys-0022",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Selecione todos os países que têm litoral no Mar Cáspio.",
+      "answer_type": "entity_set",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:AZE", "country:IRN", "country:KAZ", "country:RUS", "country:TKM"],
+      "map": null,
+      "explanation": "Cinco Estados são ribeirinhos do Cáspio: Azerbaijão, Irã, Cazaquistão, Rússia e Turcomenistão. Todos assinaram a Convenção de Teerã (adotada em 2003, em vigor desde 2006), primeiro acordo regional juridicamente vinculante entre os cinco, voltado à proteção ambiental desse mar fechado. A cooperação entre eles ganhou impulso após a dissolução da União Soviética, em 1991.",
+      "hints": [
+        "São cinco países; antes de 1991 eram apenas dois.",
+        "Quatro deles foram repúblicas da antiga União Soviética."
+      ],
+      "primary_concept_id": "sea:caspian-sea",
+      "secondary_concept_ids": ["concept:estados-ribeirinhos"],
+      "difficulty": 2,
+      "region_ids": ["region:asia", "region:oriente-medio", "region:europa"],
+      "entity_ids": ["sea:caspian-sea", "country:AZE", "country:IRN", "country:KAZ", "country:RUS", "country:TKM"],
+      "sources": [
+        {
+          "title": "About the Tehran Convention",
+          "organization": "Caspian Environmental Information Centre (CEIC) / Secretariado da Convenção de Teerã (UNEP)",
+          "url": "https://tehranconvention.org/en/node/6",
+          "accessed": "2026-11-30",
+          "supports": "Os cinco Estados litorâneos (Azerbaijão, Irã, Cazaquistão, Rússia, Turcomenistão); convenção adotada em Teerã em 2003 e em vigor desde 12/08/2006; cooperação ampliada após 1991."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Aberta a página oficial da Convenção de Teerã (portal CEIC). A página da UNEP deu 403. Fato geográfico estável."
+    },
+    {
+      "id": "q-phys-0023",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Ordene os países atravessados pelo rio Eufrates, da nascente até a confluência com o Tigre.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:TUR", "country:SYR", "country:IRQ"],
+      "map": null,
+      "explanation": "O Eufrates, rio mais longo da Ásia Ocidental (cerca de 2.786 km), forma-se no leste da Turquia, a partir dos formadores Karasu e Murat, e a maior parte de sua vazão vem das chuvas e neves das terras altas armênias. Cruza a Síria, onde recebe o Sajur, o Balikh e o Khabour, e entra no Iraque, onde se une ao Tigre perto de Qurna para formar o Chatt al-Arab, que deságua no Golfo Pérsico. Turquia, Síria e Iraque são os três países ribeirinhos, embora a bacia alcance também pequenas áreas da Arábia Saudita e da Jordânia.",
+      "hints": [
+        "Começa no país mais a montante do sistema Tigre–Eufrates.",
+        "No meio do percurso, atravessa o país onde fica o Lago Assad."
+      ],
+      "primary_concept_id": "river:euphrates",
+      "secondary_concept_ids": ["concept:sequencia-hidrografica", "river:shatt-al-arab"],
+      "difficulty": 2,
+      "region_ids": ["region:oriente-medio"],
+      "entity_ids": ["river:euphrates", "river:tigris", "river:shatt-al-arab", "gulf:persian-gulf", "country:TUR", "country:SYR", "country:IRQ"],
+      "sources": [
+        {
+          "title": "Inventory of Shared Water Resources in Western Asia – Chapter 1: Euphrates River Basin",
+          "organization": "UN-ESCWA e BGR",
+          "url": "https://waterinventory.org/sites/waterinventory.org/files/chapters/Chapter-01-Euphrates-River-Basin-web.pdf",
+          "published": "2013",
+          "accessed": "2026-11-30",
+          "supports": "Ribeirinhos: Iraque, Síria, Turquia; bacia também na Arábia Saudita e Jordânia; 2.786 km; vazão originada nas terras altas armênias; afluentes Sajur, Balikh e Khabour na Síria; formadores Karasu e Murat e Lago Assad no mapa; confluência com o Tigre em Qurna formando o Chatt al-Arab, única saída para o Golfo Pérsico."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "PDF do inventário ESCWA-BGR baixado e lido (pp. 1–8: resumo, tabela de dados da bacia, mapa e esquema do sistema Tigre–Eufrates–Chatt al-Arab). Ordem inequívoca: Turquia → Síria → Iraque, sem trechos de fronteira que criem empate."
+    },
+    {
+      "id": "q-phys-0024",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Ordene a sequência hidrográfica: comece pelo rio que nasce na Serra de Agudos Grandes (SP) e marca a divisa de São Paulo com o estado vizinho ao sul; depois, o rio principal que o recebe pela margem esquerda; por fim, o estuário em que esse rio principal deságua.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": ["river", "gulf", "estuary"],
+      "correct_entity_ids": ["river:paranapanema", "river:parana-river", "gulf:rio-de-la-plata"],
+      "accepted_alternatives": [["river:paranapanema", "river:parana", "gulf:rio-de-la-plata"]],
+      "map": null,
+      "explanation": "O Paranapanema nasce na Serra de Agudos Grandes, no sudeste paulista, e corre cerca de 900 km para oeste, formando boa parte da divisa SP–PR, até desaguar no rio Paraná, do qual é afluente direto pela margem esquerda. O Paraná, por sua vez, une-se ao rio Uruguai para formar o Rio da Prata, estuário compartilhado por Argentina e Uruguai que se abre para o Atlântico. Paraná e Uruguai respondem juntos por cerca de 97% da descarga que chega ao Prata.",
+      "hints": [
+        "Os três elementos pertencem à mesma grande bacia, a segunda maior da América do Sul.",
+        "O rio principal se junta ao Uruguai antes de chegar ao oceano."
+      ],
+      "primary_concept_id": "river:paranapanema",
+      "secondary_concept_ids": ["concept:sequencia-hidrografica", "river:parana-river", "gulf:rio-de-la-plata"],
+      "difficulty": 3,
+      "region_ids": ["region:americas"],
+      "entity_ids": ["river:paranapanema", "river:parana-river", "river:parana", "gulf:rio-de-la-plata", "ocean:atlantic-ocean-1159115149", "country:BRA", "country:ARG", "country:URY"],
+      "sources": [
+        {
+          "title": "Plano Integrado de Recursos Hídricos da UGRH Paranapanema (PIRH Paranapanema) – metadados",
+          "organization": "Agência Nacional de Águas e Saneamento Básico (ANA) / SNIRH",
+          "url": "https://metadados.snirh.gov.br/geonetwork/srv/api/records/45d66f15-0605-4167-ac08-b24a6cdc2879",
+          "accessed": "2026-11-30",
+          "supports": "O Paranapanema é afluente direto do Paraná pela margem esquerda, forma parte da divisa PR–SP, nasce na Serra de Agudos Grandes e percorre ~900 km para oeste."
+        },
+        {
+          "title": "Rio de la Plata (La Plata River) and Estuary (Argentina and Uruguay) – The Wetland Book (Baigún, Colautti e Maiztegui)",
+          "organization": "Springer, via repositório Naturalis da Universidad Nacional de La Plata",
+          "url": "https://api.naturalis.fcnym.unlp.edu.ar/server/api/core/bitstreams/88e0853f-815b-48fc-aacc-64d098d0070c/content",
+          "published": "2016",
+          "accessed": "2026-11-30",
+          "supports": "O sistema do Prata, compartilhado por Argentina e Uruguai, é formado principalmente pelos rios Paraná e Uruguai (97% da descarga) e se abre para o Atlântico; drena a segunda maior bacia da América do Sul."
+        },
+        {
+          "title": "Río de la Plata",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/R%C3%ADo_de_la_Plata",
+          "accessed": "2026-11-30",
+          "supports": "Estuário formado pela confluência do Uruguai e do Paraná em Punta Gorda; deságua no Atlântico; o Paraná é seu principal tributário."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Abertos o registro de metadados da ANA (PIRH Paranapanema), o capítulo de Baigún et al. (PDF lido, pp. 1–2) e o verbete da Wikipedia. O catálogo tem duas entidades 'Paraná' (river:parana, trecho alto onde o Paranapanema conflui, e river:parana-river, trecho baixo); ambas aceitas. O Rio da Prata está tipado como 'gulf' no catálogo, por isso a categoria gulf foi incluída."
+    },
+    {
+      "id": "q-phys-0025",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Ordene a sequência hidrográfica: comece pelo rio formado pela junção do Mbomou com o Uele, que marca a fronteira entre a República Centro-Africana e o país cuja capital é Kinshasa e, depois, a fronteira entre os países cujas capitais são Kinshasa e Brazzaville; em seguida, o rio principal que o recebe; por fim, o oceano em que este deságua.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": ["river", "ocean", "sea"],
+      "correct_entity_ids": ["river:ubangi", "river:congo-1159120849", "ocean:atlantic-ocean-1159115149"],
+      "accepted_alternatives": [
+        ["river:ubangi", "river:congo", "ocean:atlantic-ocean-1159115149"],
+        ["river:ubangi", "river:congo-1159120849", "ocean:atlantic-ocean"],
+        ["river:ubangi", "river:congo", "ocean:atlantic-ocean"]
+      ],
+      "map": null,
+      "explanation": "O Ubangui nasce da confluência do Mbomou com o Uele e corre para oeste ao longo da fronteira entre a RD Congo e a República Centro-Africana; depois vira para o sul, marcando a fronteira RD Congo–República do Congo, até se unir ao Congo em Liranga. É o maior afluente da margem direita do Congo, com bacia de mais de 777 mil km². O Congo, segundo maior rio do mundo em vazão, despeja cerca de 40 mil m³/s no Atlântico, formando uma pluma de água doce que avança uns 800 km mar adentro.",
+      "hints": [
+        "O afluente chega ao rio principal pela margem direita, vindo do norte.",
+        "O rio principal despeja cerca de 40 mil m³ de água por segundo no oceano."
+      ],
+      "primary_concept_id": "river:ubangi",
+      "secondary_concept_ids": ["concept:sequencia-hidrografica", "river:congo-1159120849"],
+      "difficulty": 3,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["river:ubangi", "river:mbomou", "river:uele", "river:congo-1159120849", "ocean:atlantic-ocean-1159115149", "country:COD", "country:CAF", "country:COG"],
+      "sources": [
+        {
+          "title": "Sudanic Congo – Oubangi (Freshwater Ecoregions of the World)",
+          "organization": "WWF / The Nature Conservancy (FEOW)",
+          "url": "https://www.feow.org/ecoregions/details/535",
+          "accessed": "2026-11-30",
+          "supports": "O Oubangui é um grande afluente do rio Congo, com bacia de mais de 777.000 km²; acompanha fronteiras da RD Congo com a RCA e com a República do Congo."
+        },
+        {
+          "title": "Ubangi River",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ubangi_River",
+          "accessed": "2026-11-30",
+          "supports": "Formado pelo Mbomou e pelo Uele; fronteira RCA–RDC e depois RDC–República do Congo; maior afluente da margem direita do Congo; conflui em Liranga."
+        },
+        {
+          "title": "Forty Thousand Cubic Meters of Fresh Water Flow from the Congo into the Atlantic Every Second",
+          "organization": "Eos (American Geophysical Union)",
+          "url": "https://eos.org/research-spotlights/forty-thousand-cubic-meters-of-fresh-water-flow-from-the-congo-into-the-atlantic-every-second-a-new-study-traces-where-it-goes-from-there",
+          "published": "2026-07-02",
+          "accessed": "2026-11-30",
+          "supports": "O Congo, segundo maior rio do mundo, lança ~40.000 m³/s no Atlântico, com pluma que se estende ~800 km ao largo."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Abertas a ficha FEOW, o verbete da Wikipedia e o artigo da Eos. O catálogo tem duas entidades 'Congo' (river:congo-1159120849 cobre o curso inferior onde o Ubangui conflui; river:congo é um trecho superior com o mesmo Wikidata Q3503) e duas 'Oceano Atlântico' (Norte e Sul); todas as combinações são aceitas, com a foz no Atlântico Sul como resposta principal."
+    },
+    {
+      "id": "q-phys-0026",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Ordene a sequência hidrográfica: comece pelo afluente que desce do norte, passando por Guangyuan e Nanchong, e conflui com o rio principal na cidade de Chongqing; depois, o rio principal; por fim, o mar em que este deságua.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": ["river", "sea", "ocean"],
+      "correct_entity_ids": ["river:jialing", "river:yangtze", "sea:east-china-sea"],
+      "map": null,
+      "explanation": "O Jialing, com cerca de 1.120 km e bacia de quase 160 mil km², corre de norte para sul pela província de Sichuan e se une ao Yangtzé em Chongqing. A erosão em sua bacia é a principal fonte dos sedimentos do Yangtzé, e suas águas estiveram na origem de cheias históricas do rio principal, como a de 1870. O Yangtzé, por sua vez, deságua no Mar da China Oriental logo a nordeste de Xangai, levando uma grande carga de sedimentos em suspensão.",
+      "hints": [
+        "O afluente drena boa parte da província de Sichuan.",
+        "O rio principal chega ao mar logo a nordeste de Xangai."
+      ],
+      "primary_concept_id": "river:jialing",
+      "secondary_concept_ids": ["concept:sequencia-hidrografica", "river:yangtze"],
+      "difficulty": 4,
+      "region_ids": ["region:asia"],
+      "entity_ids": ["river:jialing", "river:yangtze", "sea:east-china-sea", "basin:sichuan-basin", "country:CHN"],
+      "sources": [
+        {
+          "title": "Catalogue of Rivers for Southeast Asia and the Pacific, Vol. IV – Jialing Jiang (China-12)",
+          "organization": "Catalogue of Rivers for Southeast Asia and the Pacific (série hospedada pela Universidade de Kyoto)",
+          "url": "https://hywr.kuciv.kyoto-u.ac.jp/ihp/riverCatalogue/Vol_04/01_China-12.pdf",
+          "accessed": "2026-11-30",
+          "supports": "O Jialing é grande afluente do Yangtzé; corre de norte para sul passando por Guangyuan, Cangxi, Nanchong e Wusheng e encontra o Yangtzé em Chongqing; ~1.120 km, bacia ~160.000 km²; principal fonte de sedimentos do Yangtzé; cheia de 1870 causada sobretudo por suas águas."
+        },
+        {
+          "title": "Ocean Color Image Gallery – Yangtze River Mouth",
+          "organization": "NASA Ocean Biology Processing Group / OB.DAAC",
+          "url": "https://oceandata.sci.gsfc.nasa.gov/gallery/719",
+          "accessed": "2026-11-30",
+          "supports": "O Yangtzé deságua no Mar da China Oriental logo a nordeste de Xangai, com grande carga de sedimentos em suspensão."
+        }
+      ],
+      "review_date": "2026-11-30",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "PDF do catálogo de rios lido (pp. 1–2: tabela de dados e descrição geral) e página da NASA Ocean Color aberta. O índice da série na Universidade de Kyoto não nomeia a organização responsável (provavelmente o programa UNESCO-IHP regional), por isso a fonte foi registrada sem atribuir autoria não confirmada. O catálogo também tem river:jinsha (Yangtzé superior, acima de Yibin), que não é aceito, pois o Jialing conflui abaixo desse trecho."
+    }
+  ]
+}

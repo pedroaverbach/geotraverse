@@ -1,0 +1,164 @@
+{
+  "sets": [
+    {
+      "id": "set:eu",
+      "label": "membros da União Europeia",
+      "short": "UE",
+      "members": ["AUT", "BEL", "BGR", "HRV", "CYP", "CZE", "DNK", "EST", "FIN", "FRA", "DEU", "GRC", "HUN", "IRL", "ITA", "LVA", "LTU", "LUX", "MLT", "NLD", "POL", "PRT", "ROU", "SVK", "SVN", "ESP", "SWE"],
+      "reference_date": "2026-11-30",
+      "volatility": "periodic",
+      "notes": "27 Estados-membros plenos, conforme a lista oficial da UE (duas páginas de resultados: 20 + 7). Países candidatos e parceiros ficam fora. Nenhuma adesão ou saída em 2024–2026 (a entrada da Bulgária na zona do euro em 2026 não altera a condição de membro). Critério do jogo: o conjunto é por jurisdição do grafo, de modo que todo território agregado à jurisdição conta como membro (ex.: a Guiana Francesa conta como FRA), independentemente do regime específico desse território perante a organização.",
+      "sources": [
+        {
+          "title": "EU countries",
+          "organization": "União Europeia (european-union.europa.eu)",
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries_en",
+          "accessed": "2026-11-30",
+          "supports": "Lista oficial com 27 resultados; a primeira página mostra Áustria a Países Baixos (20 países)."
+        },
+        {
+          "title": "EU countries (página 2 da listagem)",
+          "organization": "União Europeia (european-union.europa.eu)",
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries_en?page=1",
+          "accessed": "2026-11-30",
+          "supports": "Segunda página da lista oficial: Polônia, Portugal, Romênia, Eslováquia, Eslovênia, Espanha e Suécia, fechando 27 membros."
+        }
+      ]
+    },
+    {
+      "id": "set:nato",
+      "label": "membros da OTAN",
+      "short": "OTAN",
+      "members": ["ALB", "BEL", "BGR", "CAN", "HRV", "CZE", "DNK", "EST", "FIN", "FRA", "DEU", "GRC", "HUN", "ISL", "ITA", "LVA", "LTU", "LUX", "MNE", "MKD", "NOR", "POL", "PRT", "ROU", "SVK", "SVN", "ESP", "SWE", "NLD", "TUR", "GBR", "USA"],
+      "reference_date": "2026-11-30",
+      "volatility": "periodic",
+      "notes": "32 Aliados (membros plenos); parceiros e aspirantes ficam fora. Adesões mais recentes: Finlândia (2023, 31º membro) e Suécia (7 de março de 2024, 32º membro). Não foi encontrada nenhuma adesão posterior até a data de referência. Critério do jogo: o conjunto é por jurisdição do grafo, de modo que todo território agregado à jurisdição conta como membro (ex.: a Guiana Francesa conta como FRA), independentemente da área geográfica coberta pelo Tratado.",
+      "sources": [
+        {
+          "title": "NATO member countries",
+          "organization": "OTAN (nato.int)",
+          "url": "https://www.nato.int/cps/en/natohq/nato_countries.htm",
+          "accessed": "2026-11-30",
+          "supports": "Lista dos 32 países-membros com o ano de adesão de cada um (Finlândia 2023, Suécia 2024); página atualizada em 11/03/2024."
+        },
+        {
+          "title": "Member countries",
+          "organization": "OTAN (nato.int)",
+          "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+          "accessed": "2026-11-30",
+          "supports": "Confirma 32 membros e que a Suécia depositou seu instrumento de adesão em 7 de março de 2024, tornando-se o 32º membro."
+        }
+      ]
+    },
+    {
+      "id": "set:asean",
+      "label": "membros da ASEAN",
+      "short": "ASEAN",
+      "members": ["BRN", "KHM", "IDN", "LAO", "MYS", "MMR", "PHL", "SGP", "THA", "VNM", "TLS"],
+      "reference_date": "2026-11-30",
+      "volatility": "periodic",
+      "notes": "11 Estados-membros plenos; observadores ficam fora. Timor-Leste foi acolhido como 11º Estado-membro na 47ª Cúpula da ASEAN (Kuala Lumpur, 26 de outubro de 2025). A declaração da cúpula o incentiva a cumprir os critérios restantes do Roadmap (adesão a todos os tratados da ASEAN), mas isso não altera sua condição de membro. Mianmar continua Estado-membro: a crise política, tratada pelo Consenso de Cinco Pontos, não retira a condição de membro. Os outros dez membros são os signatários da Carta da ASEAN.",
+      "sources": [
+        {
+          "title": "Chairman's Statement of the 47th ASEAN Summit (Kuala Lumpur, 26 October 2025)",
+          "organization": "ASEAN (asean.org)",
+          "url": "https://asean.org/wp-content/uploads/2025/11/CHAIRMANS-STATEMENT-47TH-ASEAN-SUMMIT.pdf",
+          "accessed": "2026-11-30",
+          "supports": "Parágrafo 3: os líderes acolhem a República Democrática de Timor-Leste como 11º Estado-membro da ASEAN; parágrafos 15–16 tratam dos critérios restantes do Roadmap e de sua plena participação."
+        },
+        {
+          "title": "Charter of the Association of Southeast Asian Nations",
+          "organization": "ASEAN (asean.org)",
+          "url": "https://asean.org/wp-content/uploads/2021/09/21069.pdf",
+          "accessed": "2026-11-30",
+          "supports": "O preâmbulo da Carta nomeia os dez Estados-membros anteriores a Timor-Leste: Brunei, Camboja, Indonésia, Laos, Malásia, Mianmar, Filipinas, Singapura, Tailândia e Vietnã."
+        }
+      ]
+    },
+    {
+      "id": "set:arab-league",
+      "label": "membros da Liga Árabe",
+      "short": "Liga Árabe",
+      "members": ["DZA", "BHR", "COM", "DJI", "EGY", "IRQ", "JOR", "KWT", "LBN", "LBY", "MRT", "MAR", "OMN", "PSE", "QAT", "SAU", "SOM", "SDN", "SYR", "TUN", "ARE", "YEM"],
+      "reference_date": "2026-11-30",
+      "volatility": "periodic",
+      "notes": "22 Estados-membros; observadores ficam fora. Tratamento de suspensos: a suspensão atinge a participação nos órgãos da Liga, não a condição de membro. Por isso, um membro suspenso continua no conjunto (mesmo critério do conjunto da CPLP). A Síria, suspensa de 2011 a maio de 2023, já figurava entre os 22 membros listados pela UE em 2021 e foi readmitida em 7 de maio de 2023. Na data de referência, nenhum membro aparece como suspenso nas fontes consultadas. Em abril e maio de 2026 a imprensa especulou sobre uma saída dos Emirados Árabes Unidos, mas não foi encontrado anúncio formal; um funcionário emiradense negou novas saídas, e a página da chancelaria chinesa (atualizada em julho de 2026) ainda lista os Emirados entre os 22. A Palestina (PSE) é membro. O Marrocos é membro, mas o Saara Ocidental (ESH) é território especial no grafo e não entra no conjunto.",
+      "sources": [
+        {
+          "title": "阿拉伯国家联盟 — 基本情况 (Liga dos Estados Árabes — informações básicas)",
+          "organization": "Ministério das Relações Exteriores da China (mfa.gov.cn)",
+          "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gjhdqzz_681964/lhg_682830/jbqk_682832/",
+          "accessed": "2026-11-30",
+          "supports": "Lista os 22 Estados-membros, incluindo Síria, Palestina e Emirados Árabes Unidos, sem menção a membro suspenso; página atualizada em julho de 2026."
+        },
+        {
+          "title": "League of Arab States (LAS) and the EU",
+          "organization": "Serviço Europeu de Ação Externa (eeas.europa.eu)",
+          "url": "https://www.eeas.europa.eu/eeas/league-arab-states-las-and-eu_en",
+          "accessed": "2026-11-30",
+          "supports": "Página de 03/08/2021 que nomeia os mesmos 22 países-membros. Na época a Síria estava suspensa e ainda assim aparece na lista, o que mostra que a suspensão não retirava a condição de membro."
+        },
+        {
+          "title": "Arab League votes to reinstate Syria's membership after 12-year suspension",
+          "organization": "PBS NewsHour (Associated Press)",
+          "url": "https://www.pbs.org/newshour/world/arab-league-votes-to-reinstate-syrias-membership-after-12-year-suspension",
+          "accessed": "2026-11-30",
+          "supports": "Em 7 de maio de 2023, reunidos no Cairo, os países da Liga votaram pelo retorno da Síria, encerrando a suspensão iniciada em 2011."
+        },
+        {
+          "title": "UAE reviews ties after OPEC exit, rules out more pullouts",
+          "organization": "Aaj News",
+          "url": "https://english.aaj.tv/news/amp/330457636",
+          "accessed": "2026-11-30",
+          "supports": "Em 29/04/2026, um funcionário dos Emirados afirmou que o país não considera novas saídas de organismos naquele momento, em meio à especulação sobre a Liga Árabe."
+        }
+      ]
+    },
+    {
+      "id": "set:cplp",
+      "label": "membros da CPLP",
+      "short": "CPLP",
+      "members": ["AGO", "BRA", "CPV", "GNB", "GNQ", "MOZ", "PRT", "STP", "TLS"],
+      "reference_date": "2026-11-30",
+      "volatility": "periodic",
+      "notes": "9 Estados-membros; observadores associados ficam fora. A Guiné-Bissau está com a participação em todas as atividades da CPLP suspensa desde 16 de dezembro de 2025 (resolução da I Conferência Extraordinária de Chefes de Estado e de Governo, após o golpe de 26 de novembro de 2025), até a retomada da ordem constitucional. A suspensão é da participação, não da condição de membro: a CPLP continua listando nove Estados-membros. Por isso, e pelo mesmo critério do conjunto da Liga Árabe, a Guiné-Bissau continua no conjunto. Até o início de novembro de 2026 a suspensão seguia em vigor, e uma missão de bons ofícios foi adiada para dezembro. Para restringir aos membros com participação ativa, remova GNB.",
+      "sources": [
+        {
+          "title": "Estados-membros",
+          "organization": "Comunidade dos Países de Língua Portuguesa (cplp.org)",
+          "url": "https://www.cplp.org/estados-membros/",
+          "accessed": "2026-11-30",
+          "supports": "Lista oficial dos nove Estados-membros: Angola, Brasil, Cabo Verde, Guiné-Bissau, Guiné Equatorial, Moçambique, Portugal, São Tomé e Príncipe e Timor-Leste."
+        },
+        {
+          "title": "Resolução sobre a suspensão da participação da Guiné-Bissau nas atividades da CPLP (I Conferência Extraordinária de Chefes de Estado e de Governo, 16/12/2025)",
+          "organization": "Comunidade dos Países de Língua Portuguesa (cplp.org)",
+          "url": "https://www.cplp.org/media/rnof12ed/resolução-sobre-a-suspensão-da-guiné-bissau-da-cplp-_-i-cceg-ext-cplp_16-12-2025.pdf",
+          "accessed": "2026-11-30",
+          "supports": "Decide suspender a participação da Guiné-Bissau em todas as atividades da CPLP até a retomada da ordem constitucional e eleger Timor-Leste para a presidência pro tempore."
+        },
+        {
+          "title": "I Conferência Extraordinária",
+          "organization": "Comunidade dos Países de Língua Portuguesa (cplp.org)",
+          "url": "https://www.cplp.org/noticias/noticias-detalhe/?id=23802",
+          "accessed": "2026-11-30",
+          "supports": "Conferência virtual de 16/12/2025 que aprovou a Resolução sobre a Suspensão da Guiné-Bissau."
+        },
+        {
+          "title": "Missão da CPLP deverá deslocar-se à Guiné-Bissau em dezembro, informou MNE timorense",
+          "organization": "RTP (agência Lusa)",
+          "url": "https://www.rtp.pt/noticias/mundo/missao-da-cplp-devera-deslocar-se-a-guine-bissau-em-dezembro-informou-mne-timorense_n1775226",
+          "accessed": "2026-11-30",
+          "supports": "No outono de 2026 a Guiné-Bissau seguia suspensa da participação nas atividades da CPLP; a missão prevista para 3–5 de novembro foi adiada para dezembro."
+        },
+        {
+          "title": "\"Somos nove Estados-membros\", diz secretária-executiva da CPLP",
+          "organization": "RTP",
+          "url": "https://www.rtp.pt/noticias/economia/somos-nove-estados-membros-diz-secretaria-executiva-da-cplp_n1751172",
+          "accessed": "2026-11-30",
+          "supports": "Em meados de 2026, a secretária-executiva afirma que a CPLP tem nove Estados-membros e que a Guiné-Bissau continua membro apesar da suspensão."
+        }
+      ]
+    }
+  ]
+}
