@@ -1,0 +1,690 @@
+{
+  "entities": [
+    {
+      "id": "treaty:convencao-de-montreux",
+      "type": "treaty",
+      "name": "Convenção de Montreux (1936)",
+      "aliases": [
+        "Convenção de Montreux sobre o Regime dos Estreitos",
+        "Montreux Convention",
+        "Convention de Montreux",
+        "Convenção dos Estreitos (1936)"
+      ],
+      "region_ids": [
+        "region:europa",
+        "region:oriente-medio"
+      ],
+      "valid_from": "1936",
+      "description": "Tratado de 1936 que restaurou a autoridade soberana da Turquia sobre os estreitos do Bósforo e de Dardanelos e regula a passagem de navios mercantes e de guerra entre o Mar Negro e o Mediterrâneo.",
+      "sources": [
+        {
+          "title": "Straits, Turkish (J. C. Hurewitz) — Encyclopedia of the Modern Middle East and North Africa",
+          "organization": "Encyclopedia.com",
+          "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/straits-turkish",
+          "accessed": "2026-12-01",
+          "supports": "Convenção de 1936 restaurou a autoridade soberana turca sobre os estreitos"
+        },
+        {
+          "title": "Closing the Turkish Straits in Times of War (Raul Pedrozo)",
+          "organization": "Lieber Institute for Law & Warfare — West Point (Articles of War)",
+          "url": "https://lieber.westpoint.edu/closing-turkish-straits-war/",
+          "published": "2022-03-03",
+          "accessed": "2026-12-01",
+          "supports": "Artigos 19 a 21: restrição a navios de guerra de beligerantes, com exceção para os que retornam à base no Mar Negro"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordos-de-minsk",
+      "type": "treaty",
+      "name": "Acordos de Minsk (2014–2015)",
+      "aliases": [
+        "Minsk II",
+        "Protocolo de Minsk",
+        "Pacote de Medidas para a Implementação dos Acordos de Minsk",
+        "Minsk agreements",
+        "Minsk-2"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "2014",
+      "description": "Protocolo de Minsk (5 de setembro de 2014) e 'Pacote de Medidas' conhecido como Minsk II (12 de fevereiro de 2015), firmados no Grupo de Contato Trilateral para um cessar-fogo e uma solução política no leste da Ucrânia. Não confundir com o Acordo de Belavezha (1991).",
+      "sources": [
+        {
+          "title": "Armed conflict in Ukraine: Chronological timeline of the implementation of the Minsk agreements (V. L. Lukichev)",
+          "organization": "Geneva Centre for Security Sector Governance (DCAF)",
+          "url": "https://dcaf.ch/sites/default/files/publications/documents/ArmedConflictUkraine_TimelineMinskAgreements_EN_Mar2022.pdf",
+          "published": "2022-03",
+          "accessed": "2026-12-01",
+          "supports": "Protocolo de Minsk de 5/9/2014 e Pacote de Medidas (Minsk II) de 12/2/2015, após cúpula do Formato Normandia em Minsk"
+        }
+      ]
+    },
+    {
+      "id": "organization:grupo-de-minsk-osce",
+      "type": "organization",
+      "name": "Grupo de Minsk da OSCE",
+      "aliases": [
+        "Grupo de Minsk",
+        "Processo de Minsk",
+        "OSCE Minsk Group",
+        "Conferência de Minsk"
+      ],
+      "region_ids": [
+        "region:europa",
+        "region:asia"
+      ],
+      "valid_from": "1992",
+      "valid_to": "2025",
+      "description": "Mecanismo criado em 1992 para mediar o conflito de Nagorno-Karabakh, copresidido desde 1997 por EUA, França e Rússia; encerrado pela OSCE em 2025, a pedido conjunto de Armênia e Azerbaijão.",
+      "sources": [
+        {
+          "title": "OSCE Minsk Process and related structures (closed)",
+          "organization": "OSCE",
+          "url": "https://www.osce.org/mg",
+          "accessed": "2026-12-01",
+          "supports": "Criação em 1992, copresidência de França, Rússia e EUA desde 1997, encerramento decidido em 1/9/2025 e concluído em 30/11/2025"
+        },
+        {
+          "title": "OSCE Ministerial Council decision on the closure of the Minsk process and related structures (press release)",
+          "organization": "OSCE — Presidência em exercício",
+          "url": "https://www.osce.org/chairpersonship/596899",
+          "published": "2025-09-01",
+          "accessed": "2026-12-01",
+          "supports": "Decisão de 1/9/2025, por consenso dos 57 Estados participantes, após o pedido conjunto de Armênia e Azerbaijão e a declaração de Washington de 8/8/2025"
+        }
+      ]
+    },
+    {
+      "id": "organization:osce",
+      "type": "organization",
+      "name": "Organização para a Segurança e Cooperação na Europa (OSCE)",
+      "aliases": [
+        "OSCE",
+        "Organization for Security and Co-operation in Europe",
+        "CSCE",
+        "Conferência sobre Segurança e Cooperação na Europa"
+      ],
+      "region_ids": [
+        "region:europa",
+        "region:asia",
+        "region:americas"
+      ],
+      "description": "Organização regional de segurança com 57 Estados participantes; conduziu o processo de Minsk sobre Nagorno-Karabakh e participou do Grupo de Contato Trilateral sobre o leste da Ucrânia.",
+      "sources": [
+        {
+          "title": "OSCE Ministerial Council decision on the closure of the Minsk process and related structures (press release)",
+          "organization": "OSCE — Presidência em exercício",
+          "url": "https://www.osce.org/chairpersonship/596899",
+          "published": "2025-09-01",
+          "accessed": "2026-12-01",
+          "supports": "57 Estados participantes; Conselho Ministerial encerrou o processo de Minsk em 2025"
+        },
+        {
+          "title": "Armed conflict in Ukraine: Chronological timeline of the implementation of the Minsk agreements (V. L. Lukichev)",
+          "organization": "Geneva Centre for Security Sector Governance (DCAF)",
+          "url": "https://dcaf.ch/sites/default/files/publications/documents/ArmedConflictUkraine_TimelineMinskAgreements_EN_Mar2022.pdf",
+          "published": "2022-03",
+          "accessed": "2026-12-01",
+          "supports": "Participação da OSCE no Grupo de Contato Trilateral e no monitoramento do cessar-fogo no leste da Ucrânia"
+        }
+      ]
+    },
+    {
+      "id": "organization:formato-normandia",
+      "type": "organization",
+      "name": "Formato Normandia",
+      "aliases": [
+        "Quarteto da Normandia",
+        "Normandy format",
+        "Normandy Four"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "2014",
+      "description": "Formato de negociação sobre o conflito no leste da Ucrânia que reunia Alemanha, França, Rússia e Ucrânia, iniciado em 6 de junho de 2014 durante as comemorações do Dia D, na Normandia.",
+      "sources": [
+        {
+          "title": "Armed conflict in Ukraine: Chronological timeline of the implementation of the Minsk agreements (V. L. Lukichev)",
+          "organization": "Geneva Centre for Security Sector Governance (DCAF)",
+          "url": "https://dcaf.ch/sites/default/files/publications/documents/ArmedConflictUkraine_TimelineMinskAgreements_EN_Mar2022.pdf",
+          "published": "2022-03",
+          "accessed": "2026-12-01",
+          "supports": "Encontro de 6/6/2014 em Bénouville marcou o início do Formato Normandia (Alemanha, França, Rússia e Ucrânia)"
+        }
+      ]
+    },
+    {
+      "id": "organization:grupo-de-contato-trilateral",
+      "type": "organization",
+      "name": "Grupo de Contato Trilateral sobre a Ucrânia",
+      "aliases": [
+        "Grupo de Contato Trilateral",
+        "Trilateral Contact Group",
+        "TCG"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "2014",
+      "description": "Grupo anunciado em 8 de junho de 2014, com representantes da Ucrânia, da Rússia e da OSCE, no qual foram negociados os Acordos de Minsk sobre o leste ucraniano.",
+      "sources": [
+        {
+          "title": "Armed conflict in Ukraine: Chronological timeline of the implementation of the Minsk agreements (V. L. Lukichev)",
+          "organization": "Geneva Centre for Security Sector Governance (DCAF)",
+          "url": "https://dcaf.ch/sites/default/files/publications/documents/ArmedConflictUkraine_TimelineMinskAgreements_EN_Mar2022.pdf",
+          "published": "2022-03",
+          "accessed": "2026-12-01",
+          "supports": "Criação anunciada em 8/6/2014; composição Ucrânia–Rússia–OSCE; assinatura do Protocolo de Minsk e de Minsk II"
+        }
+      ]
+    },
+    {
+      "id": "disputed_territory:abecasia",
+      "type": "disputed_territory",
+      "name": "Abecásia",
+      "aliases": [
+        "Abkhazia",
+        "Abcásia",
+        "Abkházia",
+        "Apsny"
+      ],
+      "region_ids": [
+        "region:europa",
+        "region:asia"
+      ],
+      "description": "Região separatista no noroeste da Geórgia, no litoral do Mar Negro, cuja independência a Rússia reconheceu em 26 de agosto de 2008; a Geórgia classificou o reconhecimento como anexação de seu território.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          41.0,
+          43.0
+        ],
+        "precision": "ponto representativo (região em torno de Sukhumi)"
+      },
+      "sources": [
+        {
+          "title": "Medvedev recognises Georgian states",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2008/8/26/medvedev-recognises-georgian-states",
+          "published": "2008-08-26",
+          "accessed": "2026-12-01",
+          "supports": "Reconhecimento russo de 26/8/2008; reação georgiana ('anexação')"
+        },
+        {
+          "title": "Medvedev's Statement On Russia's Recognition Of South Ossetia, Abkhazia",
+          "organization": "Radio Free Europe/Radio Liberty",
+          "url": "https://www.rferl.org/a/1193986.html",
+          "published": "2008-08-26",
+          "accessed": "2026-12-01",
+          "supports": "Decretos de Medvedev reconhecendo Abecásia e Ossétia do Sul"
+        }
+      ]
+    },
+    {
+      "id": "disputed_territory:ossetia-do-sul",
+      "type": "disputed_territory",
+      "name": "Ossétia do Sul",
+      "aliases": [
+        "South Ossetia",
+        "Região de Tskhinvali",
+        "Tskhinvali",
+        "Ossétia do Sul–Alânia"
+      ],
+      "region_ids": [
+        "region:europa",
+        "region:asia"
+      ],
+      "description": "Região separatista no centro-norte da Geórgia, em torno de Tskhinvali, foco da guerra de agosto de 2008; a Rússia reconheceu sua independência em 26 de agosto de 2008.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          44.0,
+          42.3
+        ],
+        "precision": "ponto representativo (região em torno de Tskhinvali)"
+      },
+      "sources": [
+        {
+          "title": "Medvedev recognises Georgian states",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2008/8/26/medvedev-recognises-georgian-states",
+          "published": "2008-08-26",
+          "accessed": "2026-12-01",
+          "supports": "Guerra de cinco dias de agosto de 2008 em torno da Ossétia do Sul; reconhecimento russo em 26/8/2008"
+        },
+        {
+          "title": "Medvedev's Statement On Russia's Recognition Of South Ossetia, Abkhazia",
+          "organization": "Radio Free Europe/Radio Liberty",
+          "url": "https://www.rferl.org/a/1193986.html",
+          "published": "2008-08-26",
+          "accessed": "2026-12-01",
+          "supports": "Medvedev cita o ataque georgiano a Tskhinvali e reconhece a independência da região"
+        }
+      ]
+    },
+    {
+      "id": "disputed_territory:transnistria",
+      "type": "disputed_territory",
+      "name": "Transnístria",
+      "aliases": [
+        "Transdniéstria",
+        "Pridnestróvia",
+        "Transnistria",
+        "Transdniestria",
+        "Transdniester"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "description": "Região separatista da Moldávia, quase toda na margem esquerda (leste) do Dniestre, ao longo da fronteira com a Ucrânia; abriga tropas russas desde a guerra de 1991–1992.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          29.4,
+          47.3
+        ],
+        "precision": "ponto representativo (entre Tiraspol e Rîbnița)"
+      },
+      "sources": [
+        {
+          "title": "Russian gas cutoff leaves thousands without heat and power in Moldova's breakaway Transnistria region",
+          "organization": "Meduza",
+          "url": "https://meduza.io/en/feature/2025/01/07/russian-gas-cutoff-leaves-thousands-without-heat-and-power-in-moldova-s-breakaway-transnistria-region",
+          "published": "2025-01-07",
+          "accessed": "2026-12-01",
+          "supports": "Região separatista na margem esquerda do Dniestre"
+        },
+        {
+          "title": "Explained: Russian Troops, Pro-Russian Forces in Moldovan 'Separatist' Transnistria Region",
+          "organization": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/60871",
+          "published": "2025-09-25",
+          "accessed": "2026-12-01",
+          "supports": "Faixa junto à fronteira ucraniana; guerra de 1991–92; cerca de 1.500 militares russos"
+        }
+      ]
+    },
+    {
+      "id": "island:bornholm",
+      "type": "island",
+      "name": "Bornholm",
+      "aliases": [
+        "Ilha de Bornholm",
+        "Bornholm Island"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "description": "Ilha dinamarquesa no sul do Mar Báltico, perto da qual explosões romperam os gasodutos Nord Stream em setembro de 2022.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          14.92,
+          55.13
+        ],
+        "precision": "ponto aproximado (centro da ilha)"
+      },
+      "sources": [
+        {
+          "title": "Ukrainian man arrested in Italy over Nord Stream pipeline blasts",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/8/21/ukrainian-suspected-in-nord-stream-pipeline-blasts-arrested-in-italy",
+          "published": "2025-08-21",
+          "accessed": "2026-12-01",
+          "supports": "Explosões de setembro de 2022 perto da ilha dinamarquesa de Bornholm, no Mar Báltico"
+        }
+      ]
+    },
+    {
+      "id": "city:kherson",
+      "type": "city",
+      "name": "Kherson",
+      "aliases": [
+        "Kherson",
+        "Herson",
+        "Cherson",
+        "Kherson (cidade)"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "description": "Capital da região homônima, perto da foz do Dnipro; ocupada pela Rússia de março a novembro de 2022.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          32.62,
+          46.64
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "Kherson chronicle: from quick fall to liberation",
+          "organization": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/kherson-chronicle-from-quick-fall-to-liberation/",
+          "accessed": "2026-12-01",
+          "supports": "Ocupação em 2/3/2022 e retomada ucraniana em 11/11/2022"
+        }
+      ]
+    },
+    {
+      "id": "city:mariupol",
+      "type": "city",
+      "name": "Mariupol",
+      "aliases": [
+        "Mariupol",
+        "Mariupól",
+        "Mariupolʹ"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "description": "Cidade portuária ucraniana no Mar de Azov, ocupada pela Rússia em 2022; suas siderúrgicas ficaram em ruínas.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          37.55,
+          47.1
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "The Sea of Azov: Ukraine's loss but hardly Russia's gain",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2026/4/14/the-sea-of-azov-ukraines-loss-but-hardly-russias-gain",
+          "published": "2026-04-14",
+          "accessed": "2026-12-01",
+          "supports": "Mariupol como cidade do Azov; ocupação do litoral em 2022; siderúrgicas em ruínas"
+        }
+      ]
+    },
+    {
+      "id": "city:odessa",
+      "type": "city",
+      "name": "Odessa",
+      "aliases": [
+        "Odesa",
+        "Odeça",
+        "Odessa (Ucrânia)"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "description": "Principal porto ucraniano no Mar Negro; um dos três portos da Iniciativa de Grãos do Mar Negro (2022–2023).",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          30.73,
+          46.48
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "Russia-Ukraine Black Sea grain deal: All you need to know",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2023/7/17/russia-ukraine-black-sea-grain-deal-all-you-need-to-know",
+          "published": "2023-07-17",
+          "accessed": "2026-12-01",
+          "supports": "Odessa entre os três portos cobertos pela Iniciativa de Grãos"
+        }
+      ]
+    },
+    {
+      "id": "city:sevastopol",
+      "type": "city",
+      "name": "Sebastopol",
+      "aliases": [
+        "Sevastopol",
+        "Sevastópol",
+        "Sebastópol"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "description": "Cidade portuária no sudoeste da Crimeia, base da Frota do Mar Negro; incorporada pela Rússia como 'cidade federal' em março de 2014, junto com a Crimeia.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          33.52,
+          44.6
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "Armed conflict in Ukraine: Chronological timeline of the implementation of the Minsk agreements (V. L. Lukichev)",
+          "organization": "Geneva Centre for Security Sector Governance (DCAF)",
+          "url": "https://dcaf.ch/sites/default/files/publications/documents/ArmedConflictUkraine_TimelineMinskAgreements_EN_Mar2022.pdf",
+          "published": "2022-03",
+          "accessed": "2026-12-01",
+          "supports": "Em 18/3/2014 a Rússia incorporou a 'República da Crimeia' e a cidade de Sebastopol"
+        }
+      ]
+    },
+    {
+      "id": "event:euromaidan",
+      "type": "event",
+      "name": "Euromaidan / Revolução da Dignidade (2013–2014)",
+      "aliases": [
+        "Euromaidan",
+        "Revolução da Dignidade",
+        "Revolução do Maidan",
+        "Maidan",
+        "Protestos do Maidan"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "2013",
+      "valid_to": "2014",
+      "description": "Protestos iniciados em Kiev em 21 de novembro de 2013, após o governo Yanukovych suspender o acordo de associação com a UE; culminaram na saída de Yanukovych de Kiev em 21–22 de fevereiro de 2014.",
+      "sources": [
+        {
+          "title": "Armed conflict in Ukraine: Chronological timeline of the implementation of the Minsk agreements (V. L. Lukichev)",
+          "organization": "Geneva Centre for Security Sector Governance (DCAF)",
+          "url": "https://dcaf.ch/sites/default/files/publications/documents/ArmedConflictUkraine_TimelineMinskAgreements_EN_Mar2022.pdf",
+          "published": "2022-03",
+          "accessed": "2026-12-01",
+          "supports": "Início em 21/11/2013 após suspensão do acordo de associação; saída de Yanukovych na noite de 21–22/2/2014"
+        }
+      ]
+    },
+    {
+      "id": "event:anexacao-da-crimeia-2014",
+      "type": "event",
+      "name": "Anexação da Crimeia pela Rússia (2014)",
+      "aliases": [
+        "Anexação da Crimeia",
+        "Annexation of Crimea",
+        "Incorporação da Crimeia",
+        "Primavera da Crimeia"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "2014",
+      "valid_to": "2014",
+      "description": "Incorporação da Crimeia e de Sebastopol à Federação Russa, formalizada em 18 de março de 2014 após um referendo em 16 de março; só poucos Estados aliados de Moscou a reconhecem.",
+      "sources": [
+        {
+          "title": "Armed conflict in Ukraine: Chronological timeline of the implementation of the Minsk agreements (V. L. Lukichev)",
+          "organization": "Geneva Centre for Security Sector Governance (DCAF)",
+          "url": "https://dcaf.ch/sites/default/files/publications/documents/ArmedConflictUkraine_TimelineMinskAgreements_EN_Mar2022.pdf",
+          "published": "2022-03",
+          "accessed": "2026-12-01",
+          "supports": "Referendo de 16/3/2014 e incorporação de 18/3/2014"
+        },
+        {
+          "title": "Bridge linking Crimea with Russia opened by Vladimir Putin",
+          "organization": "CBS News",
+          "url": "https://www.cbsnews.com/amp/news/crimea-bridge-to-russia-opened-by-vladimir-putin-today-2018-05-15",
+          "published": "2018-05-15",
+          "accessed": "2026-12-01",
+          "supports": "Anexação de março de 2014; poucos aliados russos, como Venezuela e Síria, reconhecem a Crimeia como parte da Rússia"
+        }
+      ]
+    },
+    {
+      "id": "event:derrubada-do-voo-mh17",
+      "type": "event",
+      "name": "Derrubada do voo MH17 (2014)",
+      "aliases": [
+        "MH17",
+        "Voo MH17 da Malaysia Airlines",
+        "Malaysia Airlines Flight 17",
+        "Queda do MH17"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "2014",
+      "valid_to": "2014",
+      "description": "Derrubada, em 17 de julho de 2014, de um Boeing 777 da Malaysia Airlines sobre o leste da Ucrânia por um míssil de sistema Buk; morreram as 298 pessoas a bordo.",
+      "sources": [
+        {
+          "title": "Dutch Safety Board: Buk surface-to-air missile system caused MH17 crash",
+          "organization": "Onderzoeksraad voor Veiligheid (Dutch Safety Board)",
+          "url": "https://www.onderzoeksraad.nl/en/page/6931/dutch-safety-board-buk-surface-to-air-missile-system-caused-mh17-crash",
+          "published": "2015-10",
+          "accessed": "2026-12-01",
+          "supports": "Data, local, causa (Buk) e 298 mortos"
+        }
+      ]
+    },
+    {
+      "id": "event:invasao-russa-da-ucrania-2022",
+      "type": "event",
+      "name": "Invasão russa da Ucrânia em larga escala (2022)",
+      "aliases": [
+        "Invasão da Ucrânia",
+        "Operação militar especial",
+        "Russian invasion of Ukraine",
+        "Guerra na Ucrânia (2022)"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "2022",
+      "description": "Ofensiva militar russa iniciada em 24 de fevereiro de 2022, anunciada por Vladimir Putin como 'operação militar especial'.",
+      "sources": [
+        {
+          "title": "As Security Council meets on Ukraine crisis, Russia announces start of 'special military operation'",
+          "organization": "UN News (Nações Unidas)",
+          "url": "https://news.un.org/en/story/2022/02/1112592",
+          "published": "2022-02-24",
+          "accessed": "2026-12-01",
+          "supports": "Anúncio russo da 'operação militar especial' em 24/2/2022"
+        }
+      ]
+    },
+    {
+      "id": "event:anexacao-de-quatro-regioes-ucranianas-2022",
+      "type": "event",
+      "name": "Anexação declarada de Donetsk, Luhansk, Zaporíjia e Kherson (2022)",
+      "aliases": [
+        "Anexação de 2022",
+        "Anexação das quatro regiões",
+        "Referendos de anexação de 2022"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "2022",
+      "valid_to": "2022",
+      "description": "Anexação de quatro regiões ucranianas parcialmente ocupadas, declarada por Moscou no fim de setembro de 2022 e condenada pela Assembleia Geral da ONU em 12 de outubro de 2022 (143 votos a 5).",
+      "sources": [
+        {
+          "title": "Russia Says Withdrawal From Ukraine's Kherson Completed",
+          "organization": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2022/11/11/russia-says-withdrawal-from-ukraines-kherson-completed-a79353",
+          "published": "2022-11-11",
+          "accessed": "2026-12-01",
+          "supports": "Anexação declarada das quatro regiões após referendos contestados"
+        },
+        {
+          "title": "UN condemns Russia's annexation move: How did countries vote?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2022/10/13/un-condemns-russias-annexations-in-ukraine-how-countries-voted",
+          "published": "2022-10-13",
+          "accessed": "2026-12-01",
+          "supports": "Votação de 143 a 5 (35 abstenções); Brasil a favor"
+        }
+      ]
+    },
+    {
+      "id": "event:sabotagem-do-nord-stream",
+      "type": "event",
+      "name": "Sabotagem dos gasodutos Nord Stream (2022)",
+      "aliases": [
+        "Explosões do Nord Stream",
+        "Nord Stream sabotage",
+        "Ataque ao Nord Stream"
+      ],
+      "region_ids": [
+        "region:europa"
+      ],
+      "valid_from": "2022",
+      "valid_to": "2022",
+      "description": "Explosões submarinas de setembro de 2022, perto da ilha dinamarquesa de Bornholm, que danificaram o Nord Stream 1 e parte do Nord Stream 2; investigadas pela Justiça alemã.",
+      "sources": [
+        {
+          "title": "Ukrainian man arrested in Italy over Nord Stream pipeline blasts",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/8/21/ukrainian-suspected-in-nord-stream-pipeline-blasts-arrested-in-italy",
+          "published": "2025-08-21",
+          "accessed": "2026-12-01",
+          "supports": "Data, local e investigação alemã"
+        },
+        {
+          "title": "Second Ukrainian national arrested over 2022 Nord Stream pipeline blast",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/8/19/second-ukrainian-national-arrested-over-2022-nord-stream-pipeline-blast",
+          "published": "2026-08-19",
+          "accessed": "2026-12-01",
+          "supports": "Danos ao Nord Stream 1 e ao ramal não utilizado do Nord Stream 2; suspeitos presos em 2025 e 2026"
+        }
+      ]
+    },
+    {
+      "id": "conflict:guerra-russo-georgiana-2008",
+      "type": "conflict",
+      "name": "Guerra Russo-Georgiana (2008)",
+      "aliases": [
+        "Guerra da Ossétia do Sul (2008)",
+        "Guerra de Agosto",
+        "Guerra dos Cinco Dias",
+        "Russo-Georgian War"
+      ],
+      "region_ids": [
+        "region:europa",
+        "region:asia"
+      ],
+      "valid_from": "2008",
+      "valid_to": "2008",
+      "description": "Guerra de cinco dias em agosto de 2008 entre Rússia e Geórgia, iniciada em torno da Ossétia do Sul, seguida do reconhecimento russo da Abecásia e da Ossétia do Sul.",
+      "sources": [
+        {
+          "title": "Medvedev recognises Georgian states",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2008/8/26/medvedev-recognises-georgian-states",
+          "published": "2008-08-26",
+          "accessed": "2026-12-01",
+          "supports": "Guerra de cinco dias no início de agosto de 2008 e suas consequências"
+        },
+        {
+          "title": "Medvedev's Statement On Russia's Recognition Of South Ossetia, Abkhazia",
+          "organization": "Radio Free Europe/Radio Liberty",
+          "url": "https://www.rferl.org/a/1193986.html",
+          "published": "2008-08-26",
+          "accessed": "2026-12-01",
+          "supports": "Versão russa: ataque georgiano a Tskhinvali na noite de 7–8/8/2008"
+        }
+      ]
+    }
+  ]
+}

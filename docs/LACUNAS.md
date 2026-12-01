@@ -15,10 +15,21 @@ Pendências menores:
 
 ## Fase 2 — conhecimento e aprendizado (iniciada)
 
-- 72 perguntas publicadas (26 física, 23 geopolítica, 23 história). Meta do PRD: 300–600 verificadas.
-- **Itens voláteis a revisar** (validade de 30 dias para `volatile`, 365 para `periodic`): Ormuz (contexto de
-  2026), Taiwan (aliados), OTSC/Armênia, fronteira Turquia–Armênia, Essequibo na CIJ, AES/CEDEAO.
+- 202 perguntas publicadas (43 física, 104 geopolítica, 55 história) e 1 rascunho (q-geopol-0418, mísseis
+  chineses na ZEE japonesa em 2022: falta segunda fonte). Meta do PRD: 300–600 verificadas.
+- Lote 2 (2026-12-01): cinco recortes regionais pesquisados em paralelo, com foco em 2022–2026. O limite diário
+  de buscas se esgotou no fim; temas que ficaram de fora por falta de fonte aberta: bloqueio do Catar (2017),
+  dissolução do PKK, memorando Turquia–Líbia, corredor IMEC, receitas de Suez, Republika Srpska em 2025,
+  corredor marítimo ucraniano, Linha Limite Norte (Coreias), Siachen, Gwadar/Chabahar.
+- Algumas perguntas históricas estáveis usam a Wikipédia junto de outra fonte (Britannica, Reuters, AP, BBC e
+  páginas da ONU bloqueiam a leitura automática).
+- **Itens a revisar** (validade de 30 dias para `volatile`, 365 para `periodic`, contados da `review_date`):
+  Taiwan e aliados (vence em 30/12/2026), Ormuz e a guerra de 2026, OTSC/Armênia, Essequibo na CIJ, AES,
+  Transnístria, OTAN no Báltico, Eagle S e Nord Stream (processos), UNISFA/Abyei, Conselho do Ártico, diáspora
+  venezuelana, AUKUS/Quad, Ilhas Salomão, CIJ África do Sul × Israel, Litani, Golfo de Sidra, guerra EUA–Israel–Irã.
   Perguntas vencidas saem da seleção automaticamente; precisam de nova verificação para voltar.
+- Saara Ocidental: não há fonte oficial brasileira aberta sobre a posição do Brasil após o fim da MINURSO
+  (31/10/2026); o jogo mantém o território como especial, sem atribuí-lo a ninguém.
 - Golã: a decisão cita a Resolução 497 do CSNU; anexar a fonte primária (documento da ONU) em `policy-facts`.
 - Catálogo herdado do Natural Earth tem duplicatas (dois “Paraná”, dois “Congo”, dois “Gates Ocidentais”):
   tratadas com `accepted_alternatives` e desambiguação “registro n”. Fundir por Wikidata exigiria migrar IDs.
@@ -35,7 +46,6 @@ Entregue:
 
 Pendente:
 - Expedição sem retomada: sair no meio perde a expedição (a travessia e as respostas ficam registradas).
-- Revisão de travessias marítimas erradas (a tela Revisão refaz só as terrestres).
 - Mais rotas lineares: costas (Golfo da Guiné detalhado, Pacífico sul-americano, Mar Negro), **rios**
   (Danúbio, Mekong, Níger — exigem regra explícita para rios fronteiriços), corredores físicos e o **corredor
   marítimo linear** (sequência fixa de mares com faixa sobre eixo navegável).

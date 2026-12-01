@@ -66,7 +66,7 @@ export function ExpeditionGame() {
           const r = generateLandChallenge(data.graph, data.regions, data.sets, { level: landLevel, region, seed, recentSignatures: recent, maxAttempts: 120 });
           if (!r.ok) continue;
           crossing = { kind: 'land', challenge: r.challenge };
-          corridor = landCorridor(data.graph, r.challenge);
+          corridor = landCorridor(data.graph, r.challenge, data.regions);
           level = landLevel;
         } else {
           const r = generateSeaChallenge(data.sea, { level: seaLevel, region, seed, recentSignatures: recent, maxAttempts: 120 });

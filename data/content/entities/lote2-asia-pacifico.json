@@ -1,0 +1,650 @@
+{
+  "entities": [
+    {
+      "id": "disputed_territory:aksai-chin",
+      "type": "disputed_territory",
+      "name": "Aksai Chin",
+      "aliases": [
+        "Aksai Chin",
+        "Aksay Qin",
+        "Planalto de Aksai Chin"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "1962",
+      "description": "Planalto de alta altitude no setor ocidental da fronteira sino-indiana, administrado pela China desde a guerra de 1962 e reivindicado pela Índia como parte de Ladakh.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          79.4,
+          35.1
+        ],
+        "precision": "ponto representativo do planalto (±80 km)"
+      },
+      "sources": [
+        {
+          "title": "China-India Border Dispute: What to Know",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/in-brief/china-india-border-dispute-what-know",
+          "published": "2020-06-18",
+          "accessed": "2026-12-01",
+          "supports": "A Índia reivindica o Aksai Chin, ocupado pela China desde 1962; estrada chinesa iniciada em 1956"
+        },
+        {
+          "title": "Why Are Chinese And Indian Troops Fighting In A Remote Himalayan Valley? (Reuters)",
+          "organization": "Radio Free Europe/Radio Liberty",
+          "url": "https://www.rferl.org/a/why-are-chinese-and-indian-troops-fighting-in-a-remote-himalayan-valley-/30675981.html",
+          "published": "2020-06-17",
+          "accessed": "2026-12-01",
+          "supports": "Aksai Chin como área administrada pela China e reivindicada pela Índia, junto ao vale do Galwan"
+        }
+      ]
+    },
+    {
+      "id": "disputed_territory:arunachal-pradesh",
+      "type": "disputed_territory",
+      "name": "Arunachal Pradesh (Zangnan)",
+      "aliases": [
+        "Arunachal Pradesh",
+        "Zangnan",
+        "Tibete do Sul",
+        "South Tibet"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "description": "Estado do nordeste da Índia, administrado por Nova Délhi e reivindicado pela China como 'Zangnan' (sul do Tibete); a China publicou listas de nomes para locais do estado entre 2017 e 2025.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          94.3,
+          28.1
+        ],
+        "precision": "ponto representativo do estado (±100 km)"
+      },
+      "sources": [
+        {
+          "title": "India slams China's renaming of places in its territory as 'vain and preposterous'",
+          "organization": "Radio Free Asia",
+          "url": "https://www.rfa.org/english/tibet/2025/05/14/china-tibet-india-arunachal-pradesh-renaming/",
+          "published": "2025-05-14",
+          "accessed": "2026-12-01",
+          "supports": "China chama a área de Zangnan e a reivindica; Índia diz que o estado é parte 'inalienável' de seu território; quinta lista de nomes em maio de 2025"
+        }
+      ]
+    },
+    {
+      "id": "disputed_territory:gilgit-baltistao",
+      "type": "disputed_territory",
+      "name": "Gilgit-Baltistão",
+      "aliases": [
+        "Gilgit-Baltistan",
+        "Gilgit e Baltistão",
+        "Áreas do Norte"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "description": "Porção norte da antiga Caxemira principesca, administrada pelo Paquistão e reivindicada pela Índia.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          75.3,
+          35.9
+        ],
+        "precision": "ponto representativo (±100 km)"
+      },
+      "sources": [
+        {
+          "title": "Pahalgam attack: A simple guide to the Kashmir conflict",
+          "organization": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2025/5/2/pahalgam-attack-a-simple-guide-to-the-kashmir-conflict",
+          "published": "2025-05-02",
+          "accessed": "2026-12-01",
+          "supports": "O Paquistão administra Azad Caxemira e Gilgit-Baltistão; Índia e Paquistão reivindicam a região inteira"
+        }
+      ]
+    },
+    {
+      "id": "disputed_territory:vale-de-shaksgam",
+      "type": "disputed_territory",
+      "name": "Vale de Shaksgam (Trato Transcaracórum)",
+      "aliases": [
+        "Shaksgam",
+        "Vale de Shaksgam",
+        "Trans-Karakoram Tract",
+        "Trato Transcaracórum"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "1963",
+      "description": "Faixa ao norte do Caracórum que o Paquistão reconheceu como chinesa no acordo de fronteira sino-paquistanês de 2 de março de 1963; administrada pela China e reivindicada pela Índia, que não reconhece o acordo.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          76.4,
+          36.0
+        ],
+        "precision": "ponto representativo (±60 km)"
+      },
+      "sources": [
+        {
+          "title": "New Chinese Road in Shaksgam Valley: A Brief Historical Background (Claude Arpi)",
+          "organization": "Shiv Nadar University — Centre of Excellence for Himalayan Studies",
+          "url": "https://snu.edu.in/centres/centre-of-excellence-for-himalayan-studies/research/new-chinese-road-in-shaksgam-valley-a-brief-historical-background/en/",
+          "accessed": "2026-12-01",
+          "supports": "Acordo de fronteira China–Paquistão de 2/3/1963; posição indiana de não reconhecimento; obras chinesas no vale (artigo de opinião com perspectiva indiana)"
+        },
+        {
+          "title": "Pahalgam attack: A simple guide to the Kashmir conflict",
+          "organization": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2025/5/2/pahalgam-attack-a-simple-guide-to-the-kashmir-conflict",
+          "published": "2025-05-02",
+          "accessed": "2026-12-01",
+          "supports": "O Paquistão cedeu à China uma faixa do norte da Caxemira no início dos anos 1960"
+        }
+      ]
+    },
+    {
+      "id": "treaty:tratado-das-aguas-do-indo",
+      "type": "treaty",
+      "name": "Tratado das Águas do Indo (1960)",
+      "aliases": [
+        "Indus Waters Treaty",
+        "IWT",
+        "Tratado do Indo"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "1960",
+      "description": "Tratado de 1960 entre Índia e Paquistão, com o Banco Mundial como signatário, que reservou os rios orientais da bacia do Indo (Ravi, Beas, Sutlej) à Índia e os ocidentais (Indo, Jhelum, Chenab) ao Paquistão; a Índia o declarou 'em suspenso' em abril de 2025.",
+      "sources": [
+        {
+          "title": "Fact Sheet: The Indus Waters Treaty 1960 and the Role of the World Bank",
+          "organization": "Banco Mundial",
+          "url": "https://www.worldbank.org/en/region/sar/brief/fact-sheet-the-indus-waters-treaty-1960-and-the-world-bank",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em 1960 por Índia, Paquistão e Banco Mundial; divisão dos rios orientais e ocidentais"
+        },
+        {
+          "title": "Transcript of Special briefing by MEA (23 de abril de 2025)",
+          "organization": "Ministério das Relações Exteriores da Índia (via Embaixada da Índia em Hanói)",
+          "url": "https://www.indembassyhanoi.gov.in/page/transcript-of-special-briefing-by-mea/",
+          "published": "2025-04-23",
+          "accessed": "2026-12-01",
+          "supports": "Tratado de 1960 posto 'em suspenso com efeito imediato' após o ataque de Pahalgam"
+        }
+      ]
+    },
+    {
+      "id": "treaty:declaracao-de-tashkent",
+      "type": "treaty",
+      "name": "Declaração de Tashkent (1966)",
+      "aliases": [
+        "Tashkent Declaration",
+        "Acordo de Tashkent",
+        "Declaração de Taxkent"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "1966",
+      "description": "Declaração assinada em Tashkent (então URSS) em 10 de janeiro de 1966 por Lal Bahadur Shastri e Ayub Khan, com mediação soviética, que encerrou a guerra indo-paquistanesa de 1965.",
+      "sources": [
+        {
+          "title": "Foreign Relations of the United States, 1964–1968, Volume XXV, Document 278 (nota editorial)",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v25/d278",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em 10/1/1966 após conversas de 4 a 10/1 em Tashkent; papel ativo de Kosygin; retirada às posições anteriores a 5/8/1965 até 25/2/1966"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-simla",
+      "type": "treaty",
+      "name": "Acordo de Simla (1972)",
+      "aliases": [
+        "Acordo de Shimla",
+        "Simla Agreement",
+        "Shimla Agreement"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "1972",
+      "description": "Acordo assinado em julho de 1972 por Índia e Paquistão, sete meses após a guerra de 1971, que transformou a linha de cessar-fogo da Caxemira na Linha de Controle e comprometeu os dois países a resolver disputas pacificamente.",
+      "sources": [
+        {
+          "title": "Pahalgam attack: A simple guide to the Kashmir conflict",
+          "organization": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2025/5/2/pahalgam-attack-a-simple-guide-to-the-kashmir-conflict",
+          "published": "2025-05-02",
+          "accessed": "2026-12-01",
+          "supports": "Assinado em julho de 1972, sete meses após a guerra de 1971; criou a Linha de Controle; compromisso de solução pacífica"
+        },
+        {
+          "title": "Conflict Between India and Pakistan — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-between-india-and-pakistan",
+          "accessed": "2026-12-01",
+          "supports": "Simla estabeleceu a Linha de Controle, linha militar provisória que divide a Caxemira"
+        }
+      ]
+    },
+    {
+      "id": "treaty:declaracao-de-lahore",
+      "type": "treaty",
+      "name": "Declaração de Lahore (1999)",
+      "aliases": [
+        "Lahore Declaration",
+        "Acordo de Lahore"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "1999",
+      "description": "Declaração assinada em Lahore em 21 de fevereiro de 1999 pelos primeiros-ministros Atal Bihari Vajpayee (Índia) e Nawaz Sharif (Paquistão), que reafirmou o Acordo de Simla; foi seguida meses depois pela Guerra de Kargil.",
+      "sources": [
+        {
+          "title": "The Lahore Declaration (and Joint Statement)",
+          "organization": "PA-X Peace Agreements Database (Universidade de Edimburgo)",
+          "url": "https://www.peaceagreements.org/agreements/577/",
+          "accessed": "2026-12-01",
+          "supports": "Data (21/2/1999), local, signatários e menção à implementação do Acordo de Simla"
+        },
+        {
+          "title": "Pakistan violated peace agreement with India in 1999, says former Prime Minister Nawaz Sharif",
+          "organization": "Scroll.in",
+          "url": "https://scroll.in/latest/1068500/pakistan-violated-peace-agreement-with-india-in-1999-says-former-prime-minister-nawaz-sharif",
+          "published": "2024-05-29",
+          "accessed": "2026-12-01",
+          "supports": "Infiltração em Kargil (março–maio de 1999) e guerra de maio a julho de 1999 após a declaração"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-doha-2020",
+      "type": "treaty",
+      "name": "Acordo de Doha (2020)",
+      "aliases": [
+        "Acordo para Trazer a Paz ao Afeganistão",
+        "Acordo EUA–Talibã",
+        "US–Taliban Agreement",
+        "Doha Agreement"
+      ],
+      "region_ids": [
+        "region:asia",
+        "region:oriente-medio"
+      ],
+      "valid_from": "2020",
+      "description": "Acordo assinado em Doha (Catar) em 29 de fevereiro de 2020 por Zalmay Khalilzad (EUA) e Abdul Ghani Baradar (Talibã), que previa a retirada das tropas estrangeiras do Afeganistão em 14 meses.",
+      "sources": [
+        {
+          "title": "Agreement for Bringing Peace to Afghanistan Signed Under Auspices of the State of Qatar",
+          "organization": "Ministério das Relações Exteriores do Catar",
+          "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2020/02/29/agreement-for-bringing-peace-to-afghanistan-signed-under-auspices-of-the-state-of-qatar",
+          "published": "2020-02-29",
+          "accessed": "2026-12-01",
+          "supports": "Título, data, local, signatários (Khalilzad e Baradar) e mediação do Catar"
+        },
+        {
+          "title": "Afghanistan's Taliban, US sign agreement aimed at ending war",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2020/2/29/afghanistans-taliban-us-sign-agreement-aimed-at-ending-war",
+          "published": "2020-02-29",
+          "accessed": "2026-12-01",
+          "supports": "Retirada em 14 meses; garantias do Talibã; libertação de 5 mil presos; diálogo intra-afegão"
+        }
+      ]
+    },
+    {
+      "id": "treaty:declaracao-conjunta-sino-britanica",
+      "type": "treaty",
+      "name": "Declaração Conjunta Sino-Britânica (1984)",
+      "aliases": [
+        "Sino-British Joint Declaration",
+        "Declaração Conjunta sobre Hong Kong",
+        "Joint Declaration on the Question of Hong Kong"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "1984",
+      "description": "Acordo assinado em Pequim em 19 de dezembro de 1984 pelo Reino Unido e pela China, que previu a devolução de Hong Kong em 1º de julho de 1997 e a manutenção de suas políticas básicas por 50 anos.",
+      "sources": [
+        {
+          "title": "Joint Declaration of the Government of the United Kingdom of Great Britain and Northern Ireland and the Government of the People's Republic of China on the Question of Hong Kong",
+          "organization": "Governo de Hong Kong — Constitutional and Mainland Affairs Bureau",
+          "url": "https://www.cmab.gov.hk/en/issues/jd2.htm",
+          "accessed": "2026-12-01",
+          "supports": "Texto integral: assinatura em 19/12/1984, devolução em 1/7/1997, alto grau de autonomia, políticas inalteradas por 50 anos"
+        }
+      ]
+    },
+    {
+      "id": "city:hambantota",
+      "type": "city",
+      "name": "Hambantota",
+      "aliases": [
+        "Porto de Hambantota",
+        "Hambantota International Port",
+        "Magampura Mahinda Rajapaksa Port"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "description": "Cidade portuária da costa sul do Sri Lanka; seu porto, construído com empréstimos chineses, foi arrendado por 99 anos à China Merchants Port Holdings em 2017.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          81.11,
+          6.12
+        ],
+        "precision": "ponto aproximado (porto)"
+      },
+      "sources": [
+        {
+          "title": "Game of Loans: How China Bought Hambantota",
+          "organization": "Asia Maritime Transparency Initiative (CSIS)",
+          "url": "https://amti.csis.org/game-of-loans-china-hambantota/",
+          "published": "2018-04-04",
+          "accessed": "2026-12-01",
+          "supports": "Arrendamento por 99 anos em 2017 e entrega em dezembro de 2017; localização na costa sul junto às rotas do Índico"
+        },
+        {
+          "title": "Unloading debts: Authorities sell off majority stakes in state-owned infrastructure",
+          "organization": "Oxford Business Group",
+          "url": "https://oxfordbusinessgroup.com/reports/sri-lanka/2018-report/economy/unloading-debts-authorities-sell-off-majority-stakes-in-state-owned-infrastructure",
+          "accessed": "2026-12-01",
+          "supports": "Acordo de julho de 2017 com a China Merchants Port Holdings; 99 anos; cláusula contra uso militar"
+        }
+      ]
+    },
+    {
+      "id": "organization:aukus",
+      "type": "organization",
+      "name": "AUKUS",
+      "aliases": [
+        "AUKUS",
+        "Parceria de segurança Austrália–Reino Unido–EUA"
+      ],
+      "region_ids": [
+        "region:oceania",
+        "region:europa",
+        "region:americas"
+      ],
+      "valid_from": "2021",
+      "description": "Parceria trilateral de segurança entre Austrália, Reino Unido e EUA anunciada em 15 de setembro de 2021; seu primeiro pilar prevê submarinos de propulsão nuclear (com armas convencionais) para a Austrália.",
+      "sources": [
+        {
+          "title": "Joint Leaders Statement on AUKUS",
+          "organization": "Casa Branca (arquivo do governo Biden)",
+          "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/15/joint-leaders-statement-on-aukus/",
+          "published": "2021-09-15",
+          "accessed": "2026-12-01",
+          "supports": "Criação do AUKUS por Austrália, Reino Unido e EUA; submarinos nucleares para a Austrália como primeira iniciativa"
+        },
+        {
+          "title": "AUKUS Defence Ministerial Joint Statement: 30 May 2026",
+          "organization": "Governo do Reino Unido",
+          "url": "https://www.gov.uk/government/publications/aukus-defence-ministerial-joint-statement-30-may-2026/aukus-defence-ministerial-joint-statement-30-may-2026",
+          "published": "2026-05-30",
+          "accessed": "2026-12-01",
+          "supports": "Pacto ativo em 2026 com os três membros; pilares I (submarinos) e II (capacidades avançadas)"
+        }
+      ]
+    },
+    {
+      "id": "organization:quad",
+      "type": "organization",
+      "name": "Quad (Diálogo Quadrilateral de Segurança)",
+      "aliases": [
+        "Quad",
+        "Quadrilateral Security Dialogue",
+        "Diálogo Quadrilateral"
+      ],
+      "region_ids": [
+        "region:asia",
+        "region:oceania",
+        "region:americas"
+      ],
+      "description": "Fórum de coordenação entre Austrália, Índia, Japão e EUA para o Indo-Pacífico; sua sétima cúpula de líderes reuniu-se em Manila em novembro de 2026.",
+      "sources": [
+        {
+          "title": "Quad Summit 2026: India, US, Australia, Japan announce new initiatives on AI, maritime security",
+          "organization": "Asia News Network",
+          "url": "https://asianews.network/?p=315368",
+          "published": "2026-11-18",
+          "accessed": "2026-12-01",
+          "supports": "Membros (Índia, EUA, Austrália, Japão); cúpula em Manila; iniciativas de segurança marítima e cabos submarinos"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-paz-de-bougainville",
+      "type": "treaty",
+      "name": "Acordo de Paz de Bougainville (2001)",
+      "aliases": [
+        "Bougainville Peace Agreement",
+        "BPA"
+      ],
+      "region_ids": [
+        "region:oceania"
+      ],
+      "valid_from": "2001",
+      "description": "Acordo assinado em Arawa em 30 de agosto de 2001 entre o governo de Papua-Nova Guiné e líderes de Bougainville; criou o governo autônomo e previu um referendo sobre o futuro político da ilha.",
+      "sources": [
+        {
+          "title": "History",
+          "organization": "Autonomous Bougainville Government",
+          "url": "https://www.abg.gov.pg/index.php/about/history",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em Arawa em 30/8/2001; conflito iniciado em 1988 em torno da mina de Panguna"
+        },
+        {
+          "title": "Referendum",
+          "organization": "Autonomous Bougainville Government",
+          "url": "https://www.abg.gov.pg/index.php/peace-agreement/referendum",
+          "accessed": "2026-12-01",
+          "supports": "O acordo prevê o referendo, garantido nas Constituições de PNG e de Bougainville"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-paz-de-kuala-lumpur-2025",
+      "type": "treaty",
+      "name": "Acordo de Paz de Kuala Lumpur (2025)",
+      "aliases": [
+        "Kuala Lumpur Peace Accord",
+        "Acordo de Kuala Lumpur Tailândia–Camboja"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "2025",
+      "description": "Acordo assinado por Tailândia e Camboja em 26 de outubro de 2025, à margem da 47ª Cúpula da ASEAN, para consolidar o cessar-fogo de julho; a Tailândia suspendeu sua aplicação em novembro de 2025.",
+      "sources": [
+        {
+          "title": "From standoff to clashes: Thai-Cambodian border tensions in 2025",
+          "organization": "The Nation (Tailândia)",
+          "url": "https://www.nationthailand.com/news/asean/40060540",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em 26/10/2025 na 47ª Cúpula; suspensão tailandesa após explosão de mina em 10/11/2025"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-bougival",
+      "type": "treaty",
+      "name": "Acordo de Bougival (2025)",
+      "aliases": [
+        "Accord de Bougival",
+        "Projeto de acordo sobre o futuro da Nova Caledônia"
+      ],
+      "region_ids": [
+        "region:oceania",
+        "region:europa"
+      ],
+      "valid_from": "2025",
+      "description": "Projeto de acordo assinado em Bougival (França) em julho de 2025 por partidos da Nova Caledônia e pelo Estado francês, que propunha um “Estado da Nova Caledônia” dentro da França, com dupla nacionalidade; a FLNKS depois retirou o apoio.",
+      "sources": [
+        {
+          "title": "New Caledonia's political parties commit to 'historic' deal in France",
+          "organization": "RNZ",
+          "url": "https://www.rnz.co.nz/international/pacific-news/566745/new-caledonia-s-political-parties-commit-to-historic-deal-in-france",
+          "published": "2025-07-14",
+          "accessed": "2026-12-01",
+          "supports": "Conteúdo e signatários do acordo de Bougival"
+        },
+        {
+          "title": "2024 New Caledonia unrest",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/2024_New_Caledonia_unrest",
+          "accessed": "2026-12-01",
+          "supports": "Acordo de 13/7/2025 e retirada posterior do apoio da FLNKS"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-noumea",
+      "type": "treaty",
+      "name": "Acordo de Nouméa (1998)",
+      "aliases": [
+        "Accord de Nouméa",
+        "Nouméa Accord"
+      ],
+      "region_ids": [
+        "region:oceania",
+        "region:europa"
+      ],
+      "valid_from": "1998",
+      "description": "Acordo de 5 de maio de 1998 entre o Estado francês e as forças políticas independentistas e não independentistas da Nova Caledônia, que previu a transferência progressiva de competências e consultas sobre a plena soberania.",
+      "sources": [
+        {
+          "title": "Le statut de la Nouvelle-Calédonie",
+          "organization": "Haut-commissariat de la République en Nouvelle-Calédonie",
+          "url": "https://www.nouvelle-caledonie.gouv.fr/Actions-de-l-Etat/Avenir-institutionnel-de-la-Nouvelle-Caledonie/Le-statut-de-la-Nouvelle-Caledonie",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em 5/5/1998; reconhecimento da cultura kanak; transferência progressiva e irreversível de competências"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordos-de-matignon",
+      "type": "treaty",
+      "name": "Acordos de Matignon-Oudinot (1988)",
+      "aliases": [
+        "Accords de Matignon",
+        "Acordos de Matignon"
+      ],
+      "region_ids": [
+        "region:oceania",
+        "region:europa"
+      ],
+      "valid_from": "1988",
+      "description": "Acordos de 1988 sobre a Nova Caledônia que abriram um período de dez anos de desenvolvimento antes de uma consulta de autodeterminação, depois substituída pelo Acordo de Nouméa.",
+      "sources": [
+        {
+          "title": "Le statut de la Nouvelle-Calédonie",
+          "organization": "Haut-commissariat de la République en Nouvelle-Calédonie",
+          "url": "https://www.nouvelle-caledonie.gouv.fr/Actions-de-l-Etat/Avenir-institutionnel-de-la-Nouvelle-Caledonie/Le-statut-de-la-Nouvelle-Caledonie",
+          "accessed": "2026-12-01",
+          "supports": "Acordos de Matignon-Oudinot de 1988 e período de dez anos antes de um referendo em 1998"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-seguranca-china-ilhas-salomao",
+      "type": "treaty",
+      "name": "Acordo-Quadro de Cooperação de Segurança China–Ilhas Salomão (2022)",
+      "aliases": [
+        "Pacto de segurança China–Ilhas Salomão",
+        "Framework Agreement on Security Cooperation"
+      ],
+      "region_ids": [
+        "region:oceania",
+        "region:asia"
+      ],
+      "valid_from": "2022",
+      "description": "Acordo assinado em abril de 2022 que permite às Ilhas Salomão pedir policiais e militares chineses e prevê escalas de navios chineses; posto em revisão pelo governo de Matthew Wale em 2026.",
+      "sources": [
+        {
+          "title": "Does the China-Solomon Islands security pact portend a more interventionist Beijing?",
+          "organization": "Brookings Institution",
+          "url": "https://www.brookings.edu/blog/order-from-chaos/2022/05/06/does-the-china-solomon-islands-security-pact-portend-a-more-interventionist-beijing/",
+          "published": "2022-05-06",
+          "accessed": "2026-12-01",
+          "supports": "Conteúdo do rascunho vazado e reações"
+        },
+        {
+          "title": "Sogavare warns Solomon Islands government against ditching China security pact",
+          "organization": "RNZ",
+          "url": "https://www.rnz.co.nz/news/pacific/2761984/sogavare-warns-solomon-islands-government-against-ditching-china-security-pact",
+          "published": "2026-11-24",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em abril de 2022; revisão formal anunciada em 2026"
+        }
+      ]
+    },
+    {
+      "id": "treaty:tratado-russia-coreia-do-norte-2024",
+      "type": "treaty",
+      "name": "Tratado de Parceria Estratégica Abrangente Rússia–Coreia do Norte (2024)",
+      "aliases": [
+        "Comprehensive Strategic Partnership Treaty",
+        "Tratado de defesa mútua Rússia–Coreia do Norte"
+      ],
+      "region_ids": [
+        "region:asia",
+        "region:europa"
+      ],
+      "valid_from": "2024",
+      "description": "Tratado assinado por Vladimir Putin e Kim Jong Un em Pyongyang em junho de 2024, com cláusula de assistência militar imediata em caso de ataque; invocado por Pyongyang para justificar o envio de tropas a Kursk.",
+      "sources": [
+        {
+          "title": "North Korea confirms soldiers sent to fight with Russia against Ukraine",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/4/28/north-korea-confirms-soldiers-sent-to-fight-with-russia-against-ukraine",
+          "published": "2025-04-28",
+          "accessed": "2026-12-01",
+          "supports": "Tratado de parceria estratégica abrangente de junho de 2024; compromisso de assistência imediata"
+        },
+        {
+          "title": "North Korea confirms the open secret of its troop deployment to Russia",
+          "organization": "Radio Free Asia",
+          "url": "https://www.rfa.org/english/korea/2025/04/28/north-korea-confirm-troop-russia/",
+          "published": "2025-04-28",
+          "accessed": "2026-12-01",
+          "supports": "Tratado anunciado na visita de Putin a Pyongyang em junho de 2024; ajuda militar “sem demora”"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-fronteira-china-paquistao-1963",
+      "type": "treaty",
+      "name": "Acordo de Fronteira China–Paquistão (1963)",
+      "aliases": [
+        "Sino-Pakistan Boundary Agreement",
+        "Acordo de fronteira sino-paquistanês"
+      ],
+      "region_ids": [
+        "region:asia"
+      ],
+      "valid_from": "1963",
+      "description": "Acordo de 2 de março de 1963 que fixou a fronteira entre a China e a área da Caxemira administrada pelo Paquistão, reconhecendo como chinês o Vale de Shaksgam; a Índia não o reconhece.",
+      "sources": [
+        {
+          "title": "New Chinese Road in Shaksgam Valley: A Brief Historical Background (Claude Arpi)",
+          "organization": "Shiv Nadar University — Centre of Excellence for Himalayan Studies",
+          "url": "https://snu.edu.in/centres/centre-of-excellence-for-himalayan-studies/research/new-chinese-road-in-shaksgam-valley-a-brief-historical-background/en/",
+          "accessed": "2026-12-01",
+          "supports": "Data (2/3/1963), artigos 1 e 6 e posição indiana (artigo de opinião)"
+        }
+      ]
+    }
+  ]
+}

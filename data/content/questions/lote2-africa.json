@@ -1,0 +1,1448 @@
+{
+  "questions": [
+    {
+      "id": "q-geopol-0301",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em outubro de 2025, depois de cerca de 500 dias de cerco, as Forças de Apoio Rápido (RSF) tomaram o último grande reduto do exército sudanês na região de Darfur. Qual é essa cidade?",
+      "answer_type": "single_entity",
+      "answer_categories": ["city"],
+      "correct_entity_ids": ["city:el-fasher"],
+      "map": null,
+      "explanation": "Em 26 de outubro de 2025, as RSF anunciaram a captura da base da 6ª Divisão do exército em El Fasher; segundo a Al Jazeera, as tropas já haviam se retirado de lá. A ONU classificou a queda da cidade como um fracasso da comunidade internacional e denunciou mortes em massa e deslocamento de civis. Com ela, o exército perdeu sua última grande posição em Darfur, no oeste do país.",
+      "context": "A guerra entre as Forças Armadas Sudanesas (SAF) e as RSF começou em abril de 2023. Com o exército controlando Cartum e Porto Sudão e as RSF dominando Darfur, analistas temem uma partição de fato do Sudão; em agosto de 2025, a aliança liderada pelas RSF instalou um governo paralelo em Nyala.",
+      "hints": [
+        "Em 2024, a Resolução 2736 do Conselho de Segurança exigiu que as RSF levantassem o cerco a ela.",
+        "É a capital do estado de Darfur do Norte."
+      ],
+      "primary_concept_id": "city:el-fasher",
+      "secondary_concept_ids": ["conflict:guerra-no-sudao-2023", "concept:controle-de-facto"],
+      "difficulty": 3,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["city:el-fasher", "city:nyala", "city:cartum", "city:porto-sudao", "country:SDN", "conflict:guerra-no-sudao-2023"],
+      "sources": [
+        {
+          "title": "‘Blood on the sand. Blood on the hands’: UN decries world’s failure as Sudan’s El Fasher falls",
+          "organization": "UN News",
+          "url": "https://news.un.org/en/story/2025/10/1166224",
+          "published": "2025-10-30",
+          "accessed": "2026-12-01",
+          "supports": "Queda de El Fasher para as RSF após cerca de 500 dias de cerco; era o último grande reduto do exército em Darfur; sede administrativa do Darfur do Norte; reação da ONU"
+        },
+        {
+          "title": "Battle for Sudan’s el-Fasher intensifies as RSF claims seizing army HQ",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/10/26/battle-for-sudans-el-fasher-intensifies-as-rsf-claims-seizing-army-hq",
+          "published": "2025-10-26",
+          "accessed": "2026-12-01",
+          "supports": "Anúncio das RSF em 26/10/2025 sobre a base da 6ª Divisão; retirada prévia do exército; cerco de cerca de 18 meses; guerra iniciada em abril de 2023"
+        },
+        {
+          "title": "Security Council rejects creation of rival government in Sudan",
+          "organization": "UN News",
+          "url": "https://news.un.org/en/story/2025/08/1165645",
+          "published": "2025-08-13",
+          "accessed": "2026-12-01",
+          "supports": "Resolução 2736 (2024) exige que as RSF levantem o cerco a El Fasher (dica 1)"
+        },
+        {
+          "title": "Researcher: Competing claims to government deepen Sudan's crisis",
+          "organization": "The Nordic Africa Institute (NAI)",
+          "url": "https://nai.uu.se/stories-and-events/news/2025-09-03-researcher-competing-claims-to-government-deepen-sudans-crisis.html",
+          "published": "2025-09-03",
+          "accessed": "2026-12-01",
+          "supports": "Exército controla Cartum e Porto Sudão; governo paralelo das RSF com base em Nyala; temor de partição (contexto)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Data e circunstâncias conferidas na UN News (30/10/2025) e na Al Jazeera (26/10/2025). A Al Jazeera não confirmou de forma independente o controle total da cidade no dia do anúncio; o enunciado diz só que as RSF tomaram o reduto, o que a ONU confirma. Contexto conferido no NAI."
+    },
+    {
+      "id": "q-geopol-0302",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em março de 2025, o Sudão abriu na Corte Internacional de Justiça um processo, com base na Convenção sobre o Genocídio, contra qual país, acusando-o de apoiar as RSF em ataques ao povo masalit no Darfur Ocidental? Em maio, a Corte retirou o caso da pauta por falta manifesta de competência.",
+      "answer_type": "single_entity",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:ARE"],
+      "map": null,
+      "explanation": "O pedido foi apresentado em 5 de março de 2025. Em 5 de maio, a CIJ rejeitou as medidas provisórias (14 votos a 2) e mandou retirar o caso da lista geral (9 a 7), porque os Emirados Árabes Unidos, ao aderirem à Convenção em 2005, fizeram uma reserva ao artigo IX, a cláusula que dá competência à Corte. A Corte não examinou o mérito das acusações; os Emirados chamaram o processo de infundado e negam apoiar qualquer lado da guerra.",
+      "context": "O caso expõe a dimensão regional da guerra no Sudão: o governo ligado ao exército acusa os Emirados de armar as RSF. Em agosto de 2025, o Conselho de Segurança pediu o fim da interferência externa que alimenta o conflito.",
+      "hints": [
+        "É uma federação de monarquias do Golfo Pérsico.",
+        "Uma reserva feita por esse país à Convenção sobre o Genocídio impediu a Corte de julgar o caso."
+      ],
+      "primary_concept_id": "country:ARE",
+      "secondary_concept_ids": ["conflict:guerra-no-sudao-2023", "concept:corte-internacional-de-justica"],
+      "difficulty": 3,
+      "region_ids": ["region:africa", "region:oriente-medio"],
+      "entity_ids": ["country:ARE", "country:SDN", "conflict:guerra-no-sudao-2023"],
+      "sources": [
+        {
+          "title": "Application of the Convention on the Prevention and Punishment of the Crime of Genocide in Sudan (Sudan v. United Arab Emirates)",
+          "organization": "Corte Internacional de Justiça (CIJ)",
+          "url": "https://icj-cij.org/case/197",
+          "accessed": "2026-12-01",
+          "supports": "Petição de 5/3/2025; ordem de 5/5/2025 rejeitando medidas provisórias e retirando o caso da lista geral"
+        },
+        {
+          "title": "A Manifest Lack of Justice?: The ICJ’s Decision in Sudan v. United Arab Emirates",
+          "organization": "Oxford Human Rights Hub (Universidade de Oxford)",
+          "url": "https://ohrh.law.ox.ac.uk/a-manifest-lack-of-justice-the-icjs-decision-in-sudan-v-united-arab-emirates/",
+          "accessed": "2026-12-01",
+          "supports": "Acusação de apoio às RSF contra os masalit no Darfur Ocidental; votações 14–2 e 9–7; reserva ao artigo IX"
+        },
+        {
+          "title": "UAE welcomes ICJ ruling to dismiss Sudan case",
+          "organization": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2025/05/05/icj-dismisses-sudans-case-against-the-uae/",
+          "published": "2025-05-05",
+          "accessed": "2026-12-01",
+          "supports": "Reserva feita na adesão de 2005; Corte não examinou o mérito; Emirados negam apoiar qualquer lado"
+        },
+        {
+          "title": "UAE Welcomes ICJ Ruling Which Represents a Resounding Rejection of Baseless Sudanese Claims",
+          "organization": "Ministério das Relações Exteriores dos Emirados Árabes Unidos",
+          "url": "https://www.mofa.gov.ae/en/mediahub/news/2025/5/5/5-5-2025-uae-uae",
+          "published": "2025-05-05",
+          "accessed": "2026-12-01",
+          "supports": "Posição dos Emirados: acusações infundadas"
+        },
+        {
+          "title": "Security Council rejects creation of rival government in Sudan",
+          "organization": "UN News",
+          "url": "https://news.un.org/en/story/2025/08/1165645",
+          "published": "2025-08-13",
+          "accessed": "2026-12-01",
+          "supports": "Conselho pede o fim da interferência externa (contexto)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Datas conferidas na página oficial do caso na CIJ. Votações e objeto do pedido conferidos no Oxford Human Rights Hub; ano da reserva e posição dos Emirados no The National e no site da chancelaria emiradense. A pergunta trata só do fato processual (quem processou quem, onde e quando), não da qualificação de genocídio."
+    },
+    {
+      "id": "q-geopol-0303",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em agosto de 2025, o comandante das RSF, Mohamed Hamdan Dagalo (“Hemedti”), foi empossado como chefe de um governo paralelo da aliança Tasis, rejeitado pelo Conselho de Segurança da ONU. Qual cidade de Darfur, tratada como capital de fato das RSF, a aliança escolheu como sede?",
+      "answer_type": "single_entity",
+      "answer_categories": ["city"],
+      "correct_entity_ids": ["city:nyala"],
+      "map": null,
+      "explanation": "Hemedti assumiu em 30 de agosto de 2025 a chefia da aliança Tasis (“Fundação”), tendo como vice Abdelaziz al-Hilu, líder do SPLM-Norte, e a aliança escolheu Nyala como base. O governo internacionalmente reconhecido, do general Abdel Fattah al-Burhan, controla Cartum, retomada em março de 2025, e Porto Sudão, sua capital durante a guerra. O Conselho de Segurança já havia rejeitado em 13 de agosto o anúncio da autoridade paralela, por ameaçar a integridade territorial do Sudão; a União Africana e a União Europeia também a rejeitaram.",
+      "context": "Analistas temem que o governo paralelo seja um primeiro passo para a partição do país, num eco da secessão do Sul em 2011. O GeoTraverse trata o Sudão como um único Estado.",
+      "hints": [
+        "Fica no sul da região de Darfur, no oeste do Sudão.",
+        "É a capital do estado de Darfur do Sul."
+      ],
+      "primary_concept_id": "city:nyala",
+      "secondary_concept_ids": ["conflict:guerra-no-sudao-2023", "concept:governo-paralelo", "concept:controle-de-facto"],
+      "difficulty": 3,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["city:nyala", "city:el-fasher", "city:cartum", "city:porto-sudao", "country:SDN", "conflict:guerra-no-sudao-2023", "organization:african-union"],
+      "sources": [
+        {
+          "title": "Researcher: Competing claims to government deepen Sudan's crisis",
+          "organization": "The Nordic Africa Institute (NAI)",
+          "url": "https://nai.uu.se/stories-and-events/news/2025-09-03-researcher-competing-claims-to-government-deepen-sudans-crisis.html",
+          "published": "2025-09-03",
+          "accessed": "2026-12-01",
+          "supports": "Posse de Hemedti em 30/08/2025; al-Hilu como vice; Nyala como base; exército em Cartum (retomada em março) e Porto Sudão; rejeição da UA e da UE; temor de partição"
+        },
+        {
+          "title": "RSF leader Hemedti sworn in as head of parallel Sudanese government",
+          "organization": "Citizen Digital / Reuters",
+          "url": "https://citizen.digital/news/rsf-leader-hemedti-sworn-in-as-head-of-parallel-sudanese-government-n368828",
+          "published": "2025-08-31",
+          "accessed": "2026-12-01",
+          "supports": "Posse em Nyala, descrita como capital de fato das RSF"
+        },
+        {
+          "title": "Security Council rejects creation of rival government in Sudan",
+          "organization": "UN News",
+          "url": "https://news.un.org/en/story/2025/08/1165645",
+          "published": "2025-08-13",
+          "accessed": "2026-12-01",
+          "supports": "Rejeição da autoridade paralela pelo Conselho de Segurança como ameaça à integridade territorial"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Posse e sede conferidas no NAI e na matéria da Reuters (Citizen Digital); a Reuters ressalva não ter confirmado de forma independente a localização de Hemedti na cerimônia, por isso o enunciado pergunta pela sede escolhida, não pelo local exato do juramento. Rejeição do Conselho conferida na UN News."
+    },
+    {
+      "id": "q-geopol-0304",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "A Grande Barragem do Renascimento Etíope (GERD), no Nilo Azul, foi inaugurada em setembro de 2025 sob protesto de dois países a jusante, que a veem como ameaça à sua segurança hídrica. Selecione esses dois países.",
+      "answer_type": "entity_set",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:EGY", "country:SDN"],
+      "map": null,
+      "explanation": "Dias antes da inauguração, em 9 de setembro de 2025, Egito e Sudão divulgaram declaração conjunta chamando as ações da Etiópia de “unilaterais” e a barragem de ameaça contínua à estabilidade; seus líderes não foram à cerimônia. A obra, lançada em 2011 a cerca de 14 km da fronteira sudanesa, custou cerca de US$ 5 bilhões e deve gerar mais de 5.000 MW. Não há acordo vinculante sobre a operação do reservatório: o Egito quer vazões mínimas garantidas em anos de seca, e a Etiópia prefere liberações ajustadas à hidrologia de cada ano.",
+      "context": "O acordo de 1959 entre Egito e Sudão, do qual a Etiópia não participou, reservou 66% da vazão do Nilo ao Egito e 22% ao Sudão. O Nilo Azul fornece cerca de 85% da vazão do Nilo na estação chuvosa e perto de 59% no ano todo, o que dá à Etiópia, onde ele nasce, uma posição de força rio acima.",
+      "hints": [
+        "Um deles teme os efeitos da barragem sobre a represa de Assuã.",
+        "O outro abriga a confluência dos Nilos Azul e Branco."
+      ],
+      "primary_concept_id": "concept:disputa-do-nilo",
+      "secondary_concept_ids": ["river:blue-nile", "concept:seguranca-hidrica", "country:ETH"],
+      "difficulty": 2,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["country:ETH", "country:EGY", "country:SDN", "river:blue-nile", "river:nile", "river:white-nile", "city:cartum"],
+      "sources": [
+        {
+          "title": "Ethiopia inaugurates GERD dam amid downstream tensions with Egypt, Sudan",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/9/9/ethiopia-inaugurates-gerd-dam-amid-downstream-tensions-with-egypt-sudan",
+          "published": "2025-09-09",
+          "accessed": "2026-12-01",
+          "supports": "Inauguração em 09/09/2025; Nilo Azul, ~14 km da fronteira sudanesa; US$ 5 bilhões; >5.000 MW; projeto lançado em 2011; declaração conjunta Egito–Sudão; ausência dos líderes"
+        },
+        {
+          "title": "The GERD Dispute: Lessons for Water Governance and the Future of the Nile Basin",
+          "organization": "Foreign Policy Research Institute (FPRI)",
+          "url": "https://www.fpri.org/article/2025/10/the-gerd-dispute-lessons-for-water-governance-and-the-future-of-the-nile-basin/",
+          "published": "2025-10",
+          "accessed": "2026-12-01",
+          "supports": "Ausência de acordo vinculante; posições de Egito (vazões mínimas, Assuã) e Etiópia; acordo de 1959 (66%/22%); participação do Nilo Azul na vazão (85% sazonal, ~59% anual); confluência em Cartum"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Fatos da inauguração conferidos na Al Jazeera; posições, acordo de 1959 e números de vazão conferidos no FPRI. Usada a distinção do FPRI entre a participação sazonal (85%) e anual (~59%) do Nilo Azul, porque os valores variam entre fontes."
+    },
+    {
+      "id": "q-geopol-0305",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em novembro de 2024, qual país — o último do Sahel que ainda abrigava tropas francesas — encerrou seu acordo de cooperação em defesa com a França, o que levou à saída de cerca de mil militares franceses até o fim de janeiro de 2025?",
+      "answer_type": "single_entity",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:TCD"],
+      "map": null,
+      "explanation": "O governo do Chade anunciou o fim do acordo em 28 de novembro de 2024, chamando a França de parceira essencial, mas dizendo que o país é soberano. A França fechou no fim de janeiro de 2025 o campo de Kosseï, em N'Djamena, sua última base no Sahel, encerrando uma presença de cerca de 60 anos. Antes, as tropas francesas já haviam deixado Mali, Burkina Faso e Níger após golpes militares.",
+      "context": "A saída do Chade fechou o ciclo de retirada militar francesa do Sahel iniciado em 2022; Senegal e Costa do Marfim também anunciaram que queriam a saída das tropas francesas. No mesmo período, a Rússia passou a atuar em Mali e Burkina Faso por meio do Africa Corps.",
+      "hints": [
+        "Faz fronteira com Níger, Líbia e Sudão.",
+        "Seu presidente é Mahamat Idriss Déby."
+      ],
+      "primary_concept_id": "country:TCD",
+      "secondary_concept_ids": ["geopolitical_region:sahel", "concept:retirada-militar-francesa"],
+      "difficulty": 3,
+      "region_ids": ["region:africa", "region:europa"],
+      "entity_ids": ["country:TCD", "country:FRA", "country:MLI", "country:BFA", "country:NER", "country:SEN", "country:CIV", "country:RUS", "geopolitical_region:sahel"],
+      "sources": [
+        {
+          "title": "Chad ends military cooperation with France",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2024/11/29/chad-ends-military-cooperation-with-france",
+          "published": "2024-11-29",
+          "accessed": "2026-12-01",
+          "supports": "Anúncio de 28/11/2024; cerca de mil soldados franceses; último país do Sahel com tropas francesas; saídas anteriores de Mali, Níger e Burkina Faso; posição do Senegal"
+        },
+        {
+          "title": "France's military forced out of Sahel region as it closes base in Chad",
+          "organization": "Euronews",
+          "url": "https://www.euronews.com/2025/01/31/frances-military-forced-out-of-sahel-region-as-it-closes-base-in-chad",
+          "published": "2025-01-31",
+          "accessed": "2026-12-01",
+          "supports": "Fechamento do campo de Kosseï em N'Djamena, última base francesa no Sahel; presença de cerca de 60 anos; Senegal e Costa do Marfim"
+        },
+        {
+          "title": "West Africa’s ‘coup belt’: Did Mali’s 2020 army takeover change the region?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2024/8/27/west-africas-coup-belt-did-malis-2020-army-takeover-change-the-region",
+          "published": "2024-08-27",
+          "accessed": "2026-12-01",
+          "supports": "Retirada francesa do Sahel em 2022–2023; Africa Corps na linha de frente em Mali e Burkina Faso (contexto)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Anúncio e números conferidos na Al Jazeera (29/11/2024); fechamento da base conferido na Euronews (31/01/2025). As fontes divergem em um dia sobre a partida final (30 ou 31/01/2025), por isso o texto diz 'fim de janeiro'."
+    },
+    {
+      "id": "q-geopol-0306",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em junho de 2025, o Grupo Wagner anunciou que deixava qual país africano, após mais de três anos e meio combatendo insurgentes ali, sendo substituído pelo Africa Corps, força mais diretamente controlada pelo Ministério da Defesa russo?",
+      "answer_type": "single_entity",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:MLI"],
+      "map": null,
+      "explanation": "O Wagner chegou ao Mali depois do golpe de 2021, convidado pela junta, enquanto as tropas francesas se retiravam. Em julho de 2024, uma emboscada de rebeldes tuaregues perto da fronteira argelina matou 84 mercenários russos e 47 soldados malineses. Ao anunciar a saída, em 6 de junho de 2025, o Wagner disse ter cumprido a missão; o Africa Corps, criado após o motim de Yevgeny Prigozhin em 2023 e formado em boa parte por veteranos do Wagner, permaneceu no país.",
+      "context": "A troca mostra a Rússia convertendo uma rede mercenária privada em instrumento estatal na África. O Mali também exigiu em 2023 a retirada da missão de paz da ONU (MINUSMA) e deixou a CEDEAO em 2025, junto com Burkina Faso e Níger, os parceiros da Aliança dos Estados do Sahel.",
+      "hints": [
+        "Rompeu relações com a Ucrânia em 2024, acusando Kiev de ajudar os rebeldes que emboscaram tropas russas em seu território.",
+        "A ONU manteve ali, de 2013 a 2023, a missão de paz com mais mortes por atos hostis em sua história."
+      ],
+      "primary_concept_id": "country:MLI",
+      "secondary_concept_ids": ["concept:presenca-russa-na-africa", "organization:aes", "geopolitical_region:sahel"],
+      "difficulty": 3,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["country:MLI", "country:RUS", "country:DZA", "country:UKR", "country:FRA", "organization:aes", "organization:minusma", "organization:ecowas", "geopolitical_region:sahel"],
+      "sources": [
+        {
+          "title": "Russia’s Wagner mercenaries leaving Mali, Africa Corps to remain",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/6/6/russias-wagner-mercenaries-leaving-mali-africa-corps-to-remain",
+          "published": "2025-06-06",
+          "accessed": "2026-12-01",
+          "supports": "Anúncio de 06/06/2025; mais de três anos e meio no país; Africa Corps criado após o motim de junho de 2023 e mantido no Mali"
+        },
+        {
+          "title": "Wagner vs Africa Corps: The future of Russian paramilitaries in Mali",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/6/16/wagner-vs-africa-corps-the-future-of-russian-paramilitaries-in-mali",
+          "published": "2025-06-16",
+          "accessed": "2026-12-01",
+          "supports": "Convite da junta após o golpe de 2021; Africa Corps controlado pelo Ministério da Defesa e pelo GRU; 70–80% de veteranos do Wagner; emboscada de julho de 2024 (84 russos, 47 malineses); ruptura com a Ucrânia (dica 1)"
+        },
+        {
+          "title": "United Nations Multidimensional Integrated Stabilization Mission in Mali",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/United_Nations_Multidimensional_Integrated_Stabilization_Mission_in_Mali",
+          "accessed": "2026-12-01",
+          "supports": "MINUSMA (2013–2023), pedido de retirada do Mali em junho de 2023 e recorde de mortes por atos hostis (dica 2 e contexto)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Anúncio conferido na Al Jazeera (06/06/2025); natureza do Africa Corps, emboscada de Tinzaouaten e ruptura com Kiev conferidas na análise da Al Jazeera de 16/06/2025. Os números de mortos são os citados por essa análise."
+    },
+    {
+      "id": "q-geopol-0307",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 27 de junho de 2025, a RD Congo assinou em Washington, com mediação dos EUA e do Catar, um acordo de paz com qual país vizinho — acusado pela ONU e por Kinshasa de enviar soldados e armas ao grupo M23, o que ele nega?",
+      "answer_type": "single_entity",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:RWA"],
+      "map": null,
+      "explanation": "O acordo foi firmado pelos chanceleres dos dois países no Departamento de Estado, meses depois de o M23 tomar Goma (janeiro) e Bukavu (fevereiro de 2025), capitais das províncias do Kivu. O texto prevê a “neutralização” das FDLR, grupo fundado por hutus ligados ao genocídio de 1994, cuja presença na RD Congo Ruanda apresenta como ameaça. Em 4 de dezembro de 2025, os presidentes Félix Tshisekedi e Paul Kagame assinaram na Casa Branca os Acordos de Washington, reafirmando o compromisso de junho.",
+      "context": "O acordo não tratou explicitamente dos ganhos territoriais do M23. O leste congolês concentra minerais como tântalo, cobalto, cobre e ouro, e Donald Trump disse que os EUA obteriam “muitos direitos minerais” com a paz.",
+      "hints": [
+        "As FDLR, grupo que esse país quer ver desmantelado, foram fundadas por hutus ligados a um genocídio ocorrido ali.",
+        "É um pequeno país sem litoral, vizinho do Lago Kivu."
+      ],
+      "primary_concept_id": "country:RWA",
+      "secondary_concept_ids": ["conflict:crise-do-m23", "treaty:acordo-de-washington-rdc-ruanda", "concept:minerais-criticos"],
+      "difficulty": 2,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["country:RWA", "country:COD", "country:USA", "country:QAT", "city:goma", "city:bukavu", "lake:kivu", "conflict:crise-do-m23", "treaty:acordo-de-washington-rdc-ruanda"],
+      "sources": [
+        {
+          "title": "DR Congo, Rwanda sign peace deal in ‘turning point’ after years of conflict",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/6/27/dr-congo-and-rwanda-sign-peace-deal-in-turning-point-after-years-of-war",
+          "published": "2025-06-27",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura pelos chanceleres em 27/06/2025; mediação de EUA e Catar; acusações de apoio ruandês ao M23 e negativa de Kigali; FDLR; ganhos do M23 não tratados; minerais e declaração de Trump"
+        },
+        {
+          "title": "DR Congo-Rwanda peace deal ‘a significant step towards de-escalation’: Guterres",
+          "organization": "UN News",
+          "url": "https://news.un.org/en/story/2025/06/1165071",
+          "published": "2025-06-27",
+          "accessed": "2026-12-01",
+          "supports": "Ofensiva do M23 em 2025 com captura de Goma e Bukavu; acusação congolesa e negativa ruandesa"
+        },
+        {
+          "title": "Washington Accords for Peace and Prosperity",
+          "organization": "United States Institute of Peace (USIP)",
+          "url": "https://www.usip.org/drc-rwanda/",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura dos Acordos de Washington por Tshisekedi e Kagame em 04/12/2025"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Acordo de junho conferido na Al Jazeera e na UN News; acordos de dezembro conferidos na página do USIP. O apoio ruandês ao M23 é apresentado como acusação (ONU, Kinshasa, potências ocidentais), com a negativa de Ruanda."
+    },
+    {
+      "id": "q-geopol-0308",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em fevereiro de 2025, para conter um excesso de oferta que derrubara os preços ao menor nível em nove anos, qual país — responsável por cerca de três quartos da produção mundial de cobalto — suspendeu as exportações do metal, trocando depois a proibição por um sistema de cotas?",
+      "answer_type": "single_entity",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:COD"],
+      "map": null,
+      "explanation": "A suspensão foi anunciada como moratória de quatro meses, mas acabou prorrogada e só deu lugar a cotas em 16 de outubro de 2025, com teto de 96.600 toneladas por ano em 2026 e 2027. Segundo o Serviço Geológico dos EUA (USGS), a RD Congo respondeu por cerca de 75% da produção mundial de cobalto em 2024 e tem cerca de 55% das reservas; também é a maior produtora mundial de tântalo. Segundo Kinshasa, a medida buscou estabilizar um mercado saturado e fazer os preços subirem.",
+      "context": "Grande parte do cobalto congolês sai da antiga província de Katanga, no sul. Projetos como o Corredor do Lobito, apoiado por EUA e União Europeia, buscam levar esses minerais ao Atlântico, em concorrência com a forte presença chinesa no setor.",
+      "hints": [
+        "Também é o maior produtor mundial de tântalo.",
+        "Suas maiores minas de cobre e cobalto ficam na região de Katanga."
+      ],
+      "primary_concept_id": "resource:cobalto",
+      "secondary_concept_ids": ["concept:minerais-criticos", "country:COD"],
+      "difficulty": 2,
+      "region_ids": ["region:africa", "region:mundo"],
+      "entity_ids": ["country:COD", "resource:cobalto", "corridor:lobito-corridor", "plateau:katanga-plateau"],
+      "sources": [
+        {
+          "title": "Congo (Kinshasa) — National Minerals Information Center",
+          "organization": "U.S. Geological Survey (USGS)",
+          "url": "https://www.usgs.gov/centers/national-minerals-information-center/congo-kinshasa",
+          "accessed": "2026-12-01",
+          "supports": "Cerca de 75% da produção mundial de cobalto e 55% das reservas (2024); maior produtor de tântalo"
+        },
+        {
+          "title": "Cobalt prices edge up after DR Congo pauses exports",
+          "organization": "Africanews",
+          "url": "https://www.africanews.com/2025/03/11/cobalt-prices-edge-up-after-dr-congo-pauses-exports/",
+          "published": "2025-03-11",
+          "accessed": "2026-12-01",
+          "supports": "Moratória de quatro meses anunciada no fim de fevereiro de 2025 contra o excesso de oferta; preço no menor nível em nove anos"
+        },
+        {
+          "title": "Congo to permanently ban cobalt exporters that breach quotas",
+          "organization": "Kitco / Reuters",
+          "url": "https://www.kitco.com/news/off-the-wire/2025-10-06/congo-permanently-ban-cobalt-exporters-breach-quotas",
+          "published": "2025-10-06",
+          "accessed": "2026-12-01",
+          "supports": "Cotas a partir de 16/10/2025; teto de 96.600 t/ano em 2026 e 2027"
+        },
+        {
+          "title": "Lobito Corridor: connecting Democratic Republic of Congo and Zambia to global markets via Angola",
+          "organization": "Comissão Europeia — International Partnerships (Global Gateway)",
+          "url": "https://international-partnerships.ec.europa.eu/policies/global-gateway/lobito-corridor-connecting-democratic-republic-congo-and-zambia-global-markets-angola_en",
+          "accessed": "2026-12-01",
+          "supports": "Corredor liga o Lobito a Katanga (dica 2 e contexto)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Participação na produção conferida no USGS (dado de 2024); suspensão conferida na Africanews; regime de cotas conferido na Reuters (via Kitco). A Reuters cita 'cerca de 70%' da produção global; o enunciado usa 'cerca de três quartos', alinhado ao USGS."
+    },
+    {
+      "id": "q-geopol-0309",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "O Corredor do Lobito, eixo ferroviário apoiado por EUA e União Europeia e apresentado por Washington como alternativa à Iniciativa Cinturão e Rota chinesa, liga o porto angolano do Lobito, no Atlântico, às regiões mineiras de quais dois países vizinhos de Angola?",
+      "answer_type": "entity_set",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:COD", "country:ZMB"],
+      "map": null,
+      "explanation": "O corredor liga o Lobito à província de Katanga, na RD Congo, e ao Cinturão do Cobre, na Zâmbia, e deve levar cobalto e cobre do interior ao litoral. Um memorando de outubro de 2023 reuniu UE, EUA, Itália, os três países africanos, o Banco Africano de Desenvolvimento e a Africa Finance Corporation. Em dezembro de 2024, Joe Biden visitou Angola e anunciou mais US$ 600 milhões; a promessa é trocar viagens rodoviárias de mais de 40 dias por cerca de 40 horas de trem.",
+      "context": "É a principal aposta ocidental em infraestrutura para minerais críticos na África. A Comissão Europeia o descreve como a primeira ligação ferroviária transcontinental de acesso aberto do continente, e há planos de ligação nova entre Angola e Zâmbia.",
+      "hints": [
+        "Um deles é o maior produtor mundial de cobalto.",
+        "O outro é um país sem litoral cuja economia gira em torno do cobre."
+      ],
+      "primary_concept_id": "corridor:lobito-corridor",
+      "secondary_concept_ids": ["concept:minerais-criticos", "resource:cobalto", "concept:competicao-eua-china"],
+      "difficulty": 2,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["corridor:lobito-corridor", "country:AGO", "country:COD", "country:ZMB", "country:USA", "country:CHN", "resource:cobalto", "ocean:atlantic-ocean-1159115149"],
+      "sources": [
+        {
+          "title": "Lobito Corridor: connecting Democratic Republic of Congo and Zambia to global markets via Angola",
+          "organization": "Comissão Europeia — International Partnerships (Global Gateway)",
+          "url": "https://international-partnerships.ec.europa.eu/policies/global-gateway/lobito-corridor-connecting-democratic-republic-congo-and-zambia-global-markets-angola_en",
+          "accessed": "2026-12-01",
+          "supports": "Ligação do Lobito a Katanga (RD Congo) e ao Cinturão do Cobre (Zâmbia); memorando de 24/10/2023 e signatários; primeira ligação transcontinental de acesso aberto; nova ferrovia Zâmbia–Angola"
+        },
+        {
+          "title": "Biden visits US-financed Angolan rail hub",
+          "organization": "Voice of America (VOA)",
+          "url": "https://www.voanews.com/a/biden-to-visit-us-financed-angolan-rail-hub/7886623.html",
+          "published": "2024-12-04",
+          "accessed": "2026-12-01",
+          "supports": "Cobalto e cobre; US$ 600 milhões adicionais anunciados por Biden; contraponto à Iniciativa Cinturão e Rota; 40 dias por estrada contra 40 horas por trem"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Traçado e memorando conferidos na página da Comissão Europeia; visita de Biden, investimento e enquadramento diante da China conferidos na VOA. A RD Congo tem um pequeno litoral atlântico; por isso o enunciado diz 'vizinhos de Angola', e não 'sem litoral'."
+    },
+    {
+      "id": "q-geopol-0310",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em julho de 2021, a pedido de Maputo, qual país — que não é membro da SADC — enviou cerca de mil militares e policiais para combater a insurgência ligada ao Estado Islâmico na província moçambicana de Cabo Delgado, onde a TotalEnergies tem um projeto de gás natural liquefeito?",
+      "answer_type": "single_entity",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:RWA"],
+      "map": null,
+      "explanation": "A força ruandesa chegou depois do ataque a Palma, em março de 2021, que levou a TotalEnergies a suspender seu projeto de cerca de US$ 20 bilhões, e se instalou primeiro em Palma e Mocímboa da Praia. Segundo o ISS, em 2024 o contingente já somava cerca de 5 mil militares e havia se tornado o principal provedor de segurança da província, sobretudo após o fim da missão da SADC (SAMIM), em meados de 2024. Em novembro de 2025, a TotalEnergies anunciou o fim da “força maior” que congelava a obra desde abril de 2021.",
+      "context": "O mesmo país que a ONU acusa de apoiar o M23 na RD Congo atua em Moçambique como parceiro de segurança. A presença perto dos projetos de gás de TotalEnergies e ExxonMobil alimenta a percepção de que proteger esses ativos é um dos objetivos da missão.",
+      "hints": [
+        "Seu exército também é acusado pela ONU de atuar no leste da RD Congo.",
+        "É um país sem litoral da região dos Grandes Lagos."
+      ],
+      "primary_concept_id": "country:RWA",
+      "secondary_concept_ids": ["conflict:insurgencia-em-cabo-delgado", "concept:seguranca-energetica"],
+      "difficulty": 3,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["country:RWA", "country:MOZ", "country:FRA", "conflict:insurgencia-em-cabo-delgado", "organization:samim", "channel:mozambique-channel"],
+      "sources": [
+        {
+          "title": "Rwanda deploys 1,000 soldiers to Mozambique’s Cabo Delgado",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2021/7/10/rwanda-deploys-1000-soldiers-to-mozambique-cabo-delgado",
+          "published": "2021-07-10",
+          "accessed": "2026-12-01",
+          "supports": "Envio de mil militares em 09/07/2021 a pedido de Moçambique; insurgência desde 2017 ligada ao EI; ataque a Palma e suspensão do projeto de US$ 20 bi; Ruanda não é membro da SADC"
+        },
+        {
+          "title": "Are Rwandan troops becoming Cabo Delgado's main security provider?",
+          "organization": "Institute for Security Studies (ISS)",
+          "url": "https://issafrica.org/iss-today/are-rwandan-troops-becoming-cabo-delgado-s-main-security-provider",
+          "published": "2024-09-26",
+          "accessed": "2026-12-01",
+          "supports": "Primeiras posições em Palma e Mocímboa da Praia; cerca de 5 mil militares em 2024; fim da SAMIM; percepção de proteção dos projetos de gás"
+        },
+        {
+          "title": "TotalEnergies lifts force majeure on Mozambique LNG",
+          "organization": "Journal of Petroleum Technology (SPE)",
+          "url": "https://jpt.spe.org/totalenergies-lifts-force-majeure-on-mozambique-lng",
+          "published": "2025-11-06",
+          "accessed": "2026-12-01",
+          "supports": "Fim da força maior anunciado em novembro de 2025; obra congelada desde abril de 2021; pacto de segurança com Ruanda"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Envio de tropas conferido na Al Jazeera (2021); evolução da missão conferida no ISS (2024); situação do projeto de GNL conferida no JPT (novembro de 2025). As fontes divergem sobre a data exata da decisão da TotalEnergies (fim de outubro ou início de novembro), por isso o texto diz 'novembro de 2025', data do anúncio público."
+    },
+    {
+      "id": "q-geopol-0311",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 30 de outubro de 2026, um membro permanente do Conselho de Segurança vetou o projeto dos EUA que renovaria a missão da ONU no Saara Ocidental (MINURSO) e tornaria o plano de autonomia de Marrocos a única base das negociações. Sem renovação, o mandato expirou no dia seguinte. Qual país vetou?",
+      "answer_type": "single_entity",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:RUS"],
+      "map": null,
+      "explanation": "O projeto americano teve 11 votos a favor, inclusive de França e Reino Unido, mas foi vetado pela Rússia; a China se absteve. Um texto russo de renovação simples também fracassou, por não alcançar os nove votos necessários. O embaixador russo, Vassily Nebenzia, disse que o Conselho não pode predeterminar questões de soberania; Marrocos comemorou o fim da missão, e a Frente Polisário agradeceu o veto. Em 1º de novembro, a ONU começou a desmontar a missão, com cerca de 160 observadores militares e 13 bases.",
+      "context": "A MINURSO foi criada em 1991 para monitorar o cessar-fogo e preparar um referendo que nunca ocorreu, por desacordo sobre quem poderia votar. Um ano antes, a Resolução 2797 (2025) já mandara negociar com base no plano marroquino. O GeoTraverse trata o Saara Ocidental como território especial, sem atribuí-lo a Marrocos nem à República Árabe Saaraui Democrática (RASD).",
+      "hints": [
+        "O mesmo país havia se abstido na Resolução 2797, de 2025, sobre o mesmo tema.",
+        "Seu embaixador na ONU é Vassily Nebenzia."
+      ],
+      "primary_concept_id": "organization:minurso",
+      "secondary_concept_ids": ["conflict:conflito-do-saara-ocidental", "concept:veto-no-conselho-de-seguranca", "country:RUS"],
+      "difficulty": 3,
+      "region_ids": ["region:africa", "region:mundo"],
+      "entity_ids": ["country:RUS", "country:USA", "country:CHN", "country:FRA", "country:GBR", "country:MAR", "country:DZA", "country:ESH", "organization:minurso", "conflict:conflito-do-saara-ocidental"],
+      "sources": [
+        {
+          "title": "Rival US and Russian resolutions on Western Sahara fail at UN",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2026/10/31/rival-us-and-russian-resolutions-on-western-sahara-fail-at-un",
+          "published": "2026-10-31",
+          "accessed": "2026-12-01",
+          "supports": "Veto russo ao projeto dos EUA (11 a favor, inclusive França e Reino Unido); conteúdo do projeto; fracasso do texto russo; declaração de Nebenzia; reações de Marrocos, Polisário e Argélia; criação em 1991 e referendo nunca realizado"
+        },
+        {
+          "title": "Rival US and Russia resolutions on disputed Western Sahara are defeated in UN Security Council",
+          "organization": "Associated Press (via ClickOnDetroit)",
+          "url": "https://www.clickondetroit.com/news/world/2026/10/30/rival-us-and-russia-resolutions-on-disputed-western-sahara-are-defeated-in-un-security-council/",
+          "published": "2026-10-30",
+          "accessed": "2026-12-01",
+          "supports": "Votações na sexta-feira (30/10/2026); veto russo; texto russo sem os nove votos; mandato expirando no sábado"
+        },
+        {
+          "title": "UN Security Council fails to extend mandate of Western Sahara mission",
+          "organization": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-10-31/UN-Security-Council-fails-to-extend-mandate-of-Western-Sahara-mission-1RGp5XTQYxy/p.html",
+          "published": "2026-10-31",
+          "accessed": "2026-12-01",
+          "supports": "11 votos a favor do projeto dos EUA, veto russo e abstenção chinesa"
+        },
+        {
+          "title": "UN begins shutting down Western Sahara peacekeeping mission after 35 years",
+          "organization": "The National",
+          "url": "https://www.thenationalnews.com/news/us/2026/11/02/un-begins-shutting-down-western-sahara-peacekeeping-mission-after-35-years/",
+          "published": "2026-11-02",
+          "accessed": "2026-12-01",
+          "supports": "Fase de liquidação a partir de 1º/11/2026; cerca de 160 observadores militares e 13 bases"
+        },
+        {
+          "title": "Security Council renews MINURSO mandate",
+          "organization": "American Society of International Law (ASIL)",
+          "url": "https://www.asil.org/ILIB/security-council-renews-minurso-mandate",
+          "accessed": "2026-12-01",
+          "supports": "Resolução 2797 (31/10/2025): negociações com base no plano marroquino; abstenções de China, Rússia e Paquistão (dica 1 e contexto)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Veto e votação do projeto dos EUA conferidos em Al Jazeera, AP e CGTN (fontes de perspectivas diferentes). As fontes divergem sobre o placar do texto russo (2 ou 3 votos a favor), por isso ele não é citado. A Al Jazeera erra o dia da semana em um trecho; usada a data da AP (sexta-feira, 30/10/2026). Encerramento conferido no The National."
+    },
+    {
+      "id": "q-geopol-0312",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em dezembro de 2020, qual país reconheceu formalmente a soberania de Marrocos sobre todo o Saara Ocidental, numa troca em que Marrocos aceitou normalizar suas relações com Israel?",
+      "answer_type": "single_entity",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:USA"],
+      "map": null,
+      "explanation": "A Proclamação 10126, assinada por Donald Trump em 4 de dezembro e divulgada em 10 de dezembro de 2020, declarou o território parte do Reino de Marrocos e apoiou o plano de autonomia marroquino como única base para resolver a disputa. Marrocos tornou-se o quarto país árabe a normalizar relações com Israel naquele ano. A Frente Polisário chamou a decisão de violação da Carta da ONU.",
+      "context": "Semanas antes, em novembro de 2020, a Polisário havia declarado encerrado o cessar-fogo de 1991 após um confronto na passagem de Guerguerat, perto da Mauritânia. Nos anos seguintes, a Espanha (2022) também passou a apoiar o plano de autonomia, e o Conselho de Segurança o tomou como base de negociação na Resolução 2797 (2025).",
+      "hints": [
+        "Prometeu abrir um consulado em Dakhla, no sul do território.",
+        "É o país que mediou os Acordos de Abraão."
+      ],
+      "primary_concept_id": "concept:reconhecimento-internacional",
+      "secondary_concept_ids": ["conflict:conflito-do-saara-ocidental", "concept:acordos-de-abraao"],
+      "difficulty": 2,
+      "region_ids": ["region:africa", "region:americas", "region:oriente-medio"],
+      "entity_ids": ["country:USA", "country:MAR", "country:ISR", "country:ESH", "country:MRT", "conflict:conflito-do-saara-ocidental"],
+      "sources": [
+        {
+          "title": "Proclamation 10126 — Recognizing the Sovereignty of the Kingdom of Morocco Over the Western Sahara",
+          "organization": "U.S. Government Publishing Office (govinfo)",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202000886/html/DCPD-202000886.htm",
+          "published": "2020-12-04",
+          "accessed": "2026-12-01",
+          "supports": "Texto da proclamação: assinatura em 04/12, divulgação em 10/12/2020; soberania sobre todo o território; plano de autonomia como única base; consulado em Dakhla"
+        },
+        {
+          "title": "US recognised Morocco’s claim to Western Sahara. Now what?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2020/12/11/us-recognised-moroccos-claim-to-western-sahara-now-what",
+          "published": "2020-12-11",
+          "accessed": "2026-12-01",
+          "supports": "Troca com a normalização Marrocos–Israel (quarto país árabe); reação da Polisário; incidente de Guerguerat e fim do cessar-fogo em novembro de 2020"
+        },
+        {
+          "title": "Algeria suspends cooperation with Spain over Western Sahara",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2022/6/8/algeria-suspends-spain-co-operation-over-w-sahara-dispute",
+          "published": "2022-06-08",
+          "accessed": "2026-12-01",
+          "supports": "Apoio espanhol ao plano de autonomia em março de 2022 (contexto)"
+        },
+        {
+          "title": "Security Council renews MINURSO mandate",
+          "organization": "American Society of International Law (ASIL)",
+          "url": "https://www.asil.org/ILIB/security-council-renews-minurso-mandate",
+          "accessed": "2026-12-01",
+          "supports": "Resolução 2797 (2025) manda negociar com base no plano marroquino (contexto)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Texto e datas conferidos na proclamação oficial (govinfo); contexto e reações conferidos na Al Jazeera (2020); desdobramentos de 2022 e 2025 conferidos na Al Jazeera (2022) e na ASIL."
+    },
+    {
+      "id": "q-geopol-0313",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em março de 2022, qual país europeu — antiga potência administradora do Saara Ocidental — abandonou décadas de neutralidade e passou a apoiar o plano de autonomia marroquino, levando a Argélia a suspender, em junho, um tratado de amizade assinado com ele em 2002?",
+      "answer_type": "single_entity",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:ESP"],
+      "map": null,
+      "explanation": "O primeiro-ministro Pedro Sánchez chamou o plano de autonomia de opção “mais séria, realista e crível”, depois de um ano de crise com Rabat iniciada quando a Espanha acolheu o líder da Polisário, Brahim Ghali, para tratar a covid-19. A Argélia, principal apoio da Frente Polisário, suspendeu “imediatamente” o Tratado de Amizade, Boa Vizinhança e Cooperação em 8 de junho de 2022, acusando Madri de abusar de seu papel de potência administradora. O gás pesou na disputa: em 2021, a argelina Sonatrach forneceu mais de 40% do gás importado pela Espanha, sobretudo pelo gasoduto Medgaz.",
+      "context": "A Espanha deixou o território em 1975. O episódio mostra como a questão do Saara Ocidental se cruza com a segurança energética europeia e com a rivalidade entre Marrocos e Argélia no Magrebe.",
+      "hints": [
+        "Fica do outro lado do Estreito de Gibraltar em relação a Marrocos.",
+        "Recebe gás argelino pelo gasoduto Medgaz, sob o Mediterrâneo."
+      ],
+      "primary_concept_id": "conflict:conflito-do-saara-ocidental",
+      "secondary_concept_ids": ["concept:seguranca-energetica", "concept:rivalidade-marrocos-argelia"],
+      "difficulty": 2,
+      "region_ids": ["region:africa", "region:europa"],
+      "entity_ids": ["country:ESP", "country:DZA", "country:MAR", "country:ESH", "sea:mediterranean-sea", "conflict:conflito-do-saara-ocidental"],
+      "sources": [
+        {
+          "title": "Algeria suspends cooperation with Spain over Western Sahara",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2022/6/8/algeria-suspends-spain-co-operation-over-w-sahara-dispute",
+          "published": "2022-06-08",
+          "accessed": "2026-12-01",
+          "supports": "Suspensão do tratado de 2002 em 08/06/2022; apoio espanhol ao plano em março de 2022; crise após o acolhimento de Ghali; acusação de abuso do papel de potência administradora; apoio argelino à Polisário; gás"
+        },
+        {
+          "title": "Algeria suspends friendship treaty with Spain over Western Sahara",
+          "organization": "Euronews",
+          "url": "https://www.euronews.com/2022/06/09/algeria-suspends-friendship-treaty-with-spain-over-western-sahara",
+          "published": "2022-06-09",
+          "accessed": "2026-12-01",
+          "supports": "Frase de Sánchez sobre o plano; Espanha como antiga potência colonial até 1975; Sonatrach com mais de 40% do gás importado em 2021, via Medgaz"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Datas, motivos e números conferidos na Al Jazeera e na Euronews, que coincidem nos pontos centrais. Dicas são geográficas e não exigem fonte adicional (Medgaz citado pela Euronews)."
+    },
+    {
+      "id": "q-geopol-0314",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 2025, a União Africana suspendeu dois Estados-membros depois que militares derrubaram seus presidentes — um no Oceano Índico, após semanas de protestos liderados por jovens, e outro na África Ocidental, dias depois de eleições disputadas. Selecione os dois países.",
+      "answer_type": "entity_set",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:MDG", "country:GNB"],
+      "map": null,
+      "explanation": "Em Madagascar, a unidade militar CAPSAT tomou o poder em 14 de outubro de 2025, após protestos de jovens contra o presidente Andry Rajoelina; a UA suspendeu o país no dia seguinte, e o coronel Michael Randrianirina foi empossado presidente. Na Guiné-Bissau, soldados tomaram o poder em 26 de novembro de 2025, três dias depois de eleições em que o presidente Umaro Sissoco Embaló e o opositor Fernando Dias reivindicaram vitória; a UA suspendeu o país em 28 de novembro, e a CEDEAO também. Em dezembro, uma tentativa de golpe no Benin foi frustrada.",
+      "context": "Os dois casos ampliaram a onda de golpes iniciada em 2020 no Mali, que já levara militares ao poder na Guiné, em Burkina Faso, no Níger e no Gabão. A UA invoca a política de “tolerância zero” a mudanças inconstitucionais de governo e mantém a suspensão até a restauração da ordem constitucional.",
+      "hints": [
+        "Um deles é um país insular.",
+        "O outro é um pequeno país de língua oficial portuguesa."
+      ],
+      "primary_concept_id": "concept:golpes-de-estado-na-africa",
+      "secondary_concept_ids": ["organization:african-union", "organization:ecowas"],
+      "difficulty": 3,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["country:MDG", "country:GNB", "country:BEN", "organization:african-union", "organization:ecowas"],
+      "sources": [
+        {
+          "title": "African Union suspends Madagascar from the bloc following military coup",
+          "organization": "Africanews",
+          "url": "https://www.africanews.com/2025/10/16/african-union-suspends-madagascar-from-the-bloc-following-military-coup/",
+          "published": "2025-10-16",
+          "accessed": "2026-12-01",
+          "supports": "Tomada do poder pela CAPSAT em 14/10/2025; suspensão pela UA em 15/10; Randrianirina; protestos de jovens contra Rajoelina"
+        },
+        {
+          "title": "African Union suspends Guinea-Bissau after military coup",
+          "organization": "PBS NewsHour / Associated Press",
+          "url": "https://www.pbs.org/newshour/world/african-union-suspends-guinea-bissau-after-military-coup",
+          "published": "2025-11-28",
+          "accessed": "2026-12-01",
+          "supports": "Golpe em 26/11/2025; eleições de 23/11 com vitória reivindicada por Embaló e Dias; suspensão pela UA em 28/11 ('tolerância zero'); suspensão pela CEDEAO"
+        },
+        {
+          "title": "Coups in Africa 2025: Power shifts, failed takeovers and political instability",
+          "organization": "Africanews",
+          "url": "https://www.africanews.com/2025/12/30/coups-in-africa-2025-power-shifts-failed-takeovers-and-political-instability/",
+          "published": "2025-12-30",
+          "accessed": "2026-12-01",
+          "supports": "Tentativa de golpe frustrada no Benin em dezembro de 2025; Mali, Burkina Faso e Níger sem novos golpes em 2025"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Suspensões conferidas na Africanews (Madagascar) e na AP/PBS (Guiné-Bissau); balanço do ano conferido na Africanews de 30/12/2025, que não registra outro golpe bem-sucedido em 2025. A pergunta é datada (2025) e não afirma se as suspensões continuam em vigor."
+    },
+    {
+      "id": "q-geopol-0315",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Independente desde 2011 e sem litoral, o Sudão do Sul depende do petróleo para mais de 90% da receita do governo e o exporta por um oleoduto que atravessa o Sudão até um terminal portuário. Em que mar fica esse terminal?",
+      "answer_type": "single_entity",
+      "answer_categories": ["sea", "gulf", "ocean"],
+      "correct_entity_ids": ["sea:red-sea"],
+      "map": null,
+      "explanation": "O petróleo sul-sudanês segue por oleoduto até Porto Sudão, no Mar Vermelho, e Juba paga taxas de trânsito a Cartum mesmo durante a guerra iniciada em 2023. A guerra tornou essa rota vulnerável: em maio de 2025, depois de ataques de drones das RSF a Porto Sudão, o governo ligado ao exército ameaçou fechar as instalações de exportação. Especialistas alertaram que uma interrupção poderia derrubar a economia do Sudão do Sul e desestabilizar o governo de Salva Kiir.",
+      "context": "A secessão de 2011 deixou a maior parte do petróleo no Sul e a saída para o mar no Norte, amarrando os dois países. A área petrolífera de Abyei, na fronteira entre eles, continua com status indefinido.",
+      "hints": [
+        "O mesmo mar banha a Eritreia e a Arábia Saudita.",
+        "Liga-se ao Golfo de Áden pelo estreito de Bab-el-Mandeb."
+      ],
+      "primary_concept_id": "concept:paises-sem-litoral",
+      "secondary_concept_ids": ["resource:crude-oil", "conflict:guerra-no-sudao-2023", "concept:acesso-ao-mar"],
+      "difficulty": 2,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["sea:red-sea", "country:SSD", "country:SDN", "city:porto-sudao", "resource:crude-oil", "conflict:guerra-no-sudao-2023", "strait:bab-el-mandeb"],
+      "sources": [
+        {
+          "title": "South Sudan on edge as Sudan’s war threatens vital oil industry",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/5/21/south-sudan-on-edge-as-sudans-army-threatens-to-halt-oil-exports",
+          "published": "2025-05-21",
+          "accessed": "2026-12-01",
+          "supports": "Exportação total via Porto Sudão, no Mar Vermelho; petróleo como mais de 90% da receita; taxas de trânsito durante a guerra; ameaça de fechamento após ataques de drones; risco para o governo de Kiir; secessão em 2011"
+        },
+        {
+          "title": "Greater Nile Oil Pipeline",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Greater_Nile_Oil_Pipeline",
+          "accessed": "2026-12-01",
+          "supports": "Oleoduto de cerca de 1.600 km do campo de Unity até Porto Sudão, no Mar Vermelho"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Rota de exportação e dependência fiscal conferidas na Al Jazeera (maio de 2025); traçado do oleoduto conferido na Wikipedia. Não foram incluídas as datas da interrupção de 2024–2025 porque a matéria que as confirmaria não pôde ser aberta."
+    },
+    {
+      "id": "q-geopol-0316",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual área rica em petróleo, na fronteira entre Sudão e Sudão do Sul, deveria ter decidido em referendo, no início de 2011, a qual dos dois países pertenceria — votação que nunca ocorreu — e continua sob proteção de uma força interina da ONU?",
+      "answer_type": "single_entity",
+      "answer_categories": ["disputed_territory"],
+      "correct_entity_ids": ["disputed_territory:abyei"],
+      "map": null,
+      "explanation": "O Acordo Abrangente de Paz de 2005 previa que Abyei votasse se ficaria no Sudão ou passaria ao Sul, mas Cartum e Juba nunca se entenderam sobre quem teria direito a voto. Os ngok dinka, residentes permanentes, apoiam a ligação com o Sul; os misseriya, pastores que passam cerca de seis meses por ano na área, temem perder pastagens. Em novembro de 2026, o Conselho de Segurança prorrogou até novembro de 2027 o mandato da UNISFA, força de cerca de 4 mil militares e policiais.",
+      "context": "A inclusão de Abyei no mapa eleitoral do Sudão do Sul para as eleições previstas para dezembro de 2026 reabriu a disputa. O GeoTraverse desenha Abyei como zona sem jurisdição e não transitável; Sudão e Sudão do Sul continuam vizinhos pelo restante da fronteira.",
+      "hints": [
+        "Seu status deveria ter sido decidido junto com o referendo de independência do Sul.",
+        "Os ngok dinka e os pastores misseriya disputam suas terras."
+      ],
+      "primary_concept_id": "disputed_territory:abyei",
+      "secondary_concept_ids": ["treaty:acordo-abrangente-de-paz-sudao", "concept:territorio-disputado"],
+      "difficulty": 3,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["disputed_territory:abyei", "country:SDN", "country:SSD", "organization:unisfa", "treaty:acordo-abrangente-de-paz-sudao", "resource:crude-oil"],
+      "sources": [
+        {
+          "title": "The roots of Abyei's dangerous impasse",
+          "organization": "Africa Renewal (ONU) / IRIN",
+          "url": "https://africarenewal.un.org/en/magazine/roots-abyeis-dangerous-impasse",
+          "published": "2013-10-10",
+          "accessed": "2026-12-01",
+          "supports": "Referendo previsto para o início de 2011 pelo acordo de 2005; disputa sobre quem vota; posições dos ngok dinka e dos misseriya"
+        },
+        {
+          "title": "UN extends peacekeeping mission in disputed Abyei region for another year",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/11/15/un-extends-peacekeeping-mission-in-disputed-abyei-region-for-another-year",
+          "published": "2025-11-15",
+          "accessed": "2026-12-01",
+          "supports": "Abyei como região petrolífera disputada; UNISFA com cerca de 4 mil policiais e soldados"
+        },
+        {
+          "title": "ONU prorroga missão em Abyei até novembro de 2027",
+          "organization": "Notícias ao Minuto / Lusa",
+          "url": "https://www.noticiasaominuto.com/mundo/3084033/onu-prorroga-missao-em-abyei-ate-novembro-de-2027",
+          "published": "2026-11-14",
+          "accessed": "2026-12-01",
+          "supports": "Prorrogação até novembro de 2027; inclusão de Abyei no mapa eleitoral sul-sudanês para as eleições de dezembro de 2026"
+        }
+      ],
+      "reference_date": "2026-11-14",
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Referendo e posições das comunidades conferidos na Africa Renewal; efetivo conferido na Al Jazeera (2025); renovação de novembro de 2026 conferida na Lusa. Marcada como periódica porque o mandato e o status de Abyei podem mudar; revisar após novembro de 2027 ou se houver acordo entre os dois países."
+    },
+    {
+      "id": "q-geopol-0317",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 2020, segundo o Bureau Marítimo Internacional (IMB), 130 dos 135 tripulantes sequestrados no mar em todo o mundo foram capturados em qual golfo, ao largo da África Ocidental e Central?",
+      "answer_type": "single_entity",
+      "answer_categories": ["gulf", "bay", "sea"],
+      "correct_entity_ids": ["gulf:gulf-of-guinea"],
+      "map": null,
+      "explanation": "O número de 2020 foi recorde: 130 sequestrados em 22 incidentes, mais de 95% do total mundial, e houve sequestro de tripulantes em 25% dos ataques a navios na região. Desde então a pirataria ali recuou: em 2025 o IMB registrou 21 incidentes e 23 tripulantes sequestrados no golfo, e pediu mais coordenação regional para reduzir a violência contra tripulações. Em 2025, o principal foco mundial de incidentes passou a ser o Estreito de Singapura.",
+      "context": "Em 2020, o IMB não registrou nenhum incidente ao largo da Somália, enquanto o Golfo da Guiné se tornava o centro mundial de sequestros de tripulantes. Em 2025, ataques esporádicos voltaram a ocorrer longe da costa somali, contidos pela presença naval na região.",
+      "hints": [
+        "Banha as costas da Nigéria e de Camarões.",
+        "O Equador e o meridiano de Greenwich se cruzam em suas águas."
+      ],
+      "primary_concept_id": "gulf:gulf-of-guinea",
+      "secondary_concept_ids": ["concept:pirataria-maritima", "concept:seguranca-maritima"],
+      "difficulty": 2,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["gulf:gulf-of-guinea", "country:NGA", "country:CMR", "country:SOM", "ocean:atlantic-ocean-1159115149"],
+      "sources": [
+        {
+          "title": "Gulf of Guinea records highest ever number of crew kidnapped in 2020, according to IMB’s annual piracy report",
+          "organization": "International Chamber of Commerce (ICC) — International Maritime Bureau",
+          "url": "https://iccwbo.org/news-publications/news/gulf-of-guinea-records-highest-ever-number-of-crew-kidnapped-in-2020-according-to-imbs-annual-piracy-report/",
+          "published": "2021-01-13",
+          "accessed": "2026-12-01",
+          "supports": "130 dos 135 tripulantes sequestrados no mundo em 2020, em 22 incidentes (mais de 95%); sequestros em 25% dos ataques; nenhum incidente na Somália"
+        },
+        {
+          "title": "Global maritime piracy and armed robbery increased in 2025",
+          "organization": "International Chamber of Commerce (ICC) — International Maritime Bureau",
+          "url": "https://iccwbo.org/news-publications/report/global-maritime-piracy-and-armed-robbery-increased-in-2025/",
+          "published": "2026-01-15",
+          "accessed": "2026-12-01",
+          "supports": "21 incidentes e 23 tripulantes sequestrados no Golfo da Guiné em 2025; Estreito de Singapura com 80 incidentes (58% do total); Somália com poucos incidentes e ataques longe da costa"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Números conferidos nos comunicados oficiais da ICC/IMB sobre 2020 e 2025. A dica 2 é dado geográfico (0°N, 0°E fica no Golfo da Guiné)."
+    },
+    {
+      "id": "q-geopol-0318",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em março de 2024, ao depositar seu instrumento de ratificação, a Somália tornou-se o oitavo membro de qual bloco regional, que já reunia Quênia, Tanzânia, Uganda, Ruanda, Burundi, Sudão do Sul e RD Congo?",
+      "answer_type": "single_entity",
+      "answer_categories": ["organization"],
+      "correct_entity_ids": ["organization:eac"],
+      "map": null,
+      "explanation": "A Somália foi admitida pela cúpula de chefes de Estado em 24 de novembro de 2023, assinou o Tratado de Adesão em 15 de dezembro e depositou a ratificação em 4 de março de 2024. O país buscava a adesão desde 2012. A entrada anterior havia sido a da RD Congo, em abril de 2022.",
+      "context": "Com a Somália, a Comunidade da África Oriental passou a se estender do litoral atlântico congolês ao Chifre da África, no Oceano Índico. A Somália também é membro da IGAD, o bloco do Chifre da África sediado em Djibuti.",
+      "hints": [
+        "Sua sede fica em Arusha, na Tanzânia.",
+        "A RD Congo havia sido admitida nesse bloco em 2022."
+      ],
+      "primary_concept_id": "organization:eac",
+      "secondary_concept_ids": ["concept:integracao-regional", "organization:igad"],
+      "difficulty": 2,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["organization:eac", "organization:igad", "country:SOM", "country:KEN", "country:TZA", "country:UGA", "country:RWA", "country:BDI", "country:SSD", "country:COD"],
+      "sources": [
+        {
+          "title": "Somalia finally joins EAC as the bloc's 8th Partner State",
+          "organization": "Comunidade da África Oriental (EAC)",
+          "url": "https://www.eac.int/press-releases/3049-somalia-finally-joins-eac-as-the-bloc-s-8th-partner-state",
+          "published": "2024-03-04",
+          "accessed": "2026-12-01",
+          "supports": "Depósito da ratificação em 04/03/2024 em Arusha; admissão em 24/11/2023; assinatura em 15/12/2023; lista dos oito Estados-membros"
+        },
+        {
+          "title": "Somalia officially joins East Africa trade bloc",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2023/11/24/somalia-officially-joins-east-africa-trade-bloc",
+          "published": "2023-11-24",
+          "accessed": "2026-12-01",
+          "supports": "Admissão como oitavo membro; candidatura desde 2012; RD Congo admitida em abril de 2022; sede em Arusha"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Datas e membros conferidos no comunicado oficial da EAC e na Al Jazeera. A pergunta é datada (março de 2024) e não depende da composição futura do bloco."
+    },
+    {
+      "id": "q-hist-0301",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Ordene cronologicamente, da mais antiga para a mais recente, a independência destes Estados do nordeste da África: Djibuti, Eritreia, Somália, Sudão e Sudão do Sul.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:SDN", "country:SOM", "country:DJI", "country:ERI", "country:SSD"],
+      "map": null,
+      "explanation": "O Sudão deixou o condomínio anglo-egípcio em 1º de janeiro de 1956. A Somália tornou-se independente em 1º de julho de 1960, reunindo territórios que haviam sido britânicos e italianos, e Djibuti deixou de ser francês em 27 de junho de 1977. A Eritreia, anexada pela Etiópia em 1962, tornou-se independente em 24 de maio de 1993, e o Sudão do Sul separou-se do Sudão em 9 de julho de 2011.",
+      "context": "Essas datas explicam disputas atuais: a independência da Eritreia deixou a Etiópia sem litoral, e a do Sudão do Sul separou os campos de petróleo do porto de exportação. A Somalilândia, que se declara independente, não é reconhecida pelo Brasil, e o GeoTraverse a conta como parte da Somália.",
+      "hints": [
+        "Dois deles se separaram de um vizinho que continua existindo.",
+        "O mais antigo deixou um condomínio administrado por britânicos e egípcios."
+      ],
+      "primary_concept_id": "concept:descolonizacao-da-africa",
+      "secondary_concept_ids": ["concept:secessao", "concept:paises-sem-litoral"],
+      "difficulty": 3,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["country:SDN", "country:SOM", "country:DJI", "country:ERI", "country:SSD", "country:ETH", "country:EGY", "country:GBR", "country:ITA", "country:FRA"],
+      "sources": [
+        {
+          "title": "List of sovereign states by date of formation",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_sovereign_states_by_date_of_formation",
+          "accessed": "2026-12-01",
+          "supports": "Djibuti (27/06/1977, da França), Eritreia (24/05/1993, da Etiópia), Somália (01/07/1960, de Reino Unido e Itália), Sudão do Sul (09/07/2011, do Sudão)"
+        },
+        {
+          "title": "Sudan",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sudan",
+          "accessed": "2026-12-01",
+          "supports": "Independência em 01/01/1956, saindo do condomínio anglo-egípcio; secessão do Sul em 09/07/2011"
+        },
+        {
+          "title": "Ethiopia, Eritrea break ties: Does the conflict risk becoming regional war?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/10/2/ethiopia-eritrea-break-ties-does-the-conflict-risk-becoming-regional-war",
+          "published": "2026-10-02",
+          "accessed": "2026-12-01",
+          "supports": "Anexação da Eritreia pela Etiópia em 1962 e independência em 1993"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Datas conferidas nas listas da Wikipedia e confirmadas para a Eritreia pela Al Jazeera. A Wikipedia registra 27/04/1993 como data da declaração eritreia e 24/05/1993 como independência formal; a ordem não muda. A Britannica e o World Factbook não puderam ser usados (bloqueio de acesso e descontinuação, respectivamente)."
+    },
+    {
+      "id": "q-hist-0302",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Na guerra do Tigré (novembro de 2020 a novembro de 2022), forças de qual país vizinho lutaram ao lado do exército federal etíope contra a Frente de Libertação do Povo Tigré (TPLF), mas ficaram de fora do acordo de paz que encerrou o conflito?",
+      "answer_type": "single_entity",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:ERI"],
+      "map": null,
+      "explanation": "As tropas eritreias são acusadas de alguns dos piores abusos da guerra, e sua retirada foi um dos pontos do acordo de implementação assinado em Nairóbi em 12 de novembro de 2022, dez dias depois do Acordo de Pretória. A aliança fora possível porque Abiy Ahmed, ao assumir em 2018, normalizou as relações com a Eritreia após a guerra de fronteira iniciada em 1998. Excluída do acordo de paz, Asmara voltou a se afastar de Adis Abeba.",
+      "context": "Em outubro de 2026, a Etiópia fechou sua embaixada em Asmara, a Eritreia rompeu relações, e Adis Abeba acusou o vizinho, em carta ao Conselho de Segurança, de invadir o norte do Tigré, o que Asmara nega. A Eritreia acusa a Etiópia de cobiçar seu porto de Assab para recuperar o acesso ao Mar Vermelho.",
+      "hints": [
+        "Tornou-se independente da Etiópia em 1993.",
+        "Os dois países travaram uma guerra de fronteira a partir de 1998."
+      ],
+      "primary_concept_id": "country:ERI",
+      "secondary_concept_ids": ["conflict:guerra-do-tigre", "treaty:acordo-de-pretoria", "concept:acesso-ao-mar"],
+      "difficulty": 2,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["country:ERI", "country:ETH", "conflict:guerra-do-tigre", "treaty:acordo-de-pretoria", "sea:red-sea"],
+      "sources": [
+        {
+          "title": "Ethiopia: Government, Tigrayan forces agree to end two-year war",
+          "organization": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2022/11/2/ethiopias-warring-sides-agree-cessation-of-hostilities-au",
+          "published": "2022-11-02",
+          "accessed": "2026-12-01",
+          "supports": "Forças eritreias lutaram ao lado do exército federal e são acusadas de graves abusos; a Eritreia não participou das negociações; guerra iniciada em novembro de 2020"
+        },
+        {
+          "title": "Ethiopia’s Tigray Conflict Peace Deal Showcased the African Union’s Peace Diplomacy, but Several Sticking Points Remain",
+          "organization": "Wilson Center",
+          "url": "https://www.wilsoncenter.org/blog-post/ethiopias-tigray-conflict-peace-deal-african-union",
+          "accessed": "2026-12-01",
+          "supports": "Acordo de implementação de Nairóbi (12/11/2022) com retirada das forças eritreias"
+        },
+        {
+          "title": "Ethiopia and Eritrea accuse one another of launching war",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/10/9/ethiopia-and-eritrea-accuse-one-another-of-launching-war",
+          "published": "2026-10-09",
+          "accessed": "2026-12-01",
+          "supports": "Eritreia lutou ao lado da Etiópia em 2020–2022 e foi excluída do acordo de paz; carta etíope ao Conselho de Segurança; negativa eritreia; acusação sobre Assab; ruptura diplomática"
+        },
+        {
+          "title": "Ethiopia, Eritrea break ties: Does the conflict risk becoming regional war?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/10/2/ethiopia-eritrea-break-ties-does-the-conflict-risk-becoming-regional-war",
+          "published": "2026-10-02",
+          "accessed": "2026-12-01",
+          "supports": "Fechamento da embaixada etíope em Asmara e rompimento eritreu em 01/10/2026; normalização sob Abiy em 2018; guerra de fronteira de 1998–2000"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Papel eritreu na guerra conferido na Al Jazeera (2022) e no Wilson Center; crise de 2026 conferida em duas reportagens da Al Jazeera de outubro de 2026. As acusações mútuas de 2026 são apresentadas como alegações, com a negativa de cada lado."
+    },
+    {
+      "id": "q-hist-0303",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Qual acordo, assinado em 2 de novembro de 2022 sob mediação da União Africana — conduzida por Olusegun Obasanjo, Uhuru Kenyatta e Phumzile Mlambo-Ngcuka —, estabeleceu a cessação permanente das hostilidades entre o governo da Etiópia e a TPLF?",
+      "answer_type": "single_entity",
+      "answer_categories": ["treaty"],
+      "correct_entity_ids": ["treaty:acordo-de-pretoria"],
+      "map": null,
+      "explanation": "As negociações na África do Sul encerraram quase dois anos de guerra, iniciada em novembro de 2020, quando forças tigrínias atacaram uma base do exército federal e o governo respondeu com uma contraofensiva. Em 12 de novembro, um acordo de implementação assinado em Nairóbi detalhou o desarmamento da TPLF, a retirada das forças eritreias e das forças especiais amharas e o acesso humanitário. Ficaram pendentes temas sensíveis, como o Tigré Ocidental, reivindicado por amharas e tigrínios.",
+      "context": "O acordo foi uma vitória da diplomacia da União Africana, mas a Eritreia, aliada do governo na guerra, não o assinou. Em 2026, a TPLF voltou a combater o governo federal dentro de uma aliança rebelde, e a Etiópia acusou a Eritreia de invadir o norte do Tigré, o que Asmara nega.",
+      "hints": [
+        "Foi assinado num país do sul da África, longe do Chifre.",
+        "Leva o nome de uma das capitais da África do Sul."
+      ],
+      "primary_concept_id": "treaty:acordo-de-pretoria",
+      "secondary_concept_ids": ["conflict:guerra-do-tigre", "organization:african-union"],
+      "difficulty": 3,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["treaty:acordo-de-pretoria", "country:ETH", "country:ERI", "country:ZAF", "country:KEN", "country:NGA", "organization:african-union", "conflict:guerra-do-tigre"],
+      "sources": [
+        {
+          "title": "Ethiopia’s Tigray Conflict Peace Deal Showcased the African Union’s Peace Diplomacy, but Several Sticking Points Remain",
+          "organization": "Wilson Center",
+          "url": "https://www.wilsoncenter.org/blog-post/ethiopias-tigray-conflict-peace-deal-african-union",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em Pretória em 02/11/2022; mediadores da UA; origem da guerra; acordo de Nairóbi de 12/11/2022; Tigré Ocidental"
+        },
+        {
+          "title": "Ethiopia: Government, Tigrayan forces agree to end two-year war",
+          "organization": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2022/11/2/ethiopias-warring-sides-agree-cessation-of-hostilities-au",
+          "published": "2022-11-02",
+          "accessed": "2026-12-01",
+          "supports": "Cessação permanente das hostilidades; mediação de Obasanjo pela UA; Eritreia fora das negociações"
+        },
+        {
+          "title": "Ethiopia and Eritrea accuse one another of launching war",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/10/9/ethiopia-and-eritrea-accuse-one-another-of-launching-war",
+          "published": "2026-10-09",
+          "accessed": "2026-12-01",
+          "supports": "TPLF em aliança rebelde contra o governo desde setembro de 2026; acusação etíope e negativa eritreia (contexto)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Data, local, partes e mediadores conferidos no Wilson Center e na Al Jazeera (2022); desdobramentos de 2026 conferidos na Al Jazeera (09/10/2026). Distratores do mesmo tipo já existem no catálogo (Acordo de Argel de 2000, Acordo Abrangente de Paz de 2005, Acordos de Arusha, Acordo de Washington de 2025)."
+    },
+    {
+      "id": "q-hist-0304",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Pelos Acordos de Madri, de novembro de 1975, a Espanha transferiu a administração do Saara Ocidental a quais dois países, sem participação da Frente Polisário nem consulta à população saaraui?",
+      "answer_type": "entity_set",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:MAR", "country:MRT"],
+      "map": null,
+      "explanation": "Assinados em 14 de novembro de 1975 por Espanha, Marrocos e Mauritânia, os acordos dividiram o território: Marrocos ficou com os dois terços do norte, e a Mauritânia, com o terço sul. Em agosto de 1979, a Mauritânia renunciou às suas pretensões, e Marrocos passou a administrar sozinho o território; hoje controla cerca de 80% dele, e a Polisário, o restante. A ONU nunca reconheceu a soberania marroquina e continua a classificar o Saara Ocidental como território não autônomo.",
+      "context": "A Polisário proclamou a República Árabe Saaraui Democrática (RASD) em 1976 e combateu Marrocos até o cessar-fogo de 1991. O GeoTraverse trata o Saara Ocidental como território especial e transitável, sem atribuí-lo a Marrocos nem à RASD.",
+      "hints": [
+        "Um deles fica ao norte do território; o outro, ao sul e a leste.",
+        "Um dos dois renunciou à sua parte em 1979."
+      ],
+      "primary_concept_id": "treaty:acordos-de-madri",
+      "secondary_concept_ids": ["conflict:conflito-do-saara-ocidental", "concept:descolonizacao-da-africa"],
+      "difficulty": 3,
+      "region_ids": ["region:africa", "region:europa"],
+      "entity_ids": ["country:MAR", "country:MRT", "country:ESP", "country:ESH", "country:DZA", "treaty:acordos-de-madri", "conflict:conflito-do-saara-ocidental"],
+      "sources": [
+        {
+          "title": "Madrid Accords",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Madrid_Accords",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em 14/11/1975 por Espanha, Marrocos e Mauritânia; transferência da administração sem a Polisário; partilha 2/3–1/3 (estudo da Biblioteca do Congresso dos EUA); renúncia mauritana em 1979; território não autônomo para a ONU"
+        },
+        {
+          "title": "Algeria suspends cooperation with Spain over Western Sahara",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2022/6/8/algeria-suspends-spain-co-operation-over-w-sahara-dispute",
+          "published": "2022-06-08",
+          "accessed": "2026-12-01",
+          "supports": "Retirada espanhola em 1975; Marrocos controla cerca de 80% do território e a Polisário cerca de 20%"
+        },
+        {
+          "title": "Why is Morocco celebrating the defeat of a UN resolution on Western Sahara?",
+          "organization": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/11/1/why-is-morocco-celebrating-the-defeat-of-a-un-resolution-on-western-sahara",
+          "published": "2026-11-01",
+          "accessed": "2026-12-01",
+          "supports": "Proclamação da RASD em 1976 e cessar-fogo de 1991 (contexto)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Termos do acordo conferidos na Wikipedia (que cita estudo da Biblioteca do Congresso dos EUA); divisão atual de controle conferida na Al Jazeera (2022); RASD e cessar-fogo conferidos na Al Jazeera (2026). A Britannica e a página da MINURSO bloquearam o acesso automatizado."
+    },
+    {
+      "id": "q-hist-0305",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Ordene cronologicamente, do mais antigo ao mais recente, o primeiro golpe militar bem-sucedido ocorrido a partir de 2020 em cada um destes países: Burkina Faso, Gabão, Guiné, Mali e Níger.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:MLI", "country:GIN", "country:BFA", "country:NER", "country:GAB"],
+      "map": null,
+      "explanation": "A onda começou no Mali, em 18 de agosto de 2020, com a derrubada de Ibrahim Boubacar Keïta, seguida de um “golpe dentro do golpe” em maio de 2021. Vieram a Guiné, em setembro de 2021 (Mamady Doumbouya derrubou Alpha Condé), Burkina Faso, em 24 de janeiro de 2022 (Paul-Henri Damiba, deposto por Ibrahim Traoré em setembro), e o Níger, em 26 de julho de 2023 (Abdourahamane Tchiani derrubou Mohamed Bazoum). Por fim, em 30 de agosto de 2023, Brice Oligui Nguema derrubou Ali Bongo, no Gabão, horas depois do anúncio de sua reeleição.",
+      "context": "Mali, Burkina Faso e Níger romperam com a França, aproximaram-se da Rússia e formaram em 2023 a Aliança dos Estados do Sahel. Depois do golpe no Níger, a CEDEAO suspendeu o país, fechou fronteiras e chegou a preparar uma intervenção militar, que não ocorreu.",
+      "hints": [
+        "O primeiro ocorreu em 2020; os dois últimos, com cerca de um mês de diferença, em 2023.",
+        "O único dos cinco que não fica na África Ocidental foi o último."
+      ],
+      "primary_concept_id": "concept:golpes-de-estado-na-africa",
+      "secondary_concept_ids": ["geopolitical_region:sahel", "organization:aes", "organization:ecowas"],
+      "difficulty": 3,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["country:MLI", "country:GIN", "country:BFA", "country:NER", "country:GAB", "organization:ecowas", "organization:aes", "geopolitical_region:sahel"],
+      "sources": [
+        {
+          "title": "West Africa’s ‘coup belt’: Did Mali’s 2020 army takeover change the region?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2024/8/27/west-africas-coup-belt-did-malis-2020-army-takeover-change-the-region",
+          "published": "2024-08-27",
+          "accessed": "2026-12-01",
+          "supports": "Datas e protagonistas dos golpes em Mali (18/08/2020 e maio de 2021), Guiné, Burkina Faso (24/01/2022 e 30/09/2022), Níger (26/07/2023) e Gabão (30/08/2023); reação da CEDEAO; Rússia e França"
+        },
+        {
+          "title": "Africa: Seven coups in three years",
+          "organization": "Voice of America (VOA)",
+          "url": "https://www.voaafrica.com/a/africa-seven-coups-in-three-years/7247090.html",
+          "published": "2023-08-30",
+          "accessed": "2026-12-01",
+          "supports": "Golpes em Mali (agosto de 2020), Guiné (setembro de 2021), Burkina Faso (janeiro de 2022), Níger (26/07/2023) e Gabão (agosto de 2023)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Sequência conferida na Al Jazeera e na VOA, que concordam nos meses. O dia do golpe na Guiné não é citado porque a leitura automática da Al Jazeera trouxe um dia divergente; o mês (setembro de 2021) é consistente nas duas fontes e basta para a ordem."
+    },
+    {
+      "id": "q-hist-0306",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Qual cidade, capital da província do Kivu do Norte, foi ocupada pelo M23 por cerca de dez dias em novembro de 2012 — quando o Conselho de Segurança exigiu a retirada do grupo — e voltou a ser tomada por ele em janeiro de 2025?",
+      "answer_type": "single_entity",
+      "answer_categories": ["city"],
+      "correct_entity_ids": ["city:goma"],
+      "map": null,
+      "explanation": "O M23 surgiu em 2012 de soldados que desertaram do exército congolês e diz defender a minoria tutsi. Em novembro de 2012, tomou Goma; a Resolução 2076, aprovada por unanimidade em 20 de novembro, exigiu sua saída, e os rebeldes deixaram a cidade em 1º de dezembro. Em 2013, o exército congolês, apoiado por uma força da ONU, empurrou o grupo para as colinas junto à fronteira ruandesa. Em janeiro de 2025, o M23 voltou a tomar Goma e, em fevereiro, também Bukavu, capital do Kivu do Sul.",
+      "context": "A cidade fica entre um vulcão e o Lago Kivu, colada à fronteira com Ruanda, o que a torna difícil de retomar. A ONU e Kinshasa acusam Ruanda de apoiar o M23; Kigali nega e aponta a presença das FDLR, milícia ligada ao genocídio de 1994.",
+      "hints": [
+        "Fica na margem norte do Lago Kivu.",
+        "É vizinha da cidade ruandesa de Gisenyi (Rubavu)."
+      ],
+      "primary_concept_id": "city:goma",
+      "secondary_concept_ids": ["conflict:crise-do-m23", "lake:kivu"],
+      "difficulty": 2,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["city:goma", "city:bukavu", "country:COD", "country:RWA", "lake:kivu", "conflict:crise-do-m23"],
+      "sources": [
+        {
+          "title": "DR Congo rebels hand back control of Goma",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2012/12/2/dr-congo-rebels-hand-back-control-of-goma",
+          "published": "2012-12-02",
+          "accessed": "2026-12-01",
+          "supports": "Tomada de Goma em novembro de 2012 e devolução da cidade em 1º/12/2012"
+        },
+        {
+          "title": "United Nations Security Council Resolution 2076",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_2076",
+          "accessed": "2026-12-01",
+          "supports": "Resolução aprovada por unanimidade em 20/11/2012, exigindo a retirada do M23 de Goma"
+        },
+        {
+          "title": "Rwanda-DRC tension: Have rebels taken control of Congolese city? What next?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/1/27/rwanda-drc-tension-have-rebels-taken-control-of-congolese-city-what-next",
+          "published": "2025-01-27",
+          "accessed": "2026-12-01",
+          "supports": "Retomada em janeiro de 2025; Goma como capital do Kivu do Norte, entre um vulcão e o lago, junto à fronteira; origem do M23 em 2012; expulsão em 2013; acusações e negativa de Ruanda; FDLR"
+        },
+        {
+          "title": "DR Congo-Rwanda peace deal ‘a significant step towards de-escalation’: Guterres",
+          "organization": "UN News",
+          "url": "https://news.un.org/en/story/2025/06/1165071",
+          "published": "2025-06-27",
+          "accessed": "2026-12-01",
+          "supports": "Captura de Goma e Bukavu na ofensiva de 2025"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Ocupação de 2012 conferida na Al Jazeera e no verbete da Resolução 2076; ofensiva de 2025 conferida na Al Jazeera e na UN News. As fontes divergem em um dia sobre a entrada em Goma em 2012 (19 ou 20 de novembro), por isso o texto diz 'novembro de 2012' e 'cerca de dez dias'. As páginas da ONU (press.un.org, monusco.unmissions.org) bloquearam o acesso automatizado."
+    },
+    {
+      "id": "q-hist-0307",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Após o genocídio de 1994 em Ruanda, mais de um milhão de refugiados hutus — entre eles ex-soldados do exército ruandês e milicianos interahamwe — cruzaram a fronteira ocidental do país para campos que as milícias passaram a controlar. Em que país atual ficavam esses campos?",
+      "answer_type": "single_entity",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:COD"],
+      "map": null,
+      "explanation": "Em poucos dias de julho de 1994, mais de 800 mil ruandeses chegaram a Goma, no então Zaire, e cerca de 300 mil seguiram para Bukavu; os campos de Goma chegaram a abrigar pelo menos 850 mil pessoas, inclusive 30 a 40 mil ex-soldados. Milicianos e ex-militares usaram a ajuda humanitária para controlar os campos, o que levou organizações como Médicos Sem Fronteiras a se retirar. Em 1996, Ruanda e Uganda apoiaram a rebelião de Laurent-Désiré Kabila, que desmontou os campos e, em maio de 1997, derrubou Mobutu; o país passou a se chamar República Democrática do Congo.",
+      "context": "As FDLR, fundadas por hutus ligados ao genocídio, continuam no leste congolês e são o principal argumento de Ruanda no conflito com Kinshasa; o acordo de Washington de 2025 prevê sua neutralização.",
+      "hints": [
+        "É o maior país da África Subsaariana em área.",
+        "Os campos ficavam nas províncias do Kivu, às margens de um lago de fronteira."
+      ],
+      "primary_concept_id": "concept:crise-dos-grandes-lagos",
+      "secondary_concept_ids": ["event:genocidio-de-ruanda", "conflict:crise-do-m23", "concept:refugiados"],
+      "difficulty": 2,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["country:COD", "country:RWA", "country:UGA", "lake:kivu", "city:goma", "city:bukavu", "event:genocidio-de-ruanda", "conflict:crise-do-m23"],
+      "sources": [
+        {
+          "title": "Great Lakes refugee crisis",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Great_Lakes_refugee_crisis",
+          "accessed": "2026-12-01",
+          "supports": "Mais de 800 mil refugiados em Goma em julho de 1994 e cerca de 300 mil para Bukavu; 850 mil nos campos de Goma; 30–40 mil ex-soldados; controle dos campos por milícias; saída de MSF; ataque aos campos em 1996"
+        },
+        {
+          "title": "First Congo War",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/First_Congo_War",
+          "accessed": "2026-12-01",
+          "supports": "Apoio de Ruanda e Uganda à AFDL de Kabila; desmonte dos campos; fuga de Mobutu em 16/05/1997; Zaire renomeado República Democrática do Congo"
+        },
+        {
+          "title": "DR Congo, Rwanda sign peace deal in ‘turning point’ after years of conflict",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/6/27/dr-congo-and-rwanda-sign-peace-deal-in-turning-point-after-years-of-war",
+          "published": "2025-06-27",
+          "accessed": "2026-12-01",
+          "supports": "FDLR fundadas por hutus ligados ao genocídio de 1994; acordo de 2025 prevê sua neutralização (contexto)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Números e cronologia conferidos nos verbetes da Wikipedia sobre a crise de refugiados e a Primeira Guerra do Congo; contexto atual conferido na Al Jazeera. Os documentos do ACNUR e de MSF sobre 1994 não puderam ser lidos (bloqueio de acesso e PDF sem texto); os números variam entre fontes, por isso o enunciado usa 'mais de um milhão' (total no Zaire). O país atual é aceito também pelo nome antigo Zaire, que já é alias de country:COD."
+    },
+    {
+      "id": "q-phys-0301",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "O Lago Chade perdeu cerca de 90% de sua superfície desde a década de 1960, e sua bacia virou foco da insurgência do Boko Haram. Selecione todos os países que têm margens no lago.",
+      "answer_type": "entity_set",
+      "answer_categories": ["country"],
+      "correct_entity_ids": ["country:TCD", "country:CMR", "country:NER", "country:NGA"],
+      "map": null,
+      "explanation": "O lago é dividido entre Chade, Camarões, Níger e Nigéria. Segundo a FAO, sua superfície caiu de cerca de 25 mil km² em 1963 para menos de 1.500 km² em 2001, por variabilidade e mudança do clima, pressão populacional, uso excessivo da água e redução da vazão dos rios Chari e Logone, que o alimentam. A escassez de água e terra contribui para migrações e conflitos na bacia.",
+      "context": "Os quatro países ribeirinhos formaram a Força-Tarefa Conjunta Multinacional contra o Boko Haram e outros grupos jihadistas, mas o Níger anunciou sua saída em março de 2025, dizendo que se concentraria na proteção de suas instalações de petróleo. A relação entre Níger e Nigéria piorou desde o golpe de 2023 em Niamey.",
+      "hints": [
+        "Um deles é o país mais populoso da África.",
+        "O país que dá nome ao lago é um deles, mas não o único."
+      ],
+      "primary_concept_id": "lake:chad",
+      "secondary_concept_ids": ["concept:mudanca-climatica", "organization:mnjtf"],
+      "difficulty": 2,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["lake:chad", "country:TCD", "country:CMR", "country:NER", "country:NGA", "river:chari", "river:logone", "organization:mnjtf"],
+      "sources": [
+        {
+          "title": "Lake Chad facing humanitarian disaster",
+          "organization": "Organização das Nações Unidas para a Alimentação e a Agricultura (FAO)",
+          "url": "https://www.fao.org/newsroom/detail/Lake-Chad-facing-humanitarian-disaster/en",
+          "published": "2009-10-15",
+          "accessed": "2026-12-01",
+          "supports": "Redução de ~90% (25 mil km² em 1963 para menos de 1.500 km² em 2001); países ribeirinhos; causas; rios Chari e Logone; migração e conflitos"
+        },
+        {
+          "title": "Niger withdraws from Lake Chad military force fighting terrorist groups",
+          "organization": "Arab News Pakistan / AFP",
+          "url": "https://www.arabnews.pk/node/2595390/world",
+          "published": "2025-03-30",
+          "accessed": "2026-12-01",
+          "supports": "Os quatro países que margeiam o lago; saída do Níger da força em março de 2025 e justificativa; tensões desde o golpe de 2023"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Países e números conferidos no comunicado da FAO e na matéria da AFP. A geometria do Natural Earth (lake:chad) é a do lago em escala 1:10m; a lista de ribeirinhos segue a FAO. Dica 1 é dado demográfico consolidado."
+    },
+    {
+      "id": "q-phys-0302",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Ordene a sequência hidrográfica: comece pelo rio represado pela Grande Barragem do Renascimento Etíope (GERD), siga pelo rio formado na confluência em Cartum e termine no mar onde ele deságua.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": ["river", "sea", "ocean"],
+      "correct_entity_ids": ["river:blue-nile", "river:nile", "sea:mediterranean-sea"],
+      "map": null,
+      "explanation": "A GERD fica no Nilo Azul, na região etíope de Benishangul-Gumuz, a cerca de 14 km da fronteira com o Sudão. O Nilo Azul, que nasce nas terras altas da Etiópia junto ao Lago Tana, encontra o Nilo Branco em Cartum, onde se forma o Nilo propriamente dito, que atravessa o norte do Sudão e o Egito até o Mar Mediterrâneo. O Nilo Azul fornece cerca de 85% da vazão do Nilo na estação chuvosa e perto de 59% no ano todo.",
+      "context": "Por isso o enchimento e a operação do reservatório da GERD preocupam o Egito e o Sudão, que dependem do Nilo e não têm acordo vinculante com a Etiópia sobre as vazões.",
+      "hints": [
+        "O primeiro rio nasce nas terras altas da Etiópia.",
+        "O segundo atravessa o Egito de sul a norte."
+      ],
+      "primary_concept_id": "river:blue-nile",
+      "secondary_concept_ids": ["river:nile", "concept:disputa-do-nilo"],
+      "difficulty": 2,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["river:blue-nile", "river:nile", "river:white-nile", "sea:mediterranean-sea", "lake:tana", "country:ETH", "country:SDN", "country:EGY", "city:cartum"],
+      "sources": [
+        {
+          "title": "Blue Nile",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Blue_Nile",
+          "accessed": "2026-12-01",
+          "supports": "Nascente na região do Lago Tana; confluência com o Nilo Branco em Cartum; o Nilo segue pelo Egito até o Mediterrâneo; GERD no Nilo Azul"
+        },
+        {
+          "title": "The GERD Dispute: Lessons for Water Governance and the Future of the Nile Basin",
+          "organization": "Foreign Policy Research Institute (FPRI)",
+          "url": "https://www.fpri.org/article/2025/10/the-gerd-dispute-lessons-for-water-governance-and-the-future-of-the-nile-basin/",
+          "published": "2025-10",
+          "accessed": "2026-12-01",
+          "supports": "Confluência em Cartum; GERD em Benishangul-Gumuz; participação do Nilo Azul (85% sazonal, ~59% anual); ausência de acordo vinculante"
+        },
+        {
+          "title": "Ethiopia inaugurates GERD dam amid downstream tensions with Egypt, Sudan",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/9/9/ethiopia-inaugurates-gerd-dam-amid-downstream-tensions-with-egypt-sudan",
+          "published": "2025-09-09",
+          "accessed": "2026-12-01",
+          "supports": "GERD no Nilo Azul, a cerca de 14 km da fronteira sudanesa"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Sequência conferida na Wikipedia e no FPRI; localização da barragem conferida na Al Jazeera. Geometrias do Natural Earth conferidas: river:nile começa em ~15,6°N (Cartum), onde terminam river:blue-nile e river:white-nile."
+    },
+    {
+      "id": "q-phys-0303",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Qual rio, que forma a maior parte da fronteira entre Moçambique e a Tanzânia, foi atravessado em outubro de 2020 por insurgentes de Cabo Delgado que atacaram a aldeia tanzaniana de Kitaya?",
+      "answer_type": "single_entity",
+      "answer_categories": ["river"],
+      "correct_entity_ids": ["river:ruvuma"],
+      "map": null,
+      "explanation": "O Rovuma (ou Ruvuma) corre por quase 1.000 km, de um planalto a leste do Lago Niassa até o Oceano Índico, separando Cabo Delgado, em Moçambique, da região de Mtwara, na Tanzânia. Em 14 de outubro de 2020, insurgentes cruzaram o rio, atacaram Kitaya, enfrentaram forças tanzanianas e voltaram na mesma noite. A fronteira, porosa e habitada dos dois lados, é um dos desafios da contrainsurgência; desde 2010, a Ponte da Unidade, em Negomano, liga os dois países.",
+      "context": "A insurgência em Cabo Delgado, iniciada em 2017 e ligada ao Estado Islâmico, ameaça os projetos de gás natural do norte de Moçambique; a TotalEnergies só anunciou a retomada de seu projeto de GNL em novembro de 2025.",
+      "hints": [
+        "Deságua no Oceano Índico, no extremo norte do litoral moçambicano.",
+        "Dá nome ao projeto de gás natural liquefeito da ExxonMobil em Cabo Delgado."
+      ],
+      "primary_concept_id": "river:ruvuma",
+      "secondary_concept_ids": ["conflict:insurgencia-em-cabo-delgado", "concept:fronteiras-fluviais"],
+      "difficulty": 3,
+      "region_ids": ["region:africa"],
+      "entity_ids": ["river:ruvuma", "country:MOZ", "country:TZA", "ocean:indian-ocean", "lake:malawi", "conflict:insurgencia-em-cabo-delgado"],
+      "sources": [
+        {
+          "title": "Ruvuma River",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ruvuma_River",
+          "accessed": "2026-12-01",
+          "supports": "Forma a maior parte da fronteira Tanzânia–Moçambique; ~998 km; nasce a leste do Lago Niassa; deságua no Índico; Ponte da Unidade (2010)"
+        },
+        {
+          "title": "Cabo Ligado Weekly: 12–18 October 2020",
+          "organization": "ACLED",
+          "url": "https://acleddata.com/update/cabo-ligado-weekly-12-18-october-2020",
+          "accessed": "2026-12-01",
+          "supports": "Insurgentes cruzaram o Rovuma e atacaram Kitaya (Mtwara) em 14/10/2020; fronteira habitada dos dois lados"
+        },
+        {
+          "title": "TotalEnergies lifts force majeure on Mozambique LNG",
+          "organization": "Journal of Petroleum Technology (SPE)",
+          "url": "https://jpt.spe.org/totalenergies-lifts-force-majeure-on-mozambique-lng",
+          "published": "2025-11-06",
+          "accessed": "2026-12-01",
+          "supports": "Projeto Rovuma LNG da ExxonMobil em Cabo Delgado (dica 2); fim da força maior da TotalEnergies (contexto)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Dados do rio conferidos na Wikipedia; ataque de Kitaya conferido no boletim Cabo Ligado (ACLED); dica 2 e contexto conferidos no JPT. Geometria do Natural Earth (river:ruvuma) vai de ~35,2°E a 40,4°E, entre 11,7°S e 10,5°S, compatível com a fronteira."
+    }
+  ]
+}

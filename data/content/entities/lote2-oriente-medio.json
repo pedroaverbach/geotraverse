@@ -1,0 +1,1264 @@
+{
+  "entities": [
+    {
+      "id": "corridor:corredor-de-filadelfia",
+      "type": "corridor",
+      "name": "Corredor de Filadélfia",
+      "aliases": [
+        "Philadelphi Corridor",
+        "Philadelphi Route",
+        "Rota Filadélfia"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "1979",
+      "description": "Faixa de cerca de 14 km ao longo de toda a fronteira entre a Faixa de Gaza e o Egito, do Mediterrâneo à passagem de Kerem Shalom, que inclui a passagem de Rafah.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          34.26,
+          31.28
+        ],
+        "precision": "ponto representativo (faixa linear ao longo da fronteira Gaza–Egito)"
+      },
+      "sources": [
+        {
+          "title": "Israel seizes control of strategic Gaza land border, claims area is awash in smuggling tunnels",
+          "organization": "PBS NewsHour (Associated Press)",
+          "url": "https://www.pbs.org/newshour/world/israel-seizes-control-of-strategic-gaza-land-border-claims-area-is-awash-in-smuggling-tunnels",
+          "published": "2024-05-30",
+          "accessed": "2026-12-01",
+          "supports": "Corredor de cerca de 14 km de extensão e uns 100 m de largura em partes; inclui a passagem de Rafah; controle operacional israelense anunciado em maio de 2024"
+        },
+        {
+          "title": "What are the Philadelphi and Netzarim corridors and why do they matter?",
+          "organization": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/explainers/what-are-philadelphi-netzarim-corridors-why-do-they-matter",
+          "accessed": "2026-12-01",
+          "supports": "Zona-tampão desmilitarizada do Mediterrâneo a Kerem Shalom, criada pelo tratado Egito–Israel de 1979; retirada israelense em 2005 e retorno em maio de 2024"
+        }
+      ]
+    },
+    {
+      "id": "corridor:corredor-de-netzarim",
+      "type": "corridor",
+      "name": "Corredor de Netzarim",
+      "aliases": [
+        "Netzarim Corridor"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "2023",
+      "description": "Faixa militar aberta por Israel durante a guerra em Gaza, da fronteira israelense ao Mediterrâneo, que separava o norte do restante da Faixa de Gaza.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          34.4,
+          31.46
+        ],
+        "precision": "ponto representativo (faixa linear leste–oeste ao sul da Cidade de Gaza)"
+      },
+      "sources": [
+        {
+          "title": "Israeli forces withdraw from Gaza’s Netzarim Corridor",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/2/9/israeli-forces-withdraw-from-gazas-netzarim-corridor",
+          "published": "2025-02-09",
+          "accessed": "2026-12-01",
+          "supports": "Faixa de cerca de 6 km criada por Israel no início da guerra, da fronteira ao Mediterrâneo, separando o norte de Gaza; retirada israelense concluída em 9/2/2025"
+        },
+        {
+          "title": "What are the Philadelphi and Netzarim corridors and why do they matter?",
+          "organization": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/explainers/what-are-philadelphi-netzarim-corridors-why-do-they-matter",
+          "accessed": "2026-12-01",
+          "supports": "Corredor que divide o norte e o sul de Gaza, da fronteira com Israel na altura da Cidade de Gaza até o Mediterrâneo"
+        }
+      ]
+    },
+    {
+      "id": "island:kharg",
+      "type": "island",
+      "name": "Ilha de Kharg",
+      "aliases": [
+        "Kharg",
+        "Kharg Island",
+        "Khark",
+        "Jazireh-ye Khark"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "description": "Pequena ilha iraniana no norte do Golfo Pérsico, a cerca de 30 km do continente, onde fica o principal terminal de exportação de petróleo do Irã.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          50.32,
+          29.24
+        ],
+        "precision": "ponto aproximado (ilha de ~20 km²)"
+      },
+      "sources": [
+        {
+          "title": "What is Kharg Island and why is it important?",
+          "organization": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/0314/1563430-kharg-island",
+          "published": "2026-03-14",
+          "accessed": "2026-12-01",
+          "supports": "Cerca de 20 km², a uns 30 km da costa iraniana e 500 km a noroeste de Ormuz; terminal com cerca de 90% das exportações de petróleo do Irã"
+        },
+        {
+          "title": "What to know about Kharg Island, a key hub in the Iran war",
+          "organization": "CBS News",
+          "url": "https://www.cbsnews.com/amp/news/kharg-island-iran-war-what-to-know/",
+          "accessed": "2026-12-01",
+          "supports": "Ilha no Golfo Pérsico, principal terminal de exportação de petróleo do Irã (85–95% das exportações de cru)"
+        }
+      ]
+    },
+    {
+      "id": "city:alepo",
+      "type": "city",
+      "name": "Alepo",
+      "aliases": [
+        "Aleppo",
+        "Halab",
+        "Ḥalab"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "description": "Grande cidade do norte da Síria, primeira grande cidade tomada na ofensiva rebelde de novembro–dezembro de 2024.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          37.16,
+          36.2
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "How it happened: Two seismic weeks that toppled Syria’s government",
+          "organization": "VOA (Associated Press)",
+          "url": "https://www.voanews.com/a/how-it-happened-two-seismic-weeks-that-toppled-syria-s-government/7891849.html",
+          "published": "2024-12-08",
+          "accessed": "2026-12-01",
+          "supports": "Rebeldes entram em Alepo em 29/11/2024 e a controlam em 30/11"
+        },
+        {
+          "title": "Syria: Country Focus (2025) — 1.2.1 Fall of the Assad government",
+          "organization": "Agência da União Europeia para o Asilo (EUAA)",
+          "url": "https://euaa.europa.eu/coi/syria/2025/country-focus/12-political-developments/121-fall-assad-government",
+          "accessed": "2026-12-01",
+          "supports": "Alepo tomada até 1/12/2024, primeira na sequência Alepo–Hama–Homs–Damasco"
+        }
+      ]
+    },
+    {
+      "id": "city:hama",
+      "type": "city",
+      "name": "Hama",
+      "aliases": [
+        "Hamah",
+        "Ḥamā"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "description": "Cidade do centro-oeste da Síria, tomada pelos rebeldes em 5 de dezembro de 2024.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          36.75,
+          35.13
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "How it happened: Two seismic weeks that toppled Syria’s government",
+          "organization": "VOA (Associated Press)",
+          "url": "https://www.voanews.com/a/how-it-happened-two-seismic-weeks-that-toppled-syria-s-government/7891849.html",
+          "published": "2024-12-08",
+          "accessed": "2026-12-01",
+          "supports": "Rebeldes capturam Hama em 5/12/2024"
+        },
+        {
+          "title": "Syria: Country Focus (2025) — 1.2.1 Fall of the Assad government",
+          "organization": "Agência da União Europeia para o Asilo (EUAA)",
+          "url": "https://euaa.europa.eu/coi/syria/2025/country-focus/12-political-developments/121-fall-assad-government",
+          "accessed": "2026-12-01",
+          "supports": "Hama tomada em 5/12/2024"
+        }
+      ]
+    },
+    {
+      "id": "city:homs",
+      "type": "city",
+      "name": "Homs",
+      "aliases": [
+        "Hims",
+        "Ḥimṣ"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "description": "Cidade do oeste da Síria, no eixo entre Hama e Damasco, abandonada pelas forças do governo em 7 de dezembro de 2024.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          36.72,
+          34.73
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "How it happened: Two seismic weeks that toppled Syria’s government",
+          "organization": "VOA (Associated Press)",
+          "url": "https://www.voanews.com/a/how-it-happened-two-seismic-weeks-that-toppled-syria-s-government/7891849.html",
+          "published": "2024-12-08",
+          "accessed": "2026-12-01",
+          "supports": "Homs cai em 7/12/2024"
+        },
+        {
+          "title": "Syria: Country Focus (2025) — 1.2.1 Fall of the Assad government",
+          "organization": "Agência da União Europeia para o Asilo (EUAA)",
+          "url": "https://euaa.europa.eu/coi/syria/2025/country-focus/12-political-developments/121-fall-assad-government",
+          "accessed": "2026-12-01",
+          "supports": "Homs tomada em 7/12/2024"
+        }
+      ]
+    },
+    {
+      "id": "city:damasco",
+      "type": "city",
+      "name": "Damasco",
+      "aliases": [
+        "Damascus",
+        "Dimashq"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "description": "Capital da Síria, tomada pelos rebeldes em 8 de dezembro de 2024, quando Bashar al-Assad fugiu do país.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          36.29,
+          33.51
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "How it happened: Two seismic weeks that toppled Syria’s government",
+          "organization": "VOA (Associated Press)",
+          "url": "https://www.voanews.com/a/how-it-happened-two-seismic-weeks-that-toppled-syria-s-government/7891849.html",
+          "published": "2024-12-08",
+          "accessed": "2026-12-01",
+          "supports": "Rebeldes entram na capital em 7–8/12/2024; Assad deposto foge em 8/12"
+        },
+        {
+          "title": "Syria: Country Focus (2025) — 1.2.1 Fall of the Assad government",
+          "organization": "Agência da União Europeia para o Asilo (EUAA)",
+          "url": "https://euaa.europa.eu/coi/syria/2025/country-focus/12-political-developments/121-fall-assad-government",
+          "accessed": "2026-12-01",
+          "supports": "Rebeldes declaram vitória em Damasco em 8/12/2024"
+        }
+      ]
+    },
+    {
+      "id": "city:daraa",
+      "type": "city",
+      "name": "Deraa",
+      "aliases": [
+        "Daraa",
+        "Dar'a",
+        "Darʿā",
+        "Dara"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "description": "Cidade do sul da Síria onde a prisão de adolescentes por pichações antigoverno desencadeou, em março de 2011, os protestos que levaram à guerra civil.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          36.1,
+          32.62
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "Timeline: How the Arab Spring unfolded",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2021/1/14/arab-spring-ten-years-on",
+          "published": "2021-01-14",
+          "accessed": "2026-12-01",
+          "supports": "Protestos de 15/3/2011 após a prisão de adolescentes em Deraa por pichações"
+        },
+        {
+          "title": "Syria: Country Focus (2025) — 1.2.1 Fall of the Assad government",
+          "organization": "Agência da União Europeia para o Asilo (EUAA)",
+          "url": "https://euaa.europa.eu/coi/syria/2025/country-focus/12-political-developments/121-fall-assad-government",
+          "accessed": "2026-12-01",
+          "supports": "Facções do sul entraram primeiro em Damasco em dezembro de 2024 e recuaram para Dar'a quando o HTS chegou"
+        }
+      ]
+    },
+    {
+      "id": "city:kirkuk",
+      "type": "city",
+      "name": "Kirkuk",
+      "aliases": [
+        "Kerkuk",
+        "Karkuk"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "description": "Cidade multiétnica do norte do Iraque, centro de uma das duas principais regiões petrolíferas do país e de território disputado entre Bagdá e o Governo Regional do Curdistão.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          44.39,
+          35.47
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "Baghdad: Iraqi forces in full control of Kirkuk",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2017/10/16/baghdad-iraqi-forces-in-full-control-of-kirkuk",
+          "published": "2017-10-16",
+          "accessed": "2026-12-01",
+          "supports": "Cidade multiétnica disputada; província entre as duas principais regiões petrolíferas do Iraque; retomada por Bagdá em 16/10/2017"
+        },
+        {
+          "title": "Iraqi Kurds overwhelmingly back split from Baghdad",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2017/9/27/iraqi-kurds-overwhelmingly-back-split-from-baghdad",
+          "published": "2017-09-27",
+          "accessed": "2026-12-01",
+          "supports": "Kirkuk incluída na votação do referendo de 2017 como área disputada"
+        }
+      ]
+    },
+    {
+      "id": "city:mossul",
+      "type": "city",
+      "name": "Mossul",
+      "aliases": [
+        "Mosul",
+        "Mawsil",
+        "Al-Mawsil"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "description": "Grande cidade do norte do Iraque, tomada pelo Estado Islâmico em junho de 2014 e retomada pelas forças iraquianas em julho de 2017.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          43.13,
+          36.34
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "June 2014 – July 2017: Mosul occupied by Daesh",
+          "organization": "Ministério da Cultura da França (exposição Mossoul Museum)",
+          "url": "https://archeologie.culture.gouv.fr/mossoul-museum/en/june-2014-july-2017-mosul-occupied-daesh",
+          "accessed": "2026-12-01",
+          "supports": "Captura pelo Daesh em junho de 2014; proclamação do califa na Grande Mesquita al-Nuri; libertação anunciada em 9/7/2017"
+        },
+        {
+          "title": "Iraq Reclaims Historic Mosul Mosque, Saying ISIS ‘Caliphate’ Has Fallen",
+          "organization": "NPR (via KLCC)",
+          "url": "https://www.klcc.org/2017-06-29/iraq-reclaims-historic-mosul-mosque-saying-isis-caliphate-has-fallen",
+          "published": "2017-06-29",
+          "accessed": "2026-12-01",
+          "supports": "Mesquita al-Nuri, em Mossul, onde Baghdadi declarou o califado em 2014"
+        }
+      ]
+    },
+    {
+      "id": "city:sirte",
+      "type": "city",
+      "name": "Sirte",
+      "aliases": [
+        "Sirt",
+        "Surt"
+      ],
+      "region_ids": [
+        "region:africa",
+        "region:oriente-medio"
+      ],
+      "description": "Cidade costeira do centro da Líbia, no Golfo de Sidra, terra natal de Muammar Gaddafi e ponto de equilíbrio entre o oeste e o leste do país.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          16.59,
+          31.21
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "Egypt’s Sisi says Sirte, Jufra are ‘red line’ in Libya",
+          "organization": "The Defense Post",
+          "url": "https://thedefensepost.com/2020/06/21/egypt-sisi-libya-turkey-sirte/amp/",
+          "published": "2020-06-21",
+          "accessed": "2026-12-01",
+          "supports": "Cidade natal de Gaddafi, a cerca de 450 km (280 milhas) a leste de Trípoli; última grande cidade antes da divisa tradicional entre o oeste e o leste"
+        },
+        {
+          "title": "Libya’s ancient borders",
+          "organization": "London Review of Books (blog)",
+          "url": "https://www.lrb.co.uk/blog/2014/march/libya-s-ancient-borders",
+          "published": "2014-03",
+          "accessed": "2026-12-01",
+          "supports": "Surt (Sirte) no Golfo de Sidra, fronteira histórica entre Tripolitânia e Cirenaica"
+        }
+      ]
+    },
+    {
+      "id": "city:tripoli-libia",
+      "type": "city",
+      "name": "Trípoli (Líbia)",
+      "aliases": [
+        "Trípoli",
+        "Tripoli",
+        "Tarabulus",
+        "Ṭarābulus al-Gharb"
+      ],
+      "region_ids": [
+        "region:africa",
+        "region:oriente-medio"
+      ],
+      "description": "Capital da Líbia, sede do governo reconhecido internacionalmente desde a divisão do país em 2014.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          13.19,
+          32.89
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "Rival Libya factions sign deal to hold national elections within two years",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/8/30/rival-libya-factions-sign-deal-to-hold-national-elections-within-two-years",
+          "published": "2026-08-30",
+          "accessed": "2026-12-01",
+          "supports": "Governo de Unidade Nacional, reconhecido internacionalmente, sediado em Trípoli; país dividido desde 2014"
+        },
+        {
+          "title": "Egypt’s Sisi says Sirte, Jufra are ‘red line’ in Libya",
+          "organization": "The Defense Post",
+          "url": "https://thedefensepost.com/2020/06/21/egypt-sisi-libya-turkey-sirte/amp/",
+          "published": "2020-06-21",
+          "accessed": "2026-12-01",
+          "supports": "Governo de Acordo Nacional, reconhecido pela ONU, em Trípoli (2020)"
+        }
+      ]
+    },
+    {
+      "id": "city:benghazi",
+      "type": "city",
+      "name": "Benghazi",
+      "aliases": [
+        "Bengasi",
+        "Banghazi"
+      ],
+      "region_ids": [
+        "region:africa",
+        "region:oriente-medio"
+      ],
+      "description": "Cidade portuária do leste da Líbia (Cirenaica), no extremo leste do Golfo de Sidra, onde eclodiram os protestos de 2011.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          20.07,
+          32.12
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "Timeline: How the Arab Spring unfolded",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2021/1/14/arab-spring-ten-years-on",
+          "published": "2021-01-14",
+          "accessed": "2026-12-01",
+          "supports": "Protestos eclodiram em Benghazi no início do levante líbio de 2011"
+        },
+        {
+          "title": "Sidra, Gulf of",
+          "organization": "The Columbia Encyclopedia (via Encyclopedia.com)",
+          "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/sidra-gulf",
+          "accessed": "2026-12-01",
+          "supports": "Golfo de Sidra situado entre Misrata e Benghazi"
+        }
+      ]
+    },
+    {
+      "id": "city:sharm-el-sheikh",
+      "type": "city",
+      "name": "Sharm el-Sheikh",
+      "aliases": [
+        "Sharm al-Sheikh",
+        "Sharm ash-Shaykh"
+      ],
+      "region_ids": [
+        "region:oriente-medio",
+        "region:africa"
+      ],
+      "description": "Balneário egípcio no extremo sul da Península do Sinai, sede da cúpula de 13 de outubro de 2025 sobre o cessar-fogo em Gaza.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          34.33,
+          27.92
+        ],
+        "precision": "ponto aproximado (cidade)"
+      },
+      "sources": [
+        {
+          "title": "Joint Egypt-Qatar-Turkiye-US statement on Gaza: The full text",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/10/13/joint-egypt-qatar-turkiye-us-statement-on-gaza-the-full-text",
+          "published": "2025-10-13",
+          "accessed": "2026-12-01",
+          "supports": "Cúpula internacional em Sharm el-Sheikh, Egito, em 13/10/2025"
+        },
+        {
+          "title": "Explainer: Why does Saudi Arabia want Red Sea islands of Tiran and Sanafir?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2022/7/16/explainer-why-does-saudi-arabia-want-red-sea-islands-of-tiran-and-sanafir",
+          "published": "2022-07-16",
+          "accessed": "2026-12-01",
+          "supports": "Sharm el-Sheikh como balneário egípcio próximo das ilhas de Tiran e Sanafir"
+        }
+      ]
+    },
+    {
+      "id": "event:ataque-do-hamas-7-de-outubro-2023",
+      "type": "event",
+      "name": "Ataque de 7 de outubro de 2023",
+      "aliases": [
+        "7 de outubro",
+        "October 7 attack",
+        "Ataque do Hamas a Israel (2023)"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "2023",
+      "description": "Ataque de combatentes liderados pelo Hamas a comunidades do sul de Israel, com mais de 1.200 mortos e 251 reféns levados para Gaza, que desencadeou a guerra em Gaza.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          34.45,
+          31.35
+        ],
+        "precision": "ponto representativo (entorno da Faixa de Gaza)"
+      },
+      "sources": [
+        {
+          "title": "Israeli-Palestinian Conflict — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict",
+          "accessed": "2026-12-01",
+          "supports": "Em 7/10/2023, combatentes liderados pelo Hamas mataram mais de 1.200 pessoas e fizeram 251 reféns; Israel declarou guerra no dia seguinte"
+        }
+      ]
+    },
+    {
+      "id": "event:queda-de-assad-2024",
+      "type": "event",
+      "name": "Queda de Bashar al-Assad (2024)",
+      "aliases": [
+        "Queda do regime Assad",
+        "Fall of Assad",
+        "Queda de Assad"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "2024",
+      "description": "Colapso do governo sírio após a ofensiva liderada pelo HTS iniciada em 27 de novembro de 2024; Assad fugiu para Moscou em 8 de dezembro de 2024.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          36.29,
+          33.51
+        ],
+        "precision": "ponto representativo (Damasco)"
+      },
+      "sources": [
+        {
+          "title": "How it happened: Two seismic weeks that toppled Syria’s government",
+          "organization": "VOA (Associated Press)",
+          "url": "https://www.voanews.com/a/how-it-happened-two-seismic-weeks-that-toppled-syria-s-government/7891849.html",
+          "published": "2024-12-08",
+          "accessed": "2026-12-01",
+          "supports": "Ofensiva de 27/11 a 8/12/2024; Assad deposto foge e recebe asilo em Moscou"
+        },
+        {
+          "title": "Syria: Country Focus (2025) — 1.2.1 Fall of the Assad government",
+          "organization": "Agência da União Europeia para o Asilo (EUAA)",
+          "url": "https://euaa.europa.eu/coi/syria/2025/country-focus/12-political-developments/121-fall-assad-government",
+          "accessed": "2026-12-01",
+          "supports": "Ofensiva liderada pelo HTS de Ahmad al-Sharaa; Assad deixa a Síria em 8/12/2024"
+        }
+      ]
+    },
+    {
+      "id": "event:reimposicao-sancoes-onu-ira-2025",
+      "type": "event",
+      "name": "Reimposição das sanções da ONU ao Irã (snapback, 2025)",
+      "aliases": [
+        "Snapback",
+        "Mecanismo de snapback",
+        "UN sanctions snapback on Iran"
+      ],
+      "region_ids": [
+        "region:oriente-medio",
+        "region:mundo"
+      ],
+      "valid_from": "2025",
+      "description": "Restabelecimento, em 28 de setembro de 2025, das sanções da ONU ao Irã suspensas pelo JCPOA, depois que França, Alemanha e Reino Unido acionaram o mecanismo previsto na Resolução 2231.",
+      "sources": [
+        {
+          "title": "E3 joint statement on Iran: Initiation of the snapback process",
+          "organization": "Governo do Reino Unido (FCDO)",
+          "url": "https://www.gov.uk/government/news/e3-joint-statement-on-iran-initiation-of-the-snapback-process",
+          "published": "2025-08-28",
+          "accessed": "2026-12-01",
+          "supports": "Notificação do E3 ao Conselho de Segurança em 28/8/2025, com base no parágrafo 11 da Resolução 2231"
+        },
+        {
+          "title": "Iran to Suspend IAEA Deal After UN Sanctions Return",
+          "organization": "Arms Control Association",
+          "url": "https://www.armscontrol.org/act/2025-10/news/iran-suspend-iaea-deal-after-un-sanctions-return",
+          "published": "2025-10",
+          "accessed": "2026-12-01",
+          "supports": "Sanções em vigor desde 28/9/2025, 30 dias após o pedido do E3"
+        }
+      ]
+    },
+    {
+      "id": "event:primavera-arabe",
+      "type": "event",
+      "name": "Primavera Árabe (2010–2012)",
+      "aliases": [
+        "Arab Spring",
+        "Levantes árabes de 2011",
+        "Primavera árabe"
+      ],
+      "region_ids": [
+        "region:oriente-medio",
+        "region:africa"
+      ],
+      "valid_from": "2010",
+      "valid_to": "2012",
+      "description": "Onda de protestos iniciada na Tunísia em dezembro de 2010 que derrubou os governantes de Tunísia, Egito, Líbia e Iêmen e levou a Síria à guerra civil.",
+      "sources": [
+        {
+          "title": "Timeline: How the Arab Spring unfolded",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2021/1/14/arab-spring-ten-years-on",
+          "published": "2021-01-14",
+          "accessed": "2026-12-01",
+          "supports": "Cronologia de 17/12/2010 (Bouazizi) a 27/2/2012 (saída de Saleh), incluindo o início dos protestos na Síria em 15/3/2011"
+        },
+        {
+          "title": "What is the Arab Spring, and how did it start?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2020/12/17/what-is-the-arab-spring-and-how-did-it-start",
+          "published": "2020-12-17",
+          "accessed": "2026-12-01",
+          "supports": "Origem na autoimolação de Mohamed Bouazizi na Tunísia; Ben Ali, primeiro líder árabe derrubado por protestos"
+        }
+      ]
+    },
+    {
+      "id": "event:referendo-curdistao-2017",
+      "type": "event",
+      "name": "Referendo de independência do Curdistão iraquiano (2017)",
+      "aliases": [
+        "Kurdistan independence referendum",
+        "Referendo curdo de 2017"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "2017",
+      "description": "Votação de 25 de setembro de 2017, rejeitada por Bagdá, nas três províncias da Região do Curdistão e em áreas disputadas como Kirkuk; a comissão eleitoral curda anunciou 92,73% de votos pelo “sim”.",
+      "sources": [
+        {
+          "title": "Iraqi Kurds overwhelmingly back split from Baghdad",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2017/9/27/iraqi-kurds-overwhelmingly-back-split-from-baghdad",
+          "published": "2017-09-27",
+          "accessed": "2026-12-01",
+          "supports": "Resultado (92,73% sim, comparecimento de 72,61%), áreas de votação e rejeição de Bagdá"
+        }
+      ]
+    },
+    {
+      "id": "conflict:guerra-de-gaza",
+      "type": "conflict",
+      "name": "Guerra em Gaza (desde 2023)",
+      "aliases": [
+        "Guerra Israel–Hamas",
+        "Israel–Hamas war",
+        "Gaza war",
+        "Guerra de Gaza"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "2023",
+      "description": "Guerra iniciada após o ataque de 7 de outubro de 2023, com ofensiva israelense na Faixa de Gaza; cessar-fogo de outubro de 2025 com violações recorrentes.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          34.39,
+          31.42
+        ],
+        "precision": "ponto representativo (Faixa de Gaza)"
+      },
+      "sources": [
+        {
+          "title": "Israeli-Palestinian Conflict — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict",
+          "accessed": "2026-12-01",
+          "supports": "Declaração de guerra em 8/10/2023, ofensivas em Gaza, cessar-fogo de outubro de 2025 e situação até 1/12/2026"
+        }
+      ]
+    },
+    {
+      "id": "conflict:guerra-israel-ira-2025",
+      "type": "conflict",
+      "name": "Guerra Israel–Irã de 2025 (Guerra dos 12 Dias)",
+      "aliases": [
+        "Guerra dos 12 Dias",
+        "Twelve-Day War",
+        "12-Day War",
+        "Guerra Irã–Israel de junho de 2025"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "2025",
+      "valid_to": "2025",
+      "description": "Guerra iniciada por ataques israelenses ao Irã em 13 de junho de 2025, com bombardeio americano a Fordow, Natanz e Isfahan em 22 de junho e cessar-fogo em 24 de junho.",
+      "sources": [
+        {
+          "title": "US, Israel bomb Iran: A timeline of talks and threats leading up to attacks",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/2/28/us-israel-bomb-iran-a-timeline-of-talks-and-threats-leading-up-to-attacks",
+          "published": "2026-02-28",
+          "accessed": "2026-12-01",
+          "supports": "Ataques israelenses em 13/6/2025; ataques dos EUA a Natanz, Fordow e Isfahan em 22/6; cessar-fogo em 24/6 após 12 dias"
+        },
+        {
+          "title": "The ’12-Day War’ ended with an attack on Qatar. Why didn’t it escalate?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/6/25/the-12-day-war-ended-with-an-attack-on-qatar-why-didnt-it-escalate",
+          "published": "2025-06-25",
+          "accessed": "2026-12-01",
+          "supports": "Retaliação iraniana contra a base de Al Udeid (Catar) e anúncio do cessar-fogo"
+        }
+      ]
+    },
+    {
+      "id": "conflict:guerra-eua-israel-ira-2026",
+      "type": "conflict",
+      "name": "Guerra de EUA e Israel contra o Irã (2026)",
+      "aliases": [
+        "Guerra do Irã de 2026",
+        "2026 Iran war",
+        "US-Israel war on Iran"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "2026",
+      "description": "Guerra iniciada em 28 de fevereiro de 2026 por ataques de EUA e Israel que mataram o líder supremo Ali Khamenei; envolveu o fechamento do Estreito de Ormuz, uma frente no Líbano e mediação do Paquistão.",
+      "sources": [
+        {
+          "title": "Iran’s War With Israel and the United States — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran",
+          "accessed": "2026-12-01",
+          "supports": "Início em 28/2/2026, morte de Khamenei e sucessão por Mojtaba Khamenei, fechamento de Ormuz, bloqueio naval dos EUA, cessar-fogo de abril e acordo de junho"
+        },
+        {
+          "title": "Timeline: How the US-Israel war with Iran unfolded over 108 days",
+          "organization": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/us-israel-iran-war/timeline-how-the-us-israel-war-with-iran-unfolded-over-108-days/3967739",
+          "accessed": "2026-12-01",
+          "supports": "Cronologia de 28/2 a 15/6/2026"
+        }
+      ]
+    },
+    {
+      "id": "conflict:guerra-civil-siria",
+      "type": "conflict",
+      "name": "Guerra Civil Síria (2011–2024)",
+      "aliases": [
+        "Syrian civil war",
+        "Guerra da Síria"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "2011",
+      "valid_to": "2024",
+      "description": "Conflito iniciado com a repressão aos protestos de março de 2011 e encerrado, como guerra contra o regime, com a queda de Bashar al-Assad em dezembro de 2024.",
+      "sources": [
+        {
+          "title": "Timeline: How the Arab Spring unfolded",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2021/1/14/arab-spring-ten-years-on",
+          "published": "2021-01-14",
+          "accessed": "2026-12-01",
+          "supports": "Início dos protestos na Síria em 15/3/2011"
+        },
+        {
+          "title": "Syria: Country Focus (2025) — 1.2.1 Fall of the Assad government",
+          "organization": "Agência da União Europeia para o Asilo (EUAA)",
+          "url": "https://euaa.europa.eu/coi/syria/2025/country-focus/12-political-developments/121-fall-assad-government",
+          "accessed": "2026-12-01",
+          "supports": "Queda do governo Assad em 8/12/2024"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-pequim-2023",
+      "type": "treaty",
+      "name": "Acordo de Pequim entre Arábia Saudita e Irã (2023)",
+      "aliases": [
+        "Declaração tripartite China–Arábia Saudita–Irã",
+        "Beijing agreement",
+        "Saudi-Iran deal",
+        "Reaproximação saudita-iraniana"
+      ],
+      "region_ids": [
+        "region:oriente-medio",
+        "region:asia"
+      ],
+      "valid_from": "2023",
+      "description": "Declaração conjunta de China, Arábia Saudita e Irã, de 10 de março de 2023, pela qual sauditas e iranianos retomaram relações diplomáticas rompidas em 2016.",
+      "sources": [
+        {
+          "title": "Joint Trilateral Statement by the People’s Republic of China, the Kingdom of Saudi Arabia, and the Islamic Republic of Iran",
+          "organization": "Ministério das Relações Exteriores da China",
+          "url": "https://www.mfa.gov.cn/eng/wjb/zzjg_663340/xybfs_663590/xwlb_663592/202303/t20230311_11039241.html",
+          "published": "2023-03-10",
+          "accessed": "2026-12-01",
+          "supports": "Texto da declaração de 10/3/2023; reabertura de embaixadas em até dois meses"
+        },
+        {
+          "title": "In full: Saudi Arabia, Iran and China’s statement on resumption of ties",
+          "organization": "The National",
+          "url": "https://thenationalnews.com/gulf-news/2023/03/10/in-full-saudi-arabia-iran-and-chinas-statement-on-resumption-of-ties",
+          "published": "2023-03-10",
+          "accessed": "2026-12-01",
+          "supports": "Negociações em Pequim de 6 a 10/3/2023; agradecimento a Iraque e Omã pelas rodadas de 2021–2022"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordos-de-abraao",
+      "type": "treaty",
+      "name": "Acordos de Abraão (2020)",
+      "aliases": [
+        "Abraham Accords",
+        "Acordos de Abraham"
+      ],
+      "region_ids": [
+        "region:oriente-medio",
+        "region:africa"
+      ],
+      "valid_from": "2020",
+      "description": "Acordos de normalização com Israel mediados pelos EUA a partir de 2020, firmados por Emirados Árabes Unidos, Bahrein, Marrocos e Sudão; o Cazaquistão anunciou adesão em 2025.",
+      "sources": [
+        {
+          "title": "Sudan says it signs pact on normalizing ties with Israel",
+          "organization": "PBS NewsHour (Associated Press)",
+          "url": "https://www.pbs.org/newshour/world/sudan-says-it-signs-pact-on-normalizing-ties-with-israel",
+          "published": "2021-01-06",
+          "accessed": "2026-12-01",
+          "supports": "Sudão assina em 6/1/2021; Emirados e Bahrein (2020) e Marrocos já haviam estabelecido laços com Israel"
+        },
+        {
+          "title": "Kazakhstan, which already recognises Israel, to join ‘Abraham Accords’",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/11/6/kazakhstan-which-already-recognises-israel-to-join-abraham-accords",
+          "published": "2025-11-06",
+          "accessed": "2026-12-01",
+          "supports": "Adesão anunciada pelo Cazaquistão em 6/11/2025; relações com Israel desde 1992"
+        }
+      ]
+    },
+    {
+      "id": "treaty:jcpoa",
+      "type": "treaty",
+      "name": "Plano de Ação Conjunto Global (JCPOA, 2015)",
+      "aliases": [
+        "JCPOA",
+        "Acordo nuclear com o Irã",
+        "Joint Comprehensive Plan of Action",
+        "Acordo nuclear de 2015"
+      ],
+      "region_ids": [
+        "region:oriente-medio",
+        "region:mundo"
+      ],
+      "valid_from": "2015",
+      "description": "Acordo de 2015 sobre o programa nuclear iraniano, endossado pela Resolução 2231 do Conselho de Segurança, que suspendeu sanções da ONU em troca de limites nucleares.",
+      "sources": [
+        {
+          "title": "Iran to Suspend IAEA Deal After UN Sanctions Return",
+          "organization": "Arms Control Association",
+          "url": "https://www.armscontrol.org/act/2025-10/news/iran-suspend-iaea-deal-after-un-sanctions-return",
+          "published": "2025-10",
+          "accessed": "2026-12-01",
+          "supports": "Resolução 2231 endossou o JCPOA, suspendeu restrições anteriores e contém o mecanismo de snapback"
+        },
+        {
+          "title": "E3 joint statement on Iran: Initiation of the snapback process",
+          "organization": "Governo do Reino Unido (FCDO)",
+          "url": "https://www.gov.uk/government/news/e3-joint-statement-on-iran-initiation-of-the-snapback-process",
+          "published": "2025-08-28",
+          "accessed": "2026-12-01",
+          "supports": "Compromissos do Irã sob o JCPoA e Resolução 2231 (2015)"
+        }
+      ]
+    },
+    {
+      "id": "treaty:cessar-fogo-israel-libano-2024",
+      "type": "treaty",
+      "name": "Acordo de cessação de hostilidades Israel–Líbano (2024)",
+      "aliases": [
+        "Cessar-fogo Israel–Hezbollah de 2024",
+        "Israel–Lebanon ceasefire",
+        "Cessar-fogo de 27 de novembro de 2024"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "2024",
+      "description": "Acordo anunciado por EUA e França, em vigor desde 27 de novembro de 2024, que reservou às forças oficiais libanesas a presença armada ao sul do rio Litani e previu a retirada israelense em até 60 dias.",
+      "sources": [
+        {
+          "title": "Full text: The Israel-Hezbollah ceasefire deal",
+          "organization": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/full-text-the-israel-hezbollah-ceasefire-deal/",
+          "published": "2024-11-27",
+          "accessed": "2026-12-01",
+          "supports": "Texto do acordo: início em 27/11/2024, Área ao Sul do Litani, retirada em até 60 dias, mecanismo presidido pelos EUA"
+        },
+        {
+          "title": "Revealed: Full text of the Israel-Hezbollah ceasefire agreement",
+          "organization": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2024/11/27/revealed-full-text-of-the-israel-hezbollah-ceasefire-agreement",
+          "published": "2024-11-27",
+          "accessed": "2026-12-01",
+          "supports": "Mesmos termos, parágrafos 3, 5, 8, 9, 11 e 12"
+        }
+      ]
+    },
+    {
+      "id": "organization:hts",
+      "type": "organization",
+      "name": "Hayat Tahrir al-Sham (HTS)",
+      "aliases": [
+        "HTS",
+        "Organização para a Libertação do Levante",
+        "Hay'at Tahrir al-Sham"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "description": "Grupo armado islamista do noroeste da Síria, liderado por Ahmad al-Sharaa, que encabeçou a ofensiva que derrubou Bashar al-Assad em dezembro de 2024.",
+      "sources": [
+        {
+          "title": "How it happened: Two seismic weeks that toppled Syria’s government",
+          "organization": "VOA (Associated Press)",
+          "url": "https://www.voanews.com/a/how-it-happened-two-seismic-weeks-that-toppled-syria-s-government/7891849.html",
+          "published": "2024-12-08",
+          "accessed": "2026-12-01",
+          "supports": "Rebeldes liderados pelo HTS lançam ofensiva em 27/11/2024"
+        },
+        {
+          "title": "Syria: Country Focus (2025) — 1.2.1 Fall of the Assad government",
+          "organization": "Agência da União Europeia para o Asilo (EUAA)",
+          "url": "https://euaa.europa.eu/coi/syria/2025/country-focus/12-political-developments/121-fall-assad-government",
+          "accessed": "2026-12-01",
+          "supports": "HTS sob a liderança de Ahmad al-Sharaa"
+        }
+      ]
+    },
+    {
+      "id": "event:bombardeio-dos-eua-a-fordow-natanz-isfahan-2025",
+      "type": "event",
+      "name": "Bombardeio dos EUA a Fordow, Natanz e Isfahan (2025)",
+      "aliases": [
+        "Ataque americano às instalações nucleares iranianas",
+        "US strikes on Iranian nuclear sites"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "2025",
+      "description": "Ataque dos EUA, em 22 de junho de 2025, a três instalações nucleares iranianas durante a guerra Israel–Irã.",
+      "sources": [
+        {
+          "title": "US, Israel bomb Iran: A timeline of talks and threats leading up to attacks",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/2/28/us-israel-bomb-iran-a-timeline-of-talks-and-threats-leading-up-to-attacks",
+          "published": "2026-02-28",
+          "accessed": "2026-12-01",
+          "supports": "Ataques dos EUA a Natanz, Fordow e Isfahan em 22/6/2025"
+        }
+      ]
+    },
+    {
+      "id": "event:ataque-iraniano-a-base-de-al-udeid-2025",
+      "type": "event",
+      "name": "Ataque iraniano à base de Al Udeid (2025)",
+      "aliases": [
+        "Ataque a Al Udeid",
+        "Al Udeid attack"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "2025",
+      "description": "Disparo de mísseis iranianos, em 23 de junho de 2025, contra a base aérea americana de Al Udeid, no Catar.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          51.32,
+          25.12
+        ],
+        "precision": "ponto aproximado (base aérea)"
+      },
+      "sources": [
+        {
+          "title": "The ’12-Day War’ ended with an attack on Qatar. Why didn’t it escalate?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/6/25/the-12-day-war-ended-with-an-attack-on-qatar-why-didnt-it-escalate",
+          "published": "2025-06-25",
+          "accessed": "2026-12-01",
+          "supports": "Ataque iraniano a Al Udeid, no Catar, maior base aérea dos EUA no Oriente Médio"
+        }
+      ]
+    },
+    {
+      "id": "event:cupula-de-sharm-el-sheikh-2025",
+      "type": "event",
+      "name": "Cúpula de Sharm el-Sheikh sobre Gaza (2025)",
+      "aliases": [
+        "Cúpula da Paz de Sharm el-Sheikh",
+        "Sharm el-Sheikh summit"
+      ],
+      "region_ids": [
+        "region:oriente-medio",
+        "region:africa"
+      ],
+      "valid_from": "2025",
+      "description": "Cúpula de 13 de outubro de 2025 em que EUA, Egito, Catar e Turquia assinaram declaração conjunta em apoio ao cessar-fogo em Gaza.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          34.33,
+          27.92
+        ],
+        "precision": "ponto aproximado (Sharm el-Sheikh)"
+      },
+      "sources": [
+        {
+          "title": "Joint Egypt-Qatar-Turkiye-US statement on Gaza: The full text",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/10/13/joint-egypt-qatar-turkiye-us-statement-on-gaza-the-full-text",
+          "published": "2025-10-13",
+          "accessed": "2026-12-01",
+          "supports": "Cúpula de 13/10/2025 em Sharm el-Sheikh e signatários"
+        }
+      ]
+    },
+    {
+      "id": "event:retomada-de-kirkuk-2017",
+      "type": "event",
+      "name": "Retomada de Kirkuk pelo governo iraquiano (2017)",
+      "aliases": [
+        "Batalha de Kirkuk (2017)",
+        "Battle of Kirkuk"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "2017",
+      "description": "Ofensiva de forças federais iraquianas que retomou Kirkuk e seus campos de petróleo dos peshmerga curdos em 16–17 de outubro de 2017.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          44.39,
+          35.47
+        ],
+        "precision": "ponto aproximado (Kirkuk)"
+      },
+      "sources": [
+        {
+          "title": "Baghdad: Iraqi forces in full control of Kirkuk",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2017/10/16/baghdad-iraqi-forces-in-full-control-of-kirkuk",
+          "published": "2017-10-16",
+          "accessed": "2026-12-01",
+          "supports": "Controle total de Kirkuk anunciado em 16/10/2017"
+        }
+      ]
+    },
+    {
+      "id": "event:proclamacao-do-califado-em-mossul-2014",
+      "type": "event",
+      "name": "Proclamação do “califado” do Estado Islâmico em Mossul (2014)",
+      "aliases": [
+        "Proclamação do califado",
+        "Declaração do califado do EI"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "2014",
+      "description": "Apresentação de Abu Bakr al-Baghdadi como califa na Grande Mesquita al-Nuri, em Mossul, em 2014.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          43.13,
+          36.34
+        ],
+        "precision": "ponto aproximado (Mossul)"
+      },
+      "sources": [
+        {
+          "title": "June 2014 – July 2017: Mosul occupied by Daesh",
+          "organization": "Ministério da Cultura da França (exposição Mossoul Museum)",
+          "url": "https://archeologie.culture.gouv.fr/mossoul-museum/en/june-2014-july-2017-mosul-occupied-daesh",
+          "accessed": "2026-12-01",
+          "supports": "Proclamação do califa na Grande Mesquita al-Nuri em junho de 2014"
+        }
+      ]
+    },
+    {
+      "id": "event:fechamento-do-estreito-de-ormuz-2026",
+      "type": "event",
+      "name": "Fechamento do Estreito de Ormuz pelo Irã (2026)",
+      "aliases": [
+        "Bloqueio de Ormuz",
+        "Strait of Hormuz closure"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "2026",
+      "description": "Fechamento efetivo do Estreito de Ormuz à navegação internacional declarado pelo Irã no início da guerra de 2026, que provocou um choque energético global.",
+      "sources": [
+        {
+          "title": "Timeline: How the US-Israel war with Iran unfolded over 108 days",
+          "organization": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/us-israel-iran-war/timeline-how-the-us-israel-war-with-iran-unfolded-over-108-days/3967739",
+          "accessed": "2026-12-01",
+          "supports": "Irã declara Ormuz fechado entre 28/2 e 2/3/2026"
+        },
+        {
+          "title": "Iran’s War With Israel and the United States — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran",
+          "accessed": "2026-12-01",
+          "supports": "Fechamento efetivo do estreito e choque energético global"
+        }
+      ]
+    },
+    {
+      "id": "event:ataques-dos-eua-a-ilha-de-kharg-2026",
+      "type": "event",
+      "name": "Ataques dos EUA à Ilha de Kharg (2026)",
+      "aliases": [
+        "Bombardeio de Kharg",
+        "Kharg Island strikes"
+      ],
+      "region_ids": [
+        "region:oriente-medio"
+      ],
+      "valid_from": "2026",
+      "description": "Bombardeio americano de alvos militares na Ilha de Kharg, principal terminal petrolífero do Irã, a partir de 13 de março de 2026.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          50.32,
+          29.24
+        ],
+        "precision": "ponto aproximado (Kharg)"
+      },
+      "sources": [
+        {
+          "title": "What is Kharg Island and why is it important?",
+          "organization": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/0314/1563430-kharg-island",
+          "published": "2026-03-14",
+          "accessed": "2026-12-01",
+          "supports": "Ataque a mais de 90 alvos militares na ilha"
+        }
+      ]
+    },
+    {
+      "id": "event:negociacoes-de-islamabad-2026",
+      "type": "event",
+      "name": "Negociações de Islamabad entre EUA e Irã (2026)",
+      "aliases": [
+        "Conversas de Islamabad",
+        "Islamabad talks"
+      ],
+      "region_ids": [
+        "region:oriente-medio",
+        "region:asia"
+      ],
+      "valid_from": "2026",
+      "description": "Negociações diretas de 11 e 12 de abril de 2026, em Islamabad, entre uma delegação dos EUA chefiada por JD Vance e uma delegação iraniana, encerradas sem acordo.",
+      "geometry_ref": {
+        "layer": "point",
+        "coordinates": [
+          73.05,
+          33.69
+        ],
+        "precision": "ponto aproximado (Islamabad)"
+      },
+      "sources": [
+        {
+          "title": "How Pakistan mediated a US-Iran agreement after more than 100 days of war",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/6/15/how-pakistan-mediated-a-us-iran-agreement-after-more-than-100-days-of-war",
+          "published": "2026-06-15",
+          "accessed": "2026-12-01",
+          "supports": "Conversas de 11–12/4/2026 em Islamabad com Vance, as de mais alto nível desde 1979, sem acordo"
+        }
+      ]
+    }
+  ]
+}

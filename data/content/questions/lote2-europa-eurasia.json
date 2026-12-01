@@ -1,0 +1,1704 @@
+{
+  "questions": [
+    {
+      "id": "q-geopol-0101",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 25 de novembro de 2018, forças de fronteira russas abriram fogo contra três navios da Marinha ucraniana e os capturaram quando tentavam passar do Mar Negro para o Mar de Azov. Por qual estreito — transposto desde maio daquele ano por uma ponte russa de cerca de 19 km até a Crimeia anexada — eles tentavam passar?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "strait"
+      ],
+      "correct_entity_ids": [
+        "strait:kerch-strait"
+      ],
+      "map": null,
+      "explanation": "O Estreito de Kerch, com cerca de 41 km de comprimento e de 4 a 15 km de largura, separa a península de Kerch (Crimeia) da península de Taman (Rússia) e é a única ligação entre o Mar Negro e o Mar de Azov. No incidente, Moscou alegou que os navios violaram suas águas territoriais e bloqueou o estreito com um cargueiro sob a ponte; o presidente Petro Poroshenko propôs ao Parlamento a lei marcial. Em 25 de maio de 2019, o Tribunal Internacional do Direito do Mar ordenou à Rússia que libertasse os três navios e os 24 militares, que só voltaram à Ucrânia numa troca de prisioneiros em setembro de 2019.",
+      "context": "Com a anexação da Crimeia em 2014, a Rússia passou a controlar as duas margens do estreito e, portanto, a entrada do Mar de Azov, onde ficavam portos ucranianos como Mariupol. A ponte, inaugurada por Vladimir Putin em 15 de maio de 2018, foi condenada pela Ucrânia como tentativa de legitimar a ocupação da península.",
+      "hints": [
+        "Separa duas penínsulas: uma na Crimeia e outra no território russo de Krasnodar.",
+        "Tem cerca de 41 km de comprimento e, nos pontos mais estreitos, apenas 4 km de largura."
+      ],
+      "primary_concept_id": "strait:kerch-strait",
+      "secondary_concept_ids": [
+        "concept:gargalos-maritimos",
+        "concept:anexacao-da-crimeia",
+        "concept:direito-do-mar"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "strait:kerch-strait",
+        "sea:black-sea",
+        "sea:sea-of-azov",
+        "peninsula:crimean-peninsula",
+        "country:UKR",
+        "country:RUS",
+        "city:mariupol",
+        "event:anexacao-da-crimeia-2014"
+      ],
+      "sources": [
+        {
+          "title": "Russia seizes Ukrainian ships near annexed Crimea",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2018/11/26/russia-seizes-ukrainian-ships-near-annexed-crimea",
+          "published": "2018-11-26",
+          "accessed": "2026-12-01",
+          "supports": "Data, captura de três navios ucranianos perto do Estreito de Kerch a caminho do Azov (porto de Mariupol), bloqueio com cargueiro sob a Ponte da Crimeia, alegação do FSB, proposta de lei marcial"
+        },
+        {
+          "title": "Kerch Strait",
+          "organization": "Internet Encyclopedia of Ukraine — Canadian Institute of Ukrainian Studies",
+          "url": "https://www.encyclopediaofukraine.com/pages/K/E/KerchStrait.htm",
+          "accessed": "2026-12-01",
+          "supports": "O estreito liga o Mar Negro ao Mar de Azov, separa as penínsulas de Kerch e Taman; 41 km de comprimento e 4–15 km de largura"
+        },
+        {
+          "title": "Case concerning the detention of three Ukrainian naval vessels (Ukraine v. Russian Federation), Provisional Measures — Case No. 26",
+          "organization": "Tribunal Internacional do Direito do Mar (ITLOS)",
+          "url": "https://www.itlos.org/en/main/cases/list-of-cases/case-concerning-the-detention-of-three-ukrainian-naval-vessels-ukraine-v-russian-federation-provisional-measures/",
+          "accessed": "2026-12-01",
+          "supports": "Ordem de medidas provisórias de 25/5/2019 (caso nº 26) sobre os três navios e os 24 militares"
+        },
+        {
+          "title": "Armed conflict in Ukraine: Chronological timeline of the implementation of the Minsk agreements (V. L. Lukichev)",
+          "organization": "Geneva Centre for Security Sector Governance (DCAF)",
+          "url": "https://dcaf.ch/sites/default/files/publications/documents/ArmedConflictUkraine_TimelineMinskAgreements_EN_Mar2022.pdf",
+          "published": "2022-03",
+          "accessed": "2026-12-01",
+          "supports": "Libertação dos 24 marinheiros detidos no Estreito de Kerch na troca de prisioneiros de 7/9/2019"
+        },
+        {
+          "title": "Bridge linking Crimea with Russia opened by Vladimir Putin",
+          "organization": "CBS News",
+          "url": "https://www.cbsnews.com/amp/news/crimea-bridge-to-russia-opened-by-vladimir-putin-today-2018-05-15",
+          "published": "2018-05-15",
+          "accessed": "2026-12-01",
+          "supports": "Inauguração da ponte por Putin em 15/5/2018; cerca de 19 km; condenação de Poroshenko"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Incidente conferido na Al Jazeera (26/11/2018); geografia na Enciclopédia da Ucrânia (CIUS); ordem do ITLOS na página oficial do caso nº 26; troca de prisioneiros na cronologia do DCAF (2022); ponte na CBS News. A versão russa (violação de águas territoriais) aparece como alegação."
+    },
+    {
+      "id": "q-geopol-0102",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Nas primeiras semanas da invasão de 2022, as forças russas ocuparam todo o litoral ucraniano de qual mar — inclusive a cidade portuária de Mariupol —, criando uma “ponte terrestre” entre o território russo e a Crimeia?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "sea"
+      ],
+      "correct_entity_ids": [
+        "sea:sea-of-azov"
+      ],
+      "map": null,
+      "explanation": "O Mar de Azov, quase fechado, comunica-se com o Mar Negro apenas pelo Estreito de Kerch. Com a ocupação da faixa costeira ucraniana em 2022, todas as suas margens passaram ao controle de fato da Rússia, que já dominava a costa leste e, desde 2014, a Crimeia. Em dezembro de 2023, um deputado russo anunciou que a Duma aprovaria uma lei para declarar o Azov “águas internas” da Rússia.",
+      "context": "Para Moscou, a faixa ocupada funciona como ponte terrestre que assegura o controle da Crimeia sem depender apenas da ponte sobre o Estreito de Kerch. Para a Ucrânia, significou perder Mariupol, seu principal porto no Azov, cujas siderúrgicas ficaram em ruínas.",
+      "hints": [
+        "Comunica-se com o Mar Negro por um único estreito.",
+        "Fica a nordeste da Crimeia."
+      ],
+      "primary_concept_id": "sea:sea-of-azov",
+      "secondary_concept_ids": [
+        "concept:ponte-terrestre-para-a-crimeia",
+        "concept:guerra-russia-ucrania"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "sea:sea-of-azov",
+        "strait:kerch-strait",
+        "sea:black-sea",
+        "peninsula:crimean-peninsula",
+        "city:mariupol",
+        "country:UKR",
+        "country:RUS",
+        "event:invasao-russa-da-ucrania-2022"
+      ],
+      "sources": [
+        {
+          "title": "The Sea of Azov: Ukraine's loss but hardly Russia's gain",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2026/4/14/the-sea-of-azov-ukraines-loss-but-hardly-russias-gain",
+          "published": "2026-04-14",
+          "accessed": "2026-12-01",
+          "supports": "Em poucas semanas de 2022, forças russas ocuparam todo o litoral (ucraniano) do Azov para criar uma 'ponte terrestre' que assegurasse o controle da Crimeia; siderúrgicas de Mariupol em ruínas"
+        },
+        {
+          "title": "Russia moves to declare the Sea of Azov its internal waters (Current Time)",
+          "organization": "Radio Free Europe/Radio Liberty",
+          "url": "https://www.rferl.org/a/russia-azov-internal-ukraine/32714680.html",
+          "published": "2023-12-05",
+          "accessed": "2026-12-01",
+          "supports": "Ocupação das costas ucranianas do Azov no início da invasão; anúncio de projeto de lei para declarar o mar águas internas russas (dez./2023)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Controle do litoral conferido na Al Jazeera (14/4/2026) e na RFE/RL (5/12/2023). O enunciado é datado (primeiras semanas de 2022). Não se afirma que a lei russa sobre 'águas internas' foi aprovada: a fonte só registra o anúncio."
+    },
+    {
+      "id": "q-geopol-0103",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "A Iniciativa de Grãos do Mar Negro, assinada em julho de 2022, permitiu exportar cerca de 33 milhões de toneladas de grãos e alimentos de três portos ucranianos (Odessa, Chornomorsk e Yuzhny) até a Rússia abandoná-la em julho de 2023. Além da ONU, qual país mediou o acordo e sediou o Centro de Coordenação Conjunta onde os navios eram inspecionados?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:TUR"
+      ],
+      "map": null,
+      "explanation": "O acordo foi assinado no Palácio de Dolmabahçe, em Istambul, com mediação da ONU e da Turquia. No Centro de Coordenação Conjunta, em Istambul, equipes da ONU, da Ucrânia, da Rússia e da Turquia monitoravam os navios a caminho do Bósforo e os inspecionavam para verificar que não levavam armas. Em 17 de julho de 2023, Moscou anunciou o fim do acordo, alegando que as contrapartidas que lhe interessavam — como o alívio de sanções ao banco agrícola russo e facilidades para suas exportações de alimentos e fertilizantes — não haviam sido cumpridas.",
+      "context": "O acordo mostrou o peso da Ucrânia no abastecimento mundial de alimentos — mais da metade dos embarques foi para países em desenvolvimento — e o papel singular da Turquia, membro da OTAN que manteve canais com Moscou e Kiev e controla a saída do Mar Negro.",
+      "hints": [
+        "O centro de coordenação funcionava na maior cidade desse país.",
+        "É membro da OTAN e controla os estreitos que ligam o Mar Negro ao Mediterrâneo."
+      ],
+      "primary_concept_id": "country:TUR",
+      "secondary_concept_ids": [
+        "concept:seguranca-alimentar",
+        "concept:guerra-russia-ucrania",
+        "concept:mediacao-internacional"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:europa",
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "country:TUR",
+        "country:UKR",
+        "country:RUS",
+        "sea:black-sea",
+        "strait:bosporus",
+        "city:odessa"
+      ],
+      "sources": [
+        {
+          "title": "Russia-Ukraine Black Sea grain deal: All you need to know",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2023/7/17/russia-ukraine-black-sea-grain-deal-all-you-need-to-know",
+          "published": "2023-07-17",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em Istambul, mediação da ONU e da Turquia, três portos, inspeções no Centro de Coordenação Conjunta, ~32,9 milhões de toneladas, saída russa em 17/7/2023 e exigências russas"
+        },
+        {
+          "title": "Black Sea grain deal shipments on hold Wednesday, following Russia suspension",
+          "organization": "UN News (Nações Unidas)",
+          "url": "https://news.un.org/en/node/1130092",
+          "published": "2022-11-01",
+          "accessed": "2026-12-01",
+          "supports": "Acordo firmado por ONU, Ucrânia, Rússia e Turquia em julho de 2022; inspeções conjuntas no centro sediado em Istambul"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Fatos conferidos no explicador da Al Jazeera (17/7/2023) e na UN News (1/11/2022). Os nomes dos portos variam nas fontes (Yuzhny = Pivdennyi). As razões russas aparecem como alegação de Moscou."
+    },
+    {
+      "id": "q-geopol-0104",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 27 e 28 de fevereiro de 2022, a Turquia passou a tratar oficialmente a invasão russa da Ucrânia como “guerra” e anunciou que aplicaria qual tratado de 1936, que lhe permite restringir em tempo de guerra a passagem de navios de guerra pelo Bósforo e pelo Dardanelos?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:convencao-de-montreux"
+      ],
+      "map": null,
+      "explanation": "A Convenção de Montreux restaurou a autoridade soberana turca sobre os estreitos e regula a passagem entre o Mar Negro e o Mediterrâneo. Quando a Turquia é neutra num conflito, navios de guerra dos beligerantes não podem atravessar — exceto os que retornam à sua base de origem no Mar Negro. Assim, navios russos baseados fora do Mar Negro, como os das frotas do Norte e do Pacífico, ficaram impedidos de reforçar a Frota do Mar Negro.",
+      "context": "O tratado faz da Turquia, membro da OTAN, a guardiã da única passagem marítima entre o Mar Negro e os oceanos, o que explica o peso de Ancara nas negociações sobre a segurança e a navegação na região durante a guerra.",
+      "hints": [
+        "Leva o nome de uma cidade suíça às margens do Lago Léman.",
+        "Foi assinado no período entre as duas guerras mundiais e continua em vigor."
+      ],
+      "primary_concept_id": "treaty:convencao-de-montreux",
+      "secondary_concept_ids": [
+        "concept:estreitos-turcos",
+        "concept:guerra-russia-ucrania",
+        "concept:direito-do-mar"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa",
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "treaty:convencao-de-montreux",
+        "country:TUR",
+        "country:RUS",
+        "country:UKR",
+        "strait:bosporus",
+        "channel:dardanelles",
+        "sea:sea-of-marmara",
+        "sea:black-sea",
+        "sea:aegean-sea",
+        "treaty:lausanne"
+      ],
+      "sources": [
+        {
+          "title": "Turkey dubs Russia invasion of Ukraine 'war' in shift of rhetoric",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2022/2/27/turkey-calls-russia-invasion-of-ukraine-war-eyes-sea-movements",
+          "published": "2022-02-27",
+          "accessed": "2026-12-01",
+          "supports": "Em 27/2/2022, Çavuşoğlu chamou a situação de 'oficialmente uma guerra' e anunciou a aplicação de Montreux; exceção para navios que retornam à base"
+        },
+        {
+          "title": "Closing the Turkish Straits in Times of War (Raul Pedrozo)",
+          "organization": "Lieber Institute for Law & Warfare — West Point (Articles of War)",
+          "url": "https://lieber.westpoint.edu/closing-turkish-straits-war/",
+          "published": "2022-03-03",
+          "accessed": "2026-12-01",
+          "supports": "Anúncio turco de 28/2/2022; artigo 19 e exceção de retorno à base; navios russos de outras frotas barrados"
+        },
+        {
+          "title": "Straits, Turkish (J. C. Hurewitz) — Encyclopedia of the Modern Middle East and North Africa",
+          "organization": "Encyclopedia.com",
+          "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/straits-turkish",
+          "accessed": "2026-12-01",
+          "supports": "A convenção de 1936 restaurou a autoridade soberana turca sobre os estreitos"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Datas e declarações conferidas na Al Jazeera (27/2/2022) e na análise de Raul Pedrozo (Lieber Institute, 3/3/2022); natureza do tratado no verbete de J. C. Hurewitz (Encyclopedia.com). O enunciado evita citar o artigo invocado, ponto debatido entre juristas."
+    },
+    {
+      "id": "q-geopol-0105",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "A Transnístria, região separatista da Moldávia apoiada por Moscou desde a guerra de 1991–1992 e onde a Rússia mantinha em 2025 cerca de 1.500 militares, ocupa uma faixa estreita entre a fronteira ucraniana e a margem esquerda (leste) de qual rio?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "river"
+      ],
+      "correct_entity_ids": [
+        "river:dniester"
+      ],
+      "map": null,
+      "explanation": "O Dniestre separa a maior parte da Transnístria do restante da Moldávia. Na guerra de 1991–1992, forças russas estacionadas na região intervieram a favor dos separatistas, e o cessar-fogo deixou ali uma força russa de paz; em 1999, em Istambul, a Rússia se comprometeu a retirar todas as tropas até o fim de 2002, o que não fez. Perto da fronteira ucraniana fica o depósito soviético de munições de Cobasna (Colbasna), com cerca de 20 mil toneladas.",
+      "context": "Com o fim do trânsito de gás russo pela Ucrânia, em 1º de janeiro de 2025, e a disputa entre a Gazprom e Chișinău sobre uma dívida, a Transnístria ficou sem gás russo, com cortes de aquecimento e indústrias paradas. A região separatista continua a ser um dos nós da Moldávia, candidata à União Europeia desde 2022.",
+      "hints": [
+        "Nasce nos Cárpatos ucranianos e deságua no Mar Negro.",
+        "A capital separatista, Tiraspol, fica à sua margem."
+      ],
+      "primary_concept_id": "river:dniester",
+      "secondary_concept_ids": [
+        "disputed_territory:transnistria",
+        "concept:conflitos-congelados",
+        "concept:energia-como-arma"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "river:dniester",
+        "disputed_territory:transnistria",
+        "country:MDA",
+        "country:UKR",
+        "country:RUS"
+      ],
+      "sources": [
+        {
+          "title": "Russian gas cutoff leaves thousands without heat and power in Moldova's breakaway Transnistria region",
+          "organization": "Meduza",
+          "url": "https://meduza.io/en/feature/2025/01/07/russian-gas-cutoff-leaves-thousands-without-heat-and-power-in-moldova-s-breakaway-transnistria-region",
+          "published": "2025-01-07",
+          "accessed": "2026-12-01",
+          "supports": "Transnístria na margem esquerda do Dniestre; corte do gás russo em 1/1/2025 e efeitos"
+        },
+        {
+          "title": "Explained: Russian Troops, Pro-Russian Forces in Moldovan 'Separatist' Transnistria Region",
+          "organization": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/60871",
+          "published": "2025-09-25",
+          "accessed": "2026-12-01",
+          "supports": "Faixa junto à fronteira ucraniana; guerra de 1991–92 com intervenção russa; compromisso de Istambul (1999); cerca de 1.500 militares; depósito de Colbasna com ~20 mil t"
+        },
+        {
+          "title": "Moldova–Transnistria crisis (Evgeny Cheban) — Carnegie Politika",
+          "organization": "Carnegie Endowment for International Peace",
+          "url": "https://carnegieendowment.org/russia-eurasia/politika/2025/10/moldova-transnistria-crisis",
+          "published": "2025-10-30",
+          "accessed": "2026-12-01",
+          "supports": "Grupo Operacional de Forças Russas com até 1.500 soldados; promessa de retirada de 1999 não cumprida; crise de gás em 2025"
+        },
+        {
+          "title": "European Council conclusions on the membership applications of Ukraine, the Republic of Moldova and Georgia, 23 June 2022",
+          "organization": "Serviço Europeu de Ação Externa (EEAS)",
+          "url": "https://www.eeas.europa.eu/delegations/moldova/european-council-conclusions-membership-applications-ukraine-republic-moldova-and-georgia-23-june_en",
+          "published": "2022-06-24",
+          "accessed": "2026-12-01",
+          "supports": "Moldávia candidata à UE desde junho de 2022"
+        }
+      ],
+      "reference_date": "2025-10-30",
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Localização conferida na Meduza (7/1/2025); tropas, história e Cobasna no Kyiv Post (25/9/2025) e na Carnegie Politika (30/10/2025). O efetivo russo varia por fonte (1.000 a 1.500); o enunciado usa 'cerca de 1.500' com data. Revisar se houver retirada ou mudança de status."
+    },
+    {
+      "id": "q-geopol-0106",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 23 de junho de 2022, quatro meses após a invasão russa, o Conselho Europeu concedeu o status de país candidato à União Europeia a quais dois Estados ex-soviéticos? (A Geórgia, que também pedira adesão, só recebeu a promessa de que o status viria depois de reformas.)",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:UKR",
+        "country:MDA"
+      ],
+      "map": null,
+      "explanation": "As conclusões de junho de 2022 reconheceram a “perspectiva europeia” de Ucrânia, Moldávia e Geórgia, mas concederam a candidatura apenas às duas primeiras. As negociações com Ucrânia e Moldávia foram abertas formalmente em 25 de junho de 2024, com as primeiras conferências intergovernamentais, mas ficaram quase dois anos travadas pelo veto da Hungria; o primeiro bloco de negociação (“fundamentos”) só foi aberto em 15 de junho de 2026. A Geórgia tornou-se candidata em 2023, mas, depois da lei de “agentes estrangeiros” de 2024, a UE considera seu processo de adesão paralisado de fato.",
+      "context": "A candidatura acelerada foi uma resposta política à guerra: aproximou da UE dois vizinhos da Rússia, mas cada etapa da adesão exige unanimidade dos 27 Estados-membros.",
+      "hints": [
+        "Um deles tem uma região separatista pró-russa às margens do Dniestre.",
+        "O outro é o maior país inteiramente europeu em área."
+      ],
+      "primary_concept_id": "concept:alargamento-da-ue",
+      "secondary_concept_ids": [
+        "concept:guerra-russia-ucrania",
+        "disputed_territory:transnistria"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:europa",
+        "region:asia"
+      ],
+      "entity_ids": [
+        "country:UKR",
+        "country:MDA",
+        "country:GEO",
+        "country:HUN",
+        "country:RUS"
+      ],
+      "sources": [
+        {
+          "title": "European Council conclusions on the membership applications of Ukraine, the Republic of Moldova and Georgia, 23 June 2022",
+          "organization": "Serviço Europeu de Ação Externa (EEAS)",
+          "url": "https://www.eeas.europa.eu/delegations/moldova/european-council-conclusions-membership-applications-ukraine-republic-moldova-and-georgia-23-june_en",
+          "published": "2022-06-24",
+          "accessed": "2026-12-01",
+          "supports": "Texto das conclusões: status de candidato para Ucrânia e Moldávia; Geórgia receberá o status quando cumprir as prioridades"
+        },
+        {
+          "title": "EU opens accession negotiations with Moldova",
+          "organization": "Comissão Europeia — Enlargement and Eastern Neighbourhood",
+          "url": "https://enlargement.ec.europa.eu/news/eu-opens-accession-negotiations-moldova-2024-06-25_en",
+          "published": "2024-06-25",
+          "accessed": "2026-12-01",
+          "supports": "Primeira conferência intergovernamental com a Moldávia em 25/6/2024, dois anos após o status de candidato"
+        },
+        {
+          "title": "EU opens accession negotiations with Ukraine",
+          "organization": "Comissão Europeia — Enlargement and Eastern Neighbourhood",
+          "url": "https://enlargement.ec.europa.eu/news/eu-opens-accession-negotiations-ukraine-2024-06-25_en",
+          "published": "2024-06-25",
+          "accessed": "2026-12-01",
+          "supports": "Primeira conferência intergovernamental com a Ucrânia em 25/6/2024, após a decisão de dezembro de 2023"
+        },
+        {
+          "title": "Ukraine and Moldova launch EU accession negotiations",
+          "organization": "Centre for Eastern Studies (OSW), Varsóvia",
+          "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-06-16/ukraine-and-moldova-launch-eu-accession-negotiations",
+          "published": "2026-06-16",
+          "accessed": "2026-12-01",
+          "supports": "Primeiro bloco aberto em 15/6/2026 para Ucrânia e Moldávia, após quase dois anos de veto húngaro"
+        },
+        {
+          "title": "EU suspends Georgia's accession process over 'foreign agents' law",
+          "organization": "Novaya Gazeta Europe",
+          "url": "https://novayagazeta.eu/en/articles/2024/07/09/eu-suspends-georgias-accession-process-over-foreign-agents-law-en-news",
+          "published": "2024-07-09",
+          "accessed": "2026-12-01",
+          "supports": "Geórgia candidata desde 2023; processo suspenso em 2024 por causa da lei de 'agentes estrangeiros'"
+        },
+        {
+          "title": "Joint statement by High Representative/Vice-President Kaja Kallas and Commissioner Marta Kos on Georgia",
+          "organization": "Comissão Europeia — Enlargement and Eastern Neighbourhood",
+          "url": "https://enlargement.ec.europa.eu/news/joint-statement-high-representativevice-president-kaja-kallas-and-commissioner-marta-kos-georgias-2025-05-31_en",
+          "published": "2025-05-31",
+          "accessed": "2026-12-01",
+          "supports": "Conselho Europeu (jun. e out./2024): processo de adesão da Geórgia 'de facto' paralisado"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Decisão de 2022 conferida no texto das conclusões publicado pelo EEAS; abertura das negociações (2024) na Comissão Europeia; abertura do primeiro bloco (2026) na OSW e no EEAS; situação da Geórgia na Novaya Gazeta Europe (2024) e na declaração Kallas–Kos (2025). A resposta é um fato datado (stable)."
+    },
+    {
+      "id": "q-geopol-0107",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 26 de agosto de 2008, dias depois da guerra de cinco dias com a Geórgia, o presidente russo Dmitri Medvedev assinou decretos reconhecendo a independência de quais duas regiões separatistas georgianas?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "disputed_territory"
+      ],
+      "correct_entity_ids": [
+        "disputed_territory:abecasia",
+        "disputed_territory:ossetia-do-sul"
+      ],
+      "map": null,
+      "explanation": "A guerra começou na noite de 7 para 8 de agosto de 2008 em torno da Ossétia do Sul: Moscou afirmou reagir a um ataque georgiano a Tskhinvali, enquanto governos ocidentais viram na ofensiva russa, que avançou bem dentro da Geórgia, uma intervenção ao estilo soviético. A Geórgia classificou o reconhecimento como “anexação” de seu território; França — mediadora do cessar-fogo — e EUA o lamentaram. A Abecásia fica no litoral do Mar Negro; a Ossétia do Sul, no centro-norte do país.",
+      "context": "Foi a primeira vez desde a era soviética que Moscou reconheceu territórios separatistas depois de uma ofensiva militar num país vizinho — um precedente para entender a anexação da Crimeia (2014) e as regiões ucranianas reivindicadas em 2022.",
+      "hints": [
+        "Uma delas fica no litoral do Mar Negro, no noroeste do país.",
+        "A outra faz fronteira com a república russa da Ossétia do Norte."
+      ],
+      "primary_concept_id": "conflict:guerra-russo-georgiana-2008",
+      "secondary_concept_ids": [
+        "concept:conflitos-congelados",
+        "concept:reconhecimento-de-estados"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:europa",
+        "region:asia"
+      ],
+      "entity_ids": [
+        "disputed_territory:abecasia",
+        "disputed_territory:ossetia-do-sul",
+        "country:GEO",
+        "country:RUS",
+        "conflict:guerra-russo-georgiana-2008",
+        "sea:black-sea"
+      ],
+      "sources": [
+        {
+          "title": "Medvedev recognises Georgian states",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2008/8/26/medvedev-recognises-georgian-states",
+          "published": "2008-08-26",
+          "accessed": "2026-12-01",
+          "supports": "Decreto de 26/8/2008; guerra de cinco dias; reação da Geórgia ('anexação'), da França e dos EUA; primeiro reconhecimento desde a era soviética após invasão de país estrangeiro"
+        },
+        {
+          "title": "Medvedev's Statement On Russia's Recognition Of South Ossetia, Abkhazia",
+          "organization": "Radio Free Europe/Radio Liberty",
+          "url": "https://www.rferl.org/a/1193986.html",
+          "published": "2008-08-26",
+          "accessed": "2026-12-01",
+          "supports": "Declaração de Medvedev: reconhecimento das duas regiões e versão russa sobre o ataque a Tskhinvali na noite de 8/8/2008"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Data e conteúdo dos decretos conferidos na Al Jazeera e na RFE/RL (ambas de 26/8/2008). As versões sobre o início da guerra aparecem atribuídas. O enunciado pergunta pelo fato do reconhecimento russo, não pela legitimidade dele."
+    },
+    {
+      "id": "q-geopol-0108",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Considere os nove países com litoral no Mar Báltico (incluindo os golfos de Bótnia, da Finlândia e de Riga). Em novembro de 2026, quais deles eram membros da OTAN?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:DNK",
+        "country:DEU",
+        "country:POL",
+        "country:LTU",
+        "country:LVA",
+        "country:EST",
+        "country:FIN",
+        "country:SWE"
+      ],
+      "map": null,
+      "explanation": "Com as adesões da Finlândia (4 de abril de 2023) e da Suécia (7 de março de 2024), todos os países costeiros do Báltico passaram a integrar a aliança, exceto a Rússia, presente no mar pela região de São Petersburgo e pelo exclave de Kaliningrado. Dinamarca (1949), Alemanha (1955), Polônia (1999) e Estônia, Letônia e Lituânia (2004) já eram membros.",
+      "context": "Analistas debatem se o Báltico virou um “lago da OTAN”: críticos lembram que, pelo direito do mar, qualquer navio pode navegar por ali e que a Rússia mantém capacidades militares em Kaliningrado.",
+      "hints": [
+        "Os dois últimos a entrar na aliança abandonaram décadas de não alinhamento militar.",
+        "Apenas um dos nove países costeiros ficou de fora."
+      ],
+      "primary_concept_id": "organization:nato",
+      "secondary_concept_ids": [
+        "concept:alargamento-da-otan",
+        "sea:baltic-sea"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:DNK",
+        "country:DEU",
+        "country:POL",
+        "country:LTU",
+        "country:LVA",
+        "country:EST",
+        "country:FIN",
+        "country:SWE",
+        "country:RUS",
+        "component:RUS#7",
+        "sea:baltic-sea",
+        "gulf:gulf-of-finland",
+        "gulf:gulf-of-bothnia",
+        "gulf:gulf-of-riga",
+        "organization:nato"
+      ],
+      "sources": [
+        {
+          "title": "NATO member countries",
+          "organization": "OTAN (nato.int)",
+          "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+          "accessed": "2026-12-01",
+          "supports": "Lista dos 32 membros com ano de adesão; Finlândia em 4/4/2023 e Suécia em 7/3/2024"
+        },
+        {
+          "title": "About us — Contracting Parties",
+          "organization": "Comissão de Helsinque (HELCOM)",
+          "url": "https://helcom.fi/about-us/",
+          "accessed": "2026-12-01",
+          "supports": "Partes da Convenção de Helsinque (países costeiros do Báltico): Dinamarca, Estônia, Finlândia, Alemanha, Letônia, Lituânia, Polônia, Rússia e Suécia, além da UE"
+        },
+        {
+          "title": "No, Don't Call the Baltic a 'NATO Lake' (Julian Pawlak)",
+          "organization": "Royal United Services Institute (RUSI)",
+          "url": "https://rusi.org/explore-our-research/publications/commentary/no-dont-call-baltic-nato-lake",
+          "published": "2022-09-05",
+          "accessed": "2026-12-01",
+          "supports": "Com Finlândia e Suécia, a Rússia seria o único país banhado pelo Báltico fora da OTAN; crítica à expressão 'lago da OTAN'"
+        }
+      ],
+      "reference_date": "2026-12-01",
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Países costeiros conferidos na lista de Partes da HELCOM; adesões e datas na página oficial da OTAN; debate do 'lago da OTAN' no RUSI (2022). Nenhuma adesão ou saída posterior a março de 2024 foi identificada."
+    },
+    {
+      "id": "q-geopol-0109",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "No dia de Natal de 2024, o petroleiro Eagle S — com bandeira das Ilhas Cook, saído do porto russo de Ust-Luga e apontado como parte da “frota sombra” russa — teria arrastado a âncora por cerca de 90 km no fundo do mar, danificando o cabo de energia Estlink 2 e quatro cabos de telecomunicações entre a Finlândia e a Estônia. Em qual golfo isso ocorreu?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "gulf"
+      ],
+      "correct_entity_ids": [
+        "gulf:gulf-of-finland"
+      ],
+      "map": null,
+      "explanation": "O Golfo da Finlândia, braço oriental do Báltico entre Finlândia, Estônia e Rússia, é cruzado por cabos que ligam as redes elétricas e de dados nórdicas e bálticas. A promotoria finlandesa acusou o comandante e dois oficiais, mas em outubro de 2025 o Tribunal Distrital de Helsinque concluiu que o caso cabia ao Estado de bandeira ou aos países de origem da tripulação (Geórgia e Índia). Em agosto de 2026, o Tribunal de Recursos de Helsinque reverteu a decisão e mandou reabrir o processo; ainda cabia pedido de recurso à Suprema Corte.",
+      "context": "O caso se soma à sabotagem dos gasodutos Nord Stream (2022) e testa a jurisdição de um Estado costeiro sobre danos causados por navios estrangeiros à infraestrutura submarina.",
+      "hints": [
+        "Banha as capitais de dois dos países envolvidos.",
+        "Em seu extremo leste fica São Petersburgo."
+      ],
+      "primary_concept_id": "gulf:gulf-of-finland",
+      "secondary_concept_ids": [
+        "concept:infraestrutura-submarina",
+        "concept:frota-sombra",
+        "sea:baltic-sea"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "gulf:gulf-of-finland",
+        "sea:baltic-sea",
+        "country:FIN",
+        "country:EST",
+        "country:RUS",
+        "event:sabotagem-do-nord-stream"
+      ],
+      "sources": [
+        {
+          "title": "Finland Dismisses Case Over Baltic Cable Cuts",
+          "organization": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2025/10/03/finland-dismisses-case-over-baltic-cable-cuts-a90705",
+          "published": "2025-10-03",
+          "accessed": "2026-12-01",
+          "supports": "Data (25/12/2024), bandeira das Ilhas Cook, saída de Ust-Luga, 'frota sombra', âncora arrastada ~90 km, Estlink 2 e quatro cabos de telecomunicações, local (Golfo da Finlândia), acusação e decisão de out./2025"
+        },
+        {
+          "title": "Court of Appeal: Finland has jurisdiction in Eagle S case",
+          "organization": "Yle News",
+          "url": "https://yle.fi/a/74-20243196",
+          "published": "2026-08-27",
+          "accessed": "2026-12-01",
+          "supports": "Reversão pelo Tribunal de Recursos de Helsinque (27/8/2026); tripulação georgiana e indiana; possibilidade de recurso à Suprema Corte"
+        }
+      ],
+      "reference_date": "2026-08-27",
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Incidente e decisão de primeira instância conferidos no Moscow Times (3/10/2025); decisão de apelação na Yle (27/8/2026). O enunciado usa 'teria' porque se trata de acusação ainda sem julgamento de mérito. Revisar quando houver decisão final."
+    },
+    {
+      "id": "q-geopol-0110",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em setembro de 2022, explosões submarinas romperam o gasoduto Nord Stream 1 e parte do Nord Stream 2 (ainda sem uso), que ligam a Rússia à Alemanha pelo fundo do Báltico. Perto de qual ilha dinamarquesa ocorreram as explosões?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "island"
+      ],
+      "correct_entity_ids": [
+        "island:bornholm"
+      ],
+      "map": null,
+      "explanation": "As explosões ocorreram perto de Bornholm, ilha dinamarquesa no sul do Báltico, e ninguém reivindicou a autoria. Na Alemanha, a Procuradoria federal atribui o ataque a um grupo de cidadãos ucranianos: um ex-oficial do Exército ucraniano, preso na Itália em agosto de 2025 e extraditado em novembro, foi denunciado em julho de 2026 como coordenador, e um segundo suspeito foi preso na Croácia em agosto de 2026. O acusado nega participação; Kiev disse não ter informações suficientes para comentar, e Moscou acusa os EUA, que negam.",
+      "context": "A sabotagem eliminou a principal rota direta de gás russo para a Alemanha, num momento em que Moscou já havia suspendido as entregas, e expôs a vulnerabilidade da infraestrutura submarina do Báltico.",
+      "hints": [
+        "Fica no Báltico, bem a leste do restante do território dinamarquês.",
+        "Está entre o sul da Suécia e a costa da Polônia."
+      ],
+      "primary_concept_id": "event:sabotagem-do-nord-stream",
+      "secondary_concept_ids": [
+        "concept:infraestrutura-submarina",
+        "concept:energia-como-arma",
+        "sea:baltic-sea"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "island:bornholm",
+        "sea:baltic-sea",
+        "country:DNK",
+        "country:DEU",
+        "country:RUS",
+        "country:SWE",
+        "country:UKR",
+        "event:sabotagem-do-nord-stream"
+      ],
+      "sources": [
+        {
+          "title": "Ukrainian man arrested in Italy over Nord Stream pipeline blasts",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/8/21/ukrainian-suspected-in-nord-stream-pipeline-blasts-arrested-in-italy",
+          "published": "2025-08-21",
+          "accessed": "2026-12-01",
+          "supports": "Explosões de set./2022 perto de Bornholm; ninguém reivindicou; prisão de Serhii K. na Itália (ago./2025); acusação russa aos EUA, que negam"
+        },
+        {
+          "title": "Second Ukrainian national arrested over 2022 Nord Stream pipeline blast",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/8/19/second-ukrainian-national-arrested-over-2022-nord-stream-pipeline-blast",
+          "published": "2026-08-19",
+          "accessed": "2026-12-01",
+          "supports": "Danos ao Nord Stream 1 e ao ramal não usado do Nord Stream 2; extradição em nov./2025; denúncia em julho de 2026; segundo suspeito preso na Croácia; resposta de Kiev; suspensão prévia das entregas russas"
+        }
+      ],
+      "reference_date": "2026-08-19",
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Local e desdobramentos conferidos na Al Jazeera (21/8/2025 e 19/8/2026). A autoria é apresentada como acusação da promotoria alemã, com as negativas e versões das partes. Revisar se houver julgamento."
+    },
+    {
+      "id": "q-geopol-0111",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual trecho de cerca de 65 km (em linha reta) da fronteira entre Polônia e Lituânia, espremido entre o exclave russo de Kaliningrado e Belarus, é considerado o ponto mais vulnerável do flanco leste da OTAN, por ser a principal ligação terrestre dos países bálticos com os demais aliados?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "corridor"
+      ],
+      "correct_entity_ids": [
+        "corridor:suwalki-gap"
+      ],
+      "map": null,
+      "explanation": "O Corredor de Suwałki tem apenas duas estradas principais e uma ferrovia. Se forças russas vindas de Kaliningrado — região muito militarizada, com mísseis Iskander — e de Belarus o fechassem ao mesmo tempo, Estônia, Letônia e Lituânia ficariam isoladas por terra do resto da aliança. Desde 2017, a OTAN mantém grupos de batalha multinacionais nos três países bálticos e na Polônia.",
+      "context": "Os exercícios russo-bielorrussos Zapad 2025 reavivaram o temor, embora tenham sido menores que os de 2021 e realizados mais longe das fronteiras. Analistas lembram que florestas, lagos e pântanos dificultam o avanço de blindados e que a entrada de Finlândia e Suécia na OTAN abriu rotas alternativas de reforço por mar e ar.",
+      "hints": [
+        "Leva o nome de uma cidade polonesa da região.",
+        "Une, por terra, os bálticos à Polônia."
+      ],
+      "primary_concept_id": "corridor:suwalki-gap",
+      "secondary_concept_ids": [
+        "concept:flanco-leste-da-otan",
+        "organization:nato"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "corridor:suwalki-gap",
+        "country:POL",
+        "country:LTU",
+        "country:BLR",
+        "country:RUS",
+        "component:RUS#7",
+        "country:LVA",
+        "country:EST",
+        "organization:nato"
+      ],
+      "sources": [
+        {
+          "title": "What is the Suwalki Gap and is it NATO's weak point?",
+          "organization": "RTÉ News",
+          "url": "https://www.rte.ie/news/analysis-and-comment/2025/0921/1534438-suwalki-gap-nato-russia",
+          "published": "2025-09-21",
+          "accessed": "2026-12-01",
+          "supports": "Faixa na fronteira polono-lituana entre Kaliningrado e Belarus, ~65 km em linha reta; Iskander em Kaliningrado; grupos de batalha da OTAN desde 2017; Zapad 2025 menor que o de 2021; terreno difícil; papel de Finlândia e Suécia"
+        },
+        {
+          "title": "NATO's choke point: the Suwałki Corridor (Janusz Bugajski)",
+          "organization": "Center for European Policy Analysis (CEPA)",
+          "url": "https://cepa.org/the-suwalki-corridor/",
+          "published": "2018-03-26",
+          "accessed": "2026-12-01",
+          "supports": "Cerca de 65 km; 'ponto de estrangulamento' mais vulnerável do flanco leste; duas estradas e uma ferrovia; isolamento dos bálticos"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Geografia e avaliação conferidas na RTÉ (21/9/2025) e no CEPA (2018). A vulnerabilidade é apresentada como avaliação de analistas, com o contraponto registrado no contexto."
+    },
+    {
+      "id": "q-geopol-0112",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 13 de março de 2025, em Bishkek, os presidentes de quais dois países assinaram o tratado que delimitou sua fronteira comum de quase 1.000 km, depois de confrontos armados em 2021 e 2022 que deixaram mais de 150 mortos?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:KGZ",
+        "country:TJK"
+      ],
+      "map": null,
+      "explanation": "Sadyr Japarov (Quirguistão) e Emomali Rahmon (Tajiquistão) assinaram o tratado após 23 anos de negociação sobre fronteiras herdadas da divisão administrativa soviética, entrelaçadas no Vale de Fergana. O confronto de 2021 começou numa disputa por uma estação de captação de água e deixou 55 mortos; o de setembro de 2022 foi o mais grave, com 59 mortos do lado quirguiz e 41 do tajique, e 136 mil pessoas retiradas no Quirguistão. O acordo trocou cerca de 25 km² de território e criou áreas de uso comum; o secretário-geral da ONU, António Guterres, chamou-o de “conquista histórica”.",
+      "context": "A disputa mostra como água, estradas e enclaves desenhados na era soviética continuam a gerar conflitos na Ásia Central, e por que um tratado negociado entre os próprios vizinhos ganhou tanto destaque.",
+      "hints": [
+        "Um deles é o único país da Ásia Central de língua majoritariamente persa.",
+        "Os dois estão entre os países mais montanhosos do mundo, no Pamir e no Tian Shan."
+      ],
+      "primary_concept_id": "concept:fronteiras-sovieticas-na-asia-central",
+      "secondary_concept_ids": [
+        "concept:disputas-por-agua",
+        "concept:vale-de-fergana"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "country:KGZ",
+        "country:TJK",
+        "country:UZB"
+      ],
+      "sources": [
+        {
+          "title": "UN chief hails Kyrgyz-Tajik border treaty breakthrough",
+          "organization": "UN News (Nações Unidas)",
+          "url": "https://news.un.org/en/story/2025/03/1161101",
+          "published": "2025-03-13",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em Bishkek em 13/3/2025 por Japarov e Rahmon; fronteira de quase 1.000 km; confrontos de 2022; declaração de Guterres"
+        },
+        {
+          "title": "Kyrgyzstan and Tajikistan sign historic border agreement after decades of disputes",
+          "organization": "Euronews",
+          "url": "https://www.euronews.com/2025/03/28/kyrgyzstan-and-tajikistan-sign-historic-border-agreement-after-decades-of-disputes",
+          "published": "2025-03-28",
+          "accessed": "2026-12-01",
+          "supports": "23 anos de negociação; troca de ~25 km²; áreas neutras; 2021: 55 mortos (disputa por estação de água); 2022: 59 + 41 mortos e 136 mil retirados"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Data, signatários e números conferidos na UN News (13/3/2025) e na Euronews (28/3/2025). Mortos somados: 55 (2021) + 100 (2022) = mais de 150."
+    },
+    {
+      "id": "q-geopol-0113",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em janeiro de 2022, protestos contra o aumento do preço da energia se transformaram em distúrbios com mais de 200 mortos, e o presidente do país pediu ajuda à Organização do Tratado de Segurança Coletiva (OTSC), que fez ali sua primeira grande operação conjunta desde a fundação. Que país foi esse?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:KAZ"
+      ],
+      "map": null,
+      "explanation": "A pedido de Kassym-Jomart Tokayev, a OTSC enviou cerca de 2.000 a 2.500 militares — na maioria russos, com contingentes de Belarus, Armênia, Quirguistão e Tajiquistão — para proteger instalações estratégicas. As tropas russas chegaram em 6 de janeiro e as últimas unidades deixaram o país em 19 de janeiro de 2022.",
+      "context": "A operação é o principal precedente de uso da força coletiva da aliança liderada pela Rússia e ajuda a entender o debate posterior sobre o que a OTSC oferece aos seus membros — tema central do afastamento da Armênia.",
+      "hints": [
+        "É o maior país sem litoral oceânico do mundo.",
+        "Abriga o cosmódromo de Baikonur, arrendado à Rússia."
+      ],
+      "primary_concept_id": "country:KAZ",
+      "secondary_concept_ids": [
+        "organization:csto",
+        "concept:aliancas-militares"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "country:KAZ",
+        "organization:csto",
+        "country:RUS",
+        "country:BLR",
+        "country:ARM",
+        "country:KGZ",
+        "country:TJK"
+      ],
+      "sources": [
+        {
+          "title": "Russia Completes Pullout From Unrest-Hit Kazakhstan",
+          "organization": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2022/01/19/russia-completes-pullout-from-unrest-hit-kazakhstan-a76083",
+          "published": "2022-01-19",
+          "accessed": "2026-12-01",
+          "supports": "Protestos contra aumento da energia, mais de 200 mortos; pedido de Tokayev; 'primeira grande ação conjunta desde a fundação'; contingentes; saída em 19/1/2022"
+        },
+        {
+          "title": "Russian-Led Mission in Kazakhstan Unveils New Peacekeeping Model (Vladimir Socor) — Eurasia Daily Monitor",
+          "organization": "Jamestown Foundation",
+          "url": "https://jamestown.org/?p=91561",
+          "published": "2022-01-19",
+          "accessed": "2026-12-01",
+          "supports": "Primeira missão real da OTSC; 6 a 19/1/2022; cerca de 2.500 militares (Rússia ~1.850; Belarus, Armênia, Quirguistão e Tajiquistão)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Fatos conferidos no Moscow Times (19/1/2022) e na Jamestown (Eurasia Daily Monitor, 19/1/2022). O efetivo varia entre as fontes (2.000 a 2.500); a explicação dá o intervalo. As dicas são fatos geográficos estáveis."
+    },
+    {
+      "id": "q-geopol-0114",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Depois da declaração conjunta firmada por Armênia e Azerbaijão em Washington em 8 de agosto de 2025, qual mecanismo de mediação do conflito de Nagorno-Karabakh, criado em 1992 e copresidido desde 1997 por EUA, França e Rússia, foi formalmente encerrado por decisão consensual dos 57 Estados participantes da organização a que pertencia?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "organization"
+      ],
+      "correct_entity_ids": [
+        "organization:grupo-de-minsk-osce"
+      ],
+      "map": null,
+      "explanation": "O Grupo de Minsk surgiu da decisão de convocar em Minsk uma conferência de paz sobre Nagorno-Karabakh, que nunca chegou a ocorrer. Atendendo a um pedido conjunto de Armênia e Azerbaijão, o Conselho Ministerial da OSCE decidiu em 1º de setembro de 2025 encerrar o “processo de Minsk” e suas estruturas; o fechamento foi concluído em 30 de novembro de 2025.",
+      "context": "Com a retomada de todo o Karabakh pelo Azerbaijão em 2023 e a declaração de Washington — que também prevê a rota de trânsito TRIPP pelo sul da Armênia —, os próprios Armênia e Azerbaijão pediram o fim da antiga mediação tripartite. Não confundir com os Acordos de Minsk (2014–2015), sobre o leste da Ucrânia: o nome vem apenas da cidade escolhida para a conferência de 1992.",
+      "hints": [
+        "Leva o nome da capital de um país que não é parte do conflito.",
+        "Funcionava no âmbito de uma organização de segurança que reúne Estados da Europa, da Ásia Central e da América do Norte."
+      ],
+      "primary_concept_id": "organization:grupo-de-minsk-osce",
+      "secondary_concept_ids": [
+        "conflict:nagorno-karabakh",
+        "concept:mediacao-internacional"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia",
+        "region:europa"
+      ],
+      "entity_ids": [
+        "organization:grupo-de-minsk-osce",
+        "organization:osce",
+        "conflict:nagorno-karabakh",
+        "country:ARM",
+        "country:AZE",
+        "country:USA",
+        "country:FRA",
+        "country:RUS",
+        "corridor:tripp-syunik"
+      ],
+      "sources": [
+        {
+          "title": "OSCE Ministerial Council decision on the closure of the Minsk process and related structures (press release)",
+          "organization": "OSCE — Presidência em exercício",
+          "url": "https://www.osce.org/chairpersonship/596899",
+          "published": "2025-09-01",
+          "accessed": "2026-12-01",
+          "supports": "Decisão de 1/9/2025, consenso dos 57 Estados, pedido conjunto de Armênia e Azerbaijão após a declaração de Washington de 8/8/2025; prazo até 1/12/2025"
+        },
+        {
+          "title": "OSCE Minsk Process and related structures (closed)",
+          "organization": "OSCE",
+          "url": "https://www.osce.org/mg",
+          "accessed": "2026-12-01",
+          "supports": "Criação em 1992 (conferência de Minsk que nunca ocorreu), copresidência de França, Rússia e EUA desde 1997; encerramento concluído em 30/11/2025"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Decisão e histórico conferidos em duas páginas oficiais da OSCE. A referência à TRIPP retoma a entidade corridor:tripp-syunik já cadastrada (fonte CFR, no arquivo geopolitica.json); a retomada do Karabakh em 2023 segue a entidade conflict:nagorno-karabakh."
+    },
+    {
+      "id": "q-geopol-0115",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Quando Chipre se tornou independente, em 1960, um Estado manteve soberania sobre duas áreas da ilha — Acrotíri e Dhekelia, cerca de 3% do território — para conservar ali bases militares. Que Estado é esse?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:GBR"
+      ],
+      "map": null,
+      "explanation": "As Áreas de Base Soberana de Acrotíri e Dhekelia são regidas pelo Tratado de Estabelecimento de 1960, que também garante ao Reino Unido o uso de outros locais e áreas de treinamento dentro da República de Chipre. Londres declara mantê-las como bases militares, e não como colônias; cerca de 10 mil cipriotas vivem nelas, e a maior parte da terra é de propriedade privada.",
+      "context": "Desde 1974 a ilha está dividida: o governo da República de Chipre administra os dois terços do sul, e o Reino Unido não reconhece a autoproclamada “República Turca do Chipre do Norte”. As bases britânicas fazem de Chipre uma peça militar do Mediterrâneo oriental, próxima do Oriente Médio.",
+      "hints": [
+        "Era a potência colonial na ilha até 1960.",
+        "Uma das áreas fica perto de Limassol; a outra, perto de Larnaca."
+      ],
+      "primary_concept_id": "country:GBR",
+      "secondary_concept_ids": [
+        "concept:bases-militares-no-exterior",
+        "concept:divisao-de-chipre"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:europa",
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "country:GBR",
+        "country:CYP",
+        "island:cyprus",
+        "territory:WSB",
+        "territory:ESB",
+        "event:invasao-turca-de-chipre"
+      ],
+      "sources": [
+        {
+          "title": "Background — Sovereign Base Areas Administration",
+          "organization": "Sovereign Base Areas Administration (governo britânico)",
+          "url": "https://sbaadministration.org/index.php/m-background?rCH=2",
+          "accessed": "2026-12-01",
+          "supports": "Áreas que ficaram sob jurisdição britânica na independência de 1960; Tratado de Estabelecimento; 98 milhas² (~3% da ilha); bases militares, não colônias; ~10 mil cipriotas; uso de locais na República; reconhecimento apenas do governo da República de Chipre"
+        }
+      ],
+      "reference_date": "2026-12-01",
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Conferido na página oficial da Administração das Áreas de Base Soberana. A frase sobre a proximidade do Oriente Médio é geográfica. A divisão de 1974 remete a q-hist-0011 e à entidade event:invasao-turca-de-chipre."
+    },
+    {
+      "id": "q-geopol-0116",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Ocupada pelas forças russas em 2 de março de 2022 e incluída na anexação que Moscou declarou no fim de setembro, qual capital regional ucraniana foi retomada pela Ucrânia em 11 de novembro de 2022, depois que as tropas russas se retiraram para a margem leste do Dnipro?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "city"
+      ],
+      "correct_entity_ids": [
+        "city:kherson"
+      ],
+      "map": null,
+      "explanation": "Segundo o Kyiv Independent, Kherson foi a única capital regional conquistada pela Rússia depois do início da invasão em larga escala. Dois dias depois de anunciar a retirada, o Ministério da Defesa russo informou em 11 de novembro ter concluído a transferência das tropas para a margem esquerda (leste) do Dnipro; o Kremlin insistiu que a cidade continuava “parte da Rússia”. Em 12 de outubro de 2022, a Assembleia Geral da ONU havia condenado a “tentativa de anexação ilegal” de Donetsk, Kherson, Luhansk e Zaporíjia por 143 votos a 5, com 35 abstenções; o Brasil votou a favor.",
+      "context": "Com a retirada, o Dnipro passou a separar as forças dos dois lados no sul da Ucrânia, e a margem leste da região de Kherson, vizinha da Crimeia, ficou sob controle russo.",
+      "hints": [
+        "Fica perto da foz do rio que atravessa Kiev.",
+        "A região que leva seu nome faz divisa com a Crimeia."
+      ],
+      "primary_concept_id": "city:kherson",
+      "secondary_concept_ids": [
+        "concept:guerra-russia-ucrania",
+        "event:anexacao-de-quatro-regioes-ucranianas-2022"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "city:kherson",
+        "river:dnieper",
+        "country:UKR",
+        "country:RUS",
+        "peninsula:crimean-peninsula",
+        "event:anexacao-de-quatro-regioes-ucranianas-2022",
+        "event:invasao-russa-da-ucrania-2022"
+      ],
+      "sources": [
+        {
+          "title": "Kherson chronicle: from quick fall to liberation",
+          "organization": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/kherson-chronicle-from-quick-fall-to-liberation/",
+          "accessed": "2026-12-01",
+          "supports": "Ocupação em 2/3/2022; única capital regional tomada após fev./2022; anexação no fim de setembro; retomada em 11/11/2022"
+        },
+        {
+          "title": "Russia Says Withdrawal From Ukraine's Kherson Completed",
+          "organization": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2022/11/11/russia-says-withdrawal-from-ukraines-kherson-completed-a79353",
+          "published": "2022-11-11",
+          "accessed": "2026-12-01",
+          "supports": "Conclusão da retirada para a margem esquerda (leste) do Dnipro em 11/11/2022, dois dias após o anúncio; declaração de Peskov; anexação das quatro regiões"
+        },
+        {
+          "title": "UN condemns Russia's annexation move: How did countries vote?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2022/10/13/un-condemns-russias-annexations-in-ukraine-how-countries-voted",
+          "published": "2022-10-13",
+          "accessed": "2026-12-01",
+          "supports": "Resolução de 12/10/2022: 143 a favor, 5 contra, 35 abstenções; Brasil a favor"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Datas conferidas no Kyiv Independent e no Moscow Times (11/11/2022); votação e voto brasileiro na Al Jazeera (13/10/2022). A afirmação de 'única capital regional' vem atribuída ao Kyiv Independent porque depende de como se classificam centros administrativos provisórios."
+    },
+    {
+      "id": "q-hist-0101",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Em 5 de dezembro de 1994, ao aderir ao Tratado de Não Proliferação como Estado sem armas nucleares, a Ucrânia — que herdara da URSS o terceiro maior arsenal nuclear do mundo — recebeu, no Memorando de Budapeste, garantias de segurança de quais três potências nucleares signatárias?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:USA",
+        "country:GBR",
+        "country:RUS"
+      ],
+      "map": null,
+      "explanation": "Estados Unidos, Reino Unido e Rússia se comprometeram a respeitar a independência, a soberania e as fronteiras existentes da Ucrânia e a não recorrer à ameaça ou ao uso da força contra ela. Em troca, a Ucrânia transferiu todas as ogivas para a Rússia; a última remessa saiu em 1º de junho de 1996. O memorando era um compromisso político, não um tratado com mecanismo de aplicação.",
+      "context": "Em 2014, EUA, Reino Unido e Ucrânia acusaram a Rússia de violar “flagrantemente” as garantias ao anexar a Crimeia; Moscou respondeu que elas valiam para o governo “legítimo” de Kiev. O caso pesa até hoje no debate sobre o valor de garantias de segurança sem obrigação de defesa.",
+      "hints": [
+        "Todos são membros permanentes do Conselho de Segurança da ONU.",
+        "Um deles recebeu as ogivas ucranianas."
+      ],
+      "primary_concept_id": "concept:memorando-de-budapeste",
+      "secondary_concept_ids": [
+        "concept:nao-proliferacao-nuclear",
+        "concept:dissolucao-da-urss"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:USA",
+        "country:GBR",
+        "country:RUS",
+        "country:UKR",
+        "event:anexacao-da-crimeia-2014"
+      ],
+      "sources": [
+        {
+          "title": "Ukraine, Nuclear Weapons, and Security Assurances at a Glance",
+          "organization": "Arms Control Association",
+          "url": "https://www.armscontrol.org/factsheets/ukraine-nuclear-weapons",
+          "accessed": "2026-12-01",
+          "supports": "Data e signatários (EUA, Rússia, Reino Unido); conteúdo das garantias; caráter político; 3º maior arsenal; última transferência em 1/6/1996; acusação de violação em 2014 e resposta russa"
+        },
+        {
+          "title": "The Budapest Memorandum at 25: Between Past and Future (Mariana Budjeryn e Matthew Bunn)",
+          "organization": "Belfer Center for Science and International Affairs — Harvard Kennedy School",
+          "url": "https://www.belfercenter.org/publication/budapest-memorandum-25-between-past-and-future",
+          "published": "2020-03",
+          "accessed": "2026-12-01",
+          "supports": "EUA, Reino Unido e Rússia como garantidores, em Budapeste, em 5/12/1994"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferido na ficha da Arms Control Association e no estudo do Belfer Center (2020). O enunciado se limita aos três signatários do memorando."
+    },
+    {
+      "id": "q-hist-0102",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Em fevereiro de 1954, o Presidium do Soviete Supremo da URSS transferiu a província (óblast) da Crimeia para a RSS da Ucrânia, invocando o 300º aniversário da união da Ucrânia com a Rússia (Tratado de Pereiaslav). De qual república soviética — hoje um Estado independente — a Crimeia fazia parte até então?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:RUS"
+      ],
+      "map": null,
+      "explanation": "O decreto de 19 de fevereiro de 1954 transferiu a Crimeia da República Socialista Federativa Soviética da Rússia (RSFSR) — da qual fazia parte desde 1783 — para a Ucrânia soviética, citando laços econômicos, proximidade territorial e o aniversário de 1654. O historiador Mark Kramer argumenta que a transferência seguiu a Constituição soviética de 1936 e que a Rússia aceitou as fronteiras ucranianas de 1991 nos acordos de Belavezha e no Memorando de Budapeste.",
+      "context": "A decisão parecia administrativa enquanto a URSS existia, mas ganhou peso em 1991, quando as fronteiras entre repúblicas viraram fronteiras internacionais. Em 2014, publicações oficiais russas apresentaram a anexação da península como “correção de um erro histórico”.",
+      "hints": [
+        "Era a maior das repúblicas da União Soviética.",
+        "A península pertencia a ela desde o fim do século XVIII."
+      ],
+      "primary_concept_id": "concept:transferencia-da-crimeia-1954",
+      "secondary_concept_ids": [
+        "peninsula:crimean-peninsula",
+        "concept:dissolucao-da-urss"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:RUS",
+        "country:UKR",
+        "peninsula:crimean-peninsula",
+        "treaty:acordo-de-belavezha",
+        "event:anexacao-da-crimeia-2014"
+      ],
+      "sources": [
+        {
+          "title": "Why Did Russia Give Away Crimea Sixty Years Ago? (Mark Kramer) — CWIHP e-Dossier No. 47",
+          "organization": "Wilson Center",
+          "url": "https://www.wilsoncenter.org/publication/why-did-russia-give-away-crimea-sixty-years-ago",
+          "published": "2014-03-19",
+          "accessed": "2026-12-01",
+          "supports": "Aprovação pelo Presidium em 19/2/1954; da RSFSR para a RSS da Ucrânia; parte da Rússia desde 1783; justificativas oficiais; constitucionalidade; aceitação russa das fronteiras em 1991 e 1994"
+        },
+        {
+          "title": "The Gift of Crimea — Seventeen Moments in Soviet History (Lewis Siegelbaum)",
+          "organization": "Michigan State University / Macalester College",
+          "url": "https://soviethistory.msu.edu/1954/gift-of-crimea/",
+          "accessed": "2026-12-01",
+          "supports": "Decreto de 19/2/1954 transferindo o óblast da Crimeia da RSFSR para a RSS da Ucrânia; referência ao 300º aniversário de Pereiaslav"
+        },
+        {
+          "title": "Armed conflict in Ukraine: Chronological timeline of the implementation of the Minsk agreements (V. L. Lukichev)",
+          "organization": "Geneva Centre for Security Sector Governance (DCAF)",
+          "url": "https://dcaf.ch/sites/default/files/publications/documents/ArmedConflictUkraine_TimelineMinskAgreements_EN_Mar2022.pdf",
+          "published": "2022-03",
+          "accessed": "2026-12-01",
+          "supports": "Publicações oficiais russas trataram a anexação de 2014 como 'correção de erro histórico'"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferido no dossiê de Mark Kramer (Wilson Center, 2014) e no Seventeen Moments in Soviet History; enquadramento russo de 2014 na cronologia do DCAF. A resposta 'Rússia' corresponde à RSFSR, cuja sucessora é a Federação Russa."
+    },
+    {
+      "id": "q-hist-0103",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Ordene cronologicamente, do mais antigo ao mais recente, estes marcos do conflito entre Rússia e Ucrânia: (a) a derrubada do voo MH17 da Malaysia Airlines, atingido por um míssil Buk sobre o leste ucraniano; (b) a incorporação formal da Crimeia e de Sebastopol à Federação Russa; (c) os protestos do Euromaidan, iniciados quando o governo Yanukovych suspendeu os preparativos do acordo de associação com a UE; (d) a invasão em larga escala anunciada como “operação militar especial”; (e) os acordos firmados em Minsk, culminando no pacote “Minsk II”, após uma cúpula do Formato Normandia.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": [
+        "event",
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "event:euromaidan",
+        "event:anexacao-da-crimeia-2014",
+        "event:derrubada-do-voo-mh17",
+        "treaty:acordos-de-minsk",
+        "event:invasao-russa-da-ucrania-2022"
+      ],
+      "map": null,
+      "explanation": "Os protestos começaram em 21 de novembro de 2013 e culminaram na saída de Yanukovych de Kiev na noite de 21 para 22 de fevereiro de 2014. Em 18 de março de 2014, após um referendo em 16 de março, a Rússia incorporou a Crimeia e Sebastopol; em 17 de julho, o MH17 foi derrubado sobre o leste da Ucrânia, matando 298 pessoas. O Protocolo de Minsk (5 de setembro de 2014) e o Minsk II (12 de fevereiro de 2015) tentaram conter a guerra no Donbas, sem resolvê-la; em 24 de fevereiro de 2022, a Rússia lançou a ofensiva em larga escala.",
+      "context": "A sequência mostra que a guerra de 2022 não começou do zero: ela escalou um conflito armado que já durava oito anos na Crimeia e no Donbas.",
+      "hints": [
+        "O primeiro item começou na Praça da Independência, em Kiev, no fim de 2013.",
+        "Os acordos de Minsk vieram depois do desastre aéreo."
+      ],
+      "primary_concept_id": "concept:guerra-russia-ucrania",
+      "secondary_concept_ids": [
+        "event:anexacao-da-crimeia-2014",
+        "treaty:acordos-de-minsk",
+        "organization:formato-normandia"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "event:euromaidan",
+        "event:anexacao-da-crimeia-2014",
+        "event:derrubada-do-voo-mh17",
+        "treaty:acordos-de-minsk",
+        "event:invasao-russa-da-ucrania-2022",
+        "country:UKR",
+        "country:RUS",
+        "peninsula:crimean-peninsula",
+        "city:sevastopol",
+        "organization:formato-normandia"
+      ],
+      "sources": [
+        {
+          "title": "Armed conflict in Ukraine: Chronological timeline of the implementation of the Minsk agreements (V. L. Lukichev)",
+          "organization": "Geneva Centre for Security Sector Governance (DCAF)",
+          "url": "https://dcaf.ch/sites/default/files/publications/documents/ArmedConflictUkraine_TimelineMinskAgreements_EN_Mar2022.pdf",
+          "published": "2022-03",
+          "accessed": "2026-12-01",
+          "supports": "Euromaidan desde 21/11/2013; saída de Yanukovych em 21–22/2/2014; referendo de 16/3 e incorporação de 18/3/2014; MH17 em 17/7/2014; Protocolo de Minsk em 5/9/2014; Minsk II em 12/2/2015 após cúpula do Formato Normandia"
+        },
+        {
+          "title": "Dutch Safety Board: Buk surface-to-air missile system caused MH17 crash",
+          "organization": "Onderzoeksraad voor Veiligheid (Dutch Safety Board)",
+          "url": "https://www.onderzoeksraad.nl/en/page/6931/dutch-safety-board-buk-surface-to-air-missile-system-caused-mh17-crash",
+          "published": "2015-10",
+          "accessed": "2026-12-01",
+          "supports": "MH17 derrubado em 17/7/2014 sobre o leste da Ucrânia por míssil de sistema Buk; 298 mortos"
+        },
+        {
+          "title": "As Security Council meets on Ukraine crisis, Russia announces start of 'special military operation'",
+          "organization": "UN News (Nações Unidas)",
+          "url": "https://news.un.org/en/story/2022/02/1112592",
+          "published": "2022-02-24",
+          "accessed": "2026-12-01",
+          "supports": "Anúncio da 'operação militar especial' em 24/2/2022"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Datas conferidas na cronologia do DCAF (mar./2022), no relatório do Dutch Safety Board e na UN News (24/2/2022). Ordem inequívoca: nov./2013 < mar./2014 < jul./2014 < set./2014–fev./2015 < fev./2022."
+    },
+    {
+      "id": "q-hist-0104",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Ordene cronologicamente, da primeira à última, as declarações de independência destes Estados que se separaram da Iugoslávia (ou do que restou dela): Bósnia e Herzegovina, Montenegro, Eslovênia e Macedônia do Norte (então República da Macedônia).",
+      "answer_type": "ordered_sequence",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:SVN",
+        "country:MKD",
+        "country:BIH",
+        "country:MNE"
+      ],
+      "map": null,
+      "explanation": "A Eslovênia, junto com a Croácia, declarou a independência em 25 de junho de 1991. A Macedônia seguiu após um referendo em setembro de 1991, e a Bósnia e Herzegovina em 1992, depois de um referendo boicotado pelos sérvios bósnios — prelúdio da guerra que só terminaria em Dayton (1995). Sérvia e Montenegro formaram em 1992 a República Federal da Iugoslávia; Montenegro só se separou após o referendo de 21 de maio de 2006, aprovado por 55,5% (acima do limiar de 55% fixado pela UE), proclamando a independência em 3 de junho de 2006.",
+      "context": "O Kosovo, que declarou independência em 2008, fica fora da lista: o Brasil não reconhece essa independência, e o jogo trata o território como parte da Sérvia. As separações em cadeia ajudam a entender por que os Bálcãs Ocidentais ainda hoje negociam fronteiras, minorias e adesão à UE.",
+      "hints": [
+        "A primeira faz fronteira com a Itália e a Áustria.",
+        "A última só se separou no século XXI, por referendo."
+      ],
+      "primary_concept_id": "concept:dissolucao-da-iugoslavia",
+      "secondary_concept_ids": [
+        "treaty:dayton",
+        "geopolitical_region:western-balkans"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:SVN",
+        "country:MKD",
+        "country:BIH",
+        "country:MNE",
+        "country:SRB",
+        "country:HRV",
+        "territory:KOS",
+        "treaty:dayton"
+      ],
+      "sources": [
+        {
+          "title": "The Breakup of Yugoslavia, 1990–1992",
+          "organization": "Office of the Historian — Departamento de Estado dos EUA",
+          "url": "https://history.state.gov/milestones/1989-1992/breakup-yugoslavia",
+          "accessed": "2026-12-01",
+          "supports": "Eslovênia e Croácia: independência em 25/6/1991; Macedônia após referendo de setembro de 1991; Bósnia após referendo de 1992 boicotado pelos sérvios; Sérvia e Montenegro formam a RFI em 1992"
+        },
+        {
+          "title": "Montenegro proclaims independence",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2006/6/3/montenegro-proclaims-independence",
+          "published": "2006-06-03",
+          "accessed": "2026-12-01",
+          "supports": "Referendo de 21/5/2006 (55,5%, limiar de 55% da UE); proclamação em 3/6/2006; última república a se separar de Belgrado"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferido no Office of the Historian (Departamento de Estado) e na Al Jazeera (3/6/2006). A data exata da declaração bósnia varia entre fontes (março ou abril/maio de 1992), mas a ordem é inequívoca: jun./1991 < set./1991 < 1992 < 2006. Kosovo excluído conforme a política cartográfica."
+    },
+    {
+      "id": "q-hist-0105",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Em 23 de agosto de 1989, cerca de 2 milhões de pessoas formaram uma corrente humana ligando Tallinn, Riga e Vilnius — a “Via Báltica”. A data marcava o 50º aniversário de qual acordo, cujos protocolos secretos abriram caminho para a incorporação forçada dos três países bálticos à URSS?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:pacto-molotov-ribbentrop"
+      ],
+      "map": null,
+      "explanation": "O pacto entre a Alemanha nazista e a URSS foi assinado em 23 de agosto de 1939, e seus termos previam a incorporação forçada de Estônia, Letônia e Lituânia à União Soviética. A corrente humana, mantida por 15 minutos a partir das 19h, queria forçar as autoridades soviéticas a reconhecer a existência do pacto e de seus protocolos secretos.",
+      "context": "Essa memória ajuda a entender por que Estônia, Letônia e Lituânia aderiram à OTAN já em 2004 e hoje estão entre os membros mais expostos na fronteira com a Rússia.",
+      "hints": [
+        "Foi assinado em Moscou pouco antes da invasão alemã da Polônia.",
+        "Leva o nome dos dois chanceleres que o assinaram."
+      ],
+      "primary_concept_id": "treaty:pacto-molotov-ribbentrop",
+      "secondary_concept_ids": [
+        "concept:dissolucao-da-urss",
+        "concept:paises-balticos"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "treaty:pacto-molotov-ribbentrop",
+        "country:EST",
+        "country:LVA",
+        "country:LTU",
+        "country:RUS",
+        "country:DEU"
+      ],
+      "sources": [
+        {
+          "title": "Thirty years since Baltic Way joined Estonia, Latvia, Lithuania",
+          "organization": "ERR News (radiodifusão pública da Estônia)",
+          "url": "https://news.err.ee/973049/thirty-years-since-baltic-way-joined-estonia-latvia-lithuania",
+          "published": "2019-08-23",
+          "accessed": "2026-12-01",
+          "supports": "Data, cerca de 2 milhões de participantes, ligação Tallinn–Riga–Vilnius, 15 minutos a partir das 19h; 50º aniversário do pacto de 23/8/1939, cujos termos previam a incorporação forçada dos bálticos; objetivo de forçar o reconhecimento dos protocolos secretos"
+        },
+        {
+          "title": "NATO member countries",
+          "organization": "OTAN (nato.int)",
+          "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+          "accessed": "2026-12-01",
+          "supports": "Estônia, Letônia e Lituânia membros da OTAN desde 2004"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferido na ERR News (23/8/2019) e na página de membros da OTAN. A estimativa de participantes varia entre fontes (de mais de 1 milhão a 2 milhões); o enunciado usa 'cerca de 2 milhões', número da ERR."
+    },
+    {
+      "id": "q-hist-0106",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Depois da eleição presidencial de 9 de agosto de 2020 em Belarus, na qual Aleksandr Lukashenko foi declarado vencedor com cerca de 80% dos votos, a candidata oposicionista Sviatlana Tsikhanouskaya rejeitou o resultado e deixou o país em 11 de agosto. Para qual país vizinho ela foi?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:LTU"
+      ],
+      "map": null,
+      "explanation": "O chanceler lituano Linas Linkevičius anunciou que ela estava “em segurança” na Lituânia, enquanto a repressão aos protestos levava milhares de pessoas à prisão. Vilnius, a cerca de 170 km de Minsk, já abrigava instituições bielorrussas no exílio, como a Universidade Europeia de Humanidades, fechada por Lukashenko em 2004, e ativistas chegaram a propor que o país abrigasse um governo bielorrusso no exílio liderado por ela.",
+      "context": "Desde a crise de 2020, Minsk estreitou a aliança militar com Moscou: em dezembro de 2025, a Rússia pôs em serviço em Belarus o míssil hipersônico Oreshnik, num país que faz fronteira com membros da OTAN e com a Ucrânia.",
+      "hints": [
+        "É membro da OTAN e da UE e tem cerca de 680 km de fronteira com Belarus.",
+        "Sua capital fica a cerca de 170 km de Minsk."
+      ],
+      "primary_concept_id": "country:LTU",
+      "secondary_concept_ids": [
+        "concept:crise-belarus-2020",
+        "country:BLR"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:LTU",
+        "country:BLR",
+        "country:RUS",
+        "country:POL",
+        "country:LVA"
+      ],
+      "sources": [
+        {
+          "title": "Belarusian challenger leaves the country amid protests",
+          "organization": "PBS NewsHour (Associated Press)",
+          "url": "https://www.pbs.org/newshour/world/belarusian-challenger-leaves-the-country-amid-protests",
+          "published": "2020-08-11",
+          "accessed": "2026-12-01",
+          "supports": "Eleição de 9/8/2020, resultado oficial (80% x 10%), rejeição pela candidata, saída em 11/8 para a Lituânia anunciada por Linkevičius, prisões em massa"
+        },
+        {
+          "title": "Beleaguered Belarus Opposition Finds Baltic Refuge",
+          "organization": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2020/08/12/beleaguered-belarus-opposition-finds-baltic-refuge-a71126",
+          "published": "2020-08-12",
+          "accessed": "2026-12-01",
+          "supports": "Lituânia, membro da OTAN com 680 km de fronteira com Belarus; Vilnius a ~170 km de Minsk; universidade no exílio; proposta de governo no exílio"
+        },
+        {
+          "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions",
+          "published": "2025-12-31",
+          "accessed": "2026-12-01",
+          "supports": "Sistemas Oreshnik em serviço em Belarus (dez./2025); Belarus faz fronteira com membros da OTAN e com a Ucrânia"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferido na PBS/AP (11/8/2020), no Moscow Times (12/8/2020) e na Al Jazeera (31/12/2025). As circunstâncias da saída (escolha própria ou pressão) são contestadas e não são objeto da pergunta."
+    },
+    {
+      "id": "q-phys-0101",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Ordene, do Mar Negro ao Mar Egeu, os três corpos d'água que um navio atravessa pelos chamados Estreitos Turcos — a única ligação marítima entre o Mar Negro e o Mediterrâneo.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": [
+        "strait",
+        "sea",
+        "channel"
+      ],
+      "correct_entity_ids": [
+        "strait:bosporus",
+        "sea:sea-of-marmara",
+        "channel:dardanelles"
+      ],
+      "map": null,
+      "explanation": "Saindo do Mar Negro, o navio entra no Bósforo, atravessa o Mar de Mármara — mar interior cercado por território turco — e sai pelo Dardanelos rumo ao Egeu. O sistema todo tem cerca de 320 km (200 milhas) e separa a parte europeia da Turquia (Trácia) da asiática (Anatólia).",
+      "context": "Pela Convenção de Montreux (1936), a Turquia regula a passagem de navios de guerra por esse sistema; desde 2022, isso limita o reforço naval de beligerantes no Mar Negro durante a guerra na Ucrânia.",
+      "hints": [
+        "O primeiro trecho atravessa a maior cidade da Turquia.",
+        "O último desemboca perto das ruínas de Troia."
+      ],
+      "primary_concept_id": "concept:estreitos-turcos",
+      "secondary_concept_ids": [
+        "treaty:convencao-de-montreux",
+        "concept:gargalos-maritimos"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:europa",
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "strait:bosporus",
+        "sea:sea-of-marmara",
+        "channel:dardanelles",
+        "sea:black-sea",
+        "sea:aegean-sea",
+        "country:TUR",
+        "treaty:convencao-de-montreux"
+      ],
+      "sources": [
+        {
+          "title": "Straits, Turkish (J. C. Hurewitz) — Encyclopedia of the Modern Middle East and North Africa",
+          "organization": "Encyclopedia.com",
+          "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/straits-turkish",
+          "accessed": "2026-12-01",
+          "supports": "Sequência Mar Negro–Bósforo–Mar de Mármara (interior)–Dardanelos–Egeu; sistema de cerca de 200 milhas"
+        },
+        {
+          "title": "Turkey dubs Russia invasion of Ukraine 'war' in shift of rhetoric",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2022/2/27/turkey-calls-russia-invasion-of-ukraine-war-eyes-sea-movements",
+          "published": "2022-02-27",
+          "accessed": "2026-12-01",
+          "supports": "Aplicação da Convenção de Montreux à passagem de navios de guerra em 2022"
+        },
+        {
+          "title": "Closing the Turkish Straits in Times of War (Raul Pedrozo)",
+          "organization": "Lieber Institute for Law & Warfare — West Point (Articles of War)",
+          "url": "https://lieber.westpoint.edu/closing-turkish-straits-war/",
+          "published": "2022-03-03",
+          "accessed": "2026-12-01",
+          "supports": "Efeito das restrições de 2022 sobre navios de guerra dos beligerantes"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Ordem e extensão conferidas no verbete de J. C. Hurewitz (Encyclopedia.com); contexto de 2022 na Al Jazeera e no Lieber Institute. Ordem espacial inequívoca."
+    },
+    {
+      "id": "q-phys-0102",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "O Mar de Aral, entre o Cazaquistão e o Uzbequistão, já foi o quarto maior lago do mundo. Quais dois rios, desviados pela URSS a partir dos anos 1960 para irrigar algodão e outras culturas, deixaram de alimentá-lo, provocando seu colapso?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "river"
+      ],
+      "correct_entity_ids": [
+        "river:amu-darya",
+        "river:syr-dar"
+      ],
+      "accepted_alternatives": [
+        [
+          "river:amu-darya-1159113673",
+          "river:syr-dar"
+        ]
+      ],
+      "map": null,
+      "explanation": "Os canais de irrigação soviéticos nas planícies áridas do Cazaquistão, do Uzbequistão e do Turcomenistão desviaram o Amu Dária e o Sir Dária, e o lago encolheu até se partir em uma porção norte e outra sul. Em 2014, o lobo oriental do Aral do Sul secou completamente. No Cazaquistão, a barragem de Kok-Aral (2005), financiada com o Banco Mundial, isolou o Aral do Norte, cujo nível e cuja pesca se recuperaram — à custa de reduzir ainda mais a água que segue para o sul.",
+      "context": "O Aral é o caso mais conhecido de como decisões soviéticas sobre água ainda moldam a Ásia Central: os mesmos rios, compartilhados por vários países, seguem no centro das disputas entre agricultura irrigada a jusante e usos a montante.",
+      "hints": [
+        "Os nomes de ambos terminam com uma palavra de origem persa que significa “rio”.",
+        "Um deles marca parte da fronteira entre o Afeganistão e os países ex-soviéticos ao norte."
+      ],
+      "primary_concept_id": "concept:mar-de-aral",
+      "secondary_concept_ids": [
+        "concept:desastres-ambientais-sovieticos",
+        "concept:disputas-por-agua"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "river:amu-darya",
+        "river:syr-dar",
+        "lake:north-aral-sea",
+        "lake:south-aral-sea",
+        "country:KAZ",
+        "country:UZB",
+        "country:TKM"
+      ],
+      "sources": [
+        {
+          "title": "World of Change: Shrinking Aral Sea",
+          "organization": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/",
+          "accessed": "2026-12-01",
+          "supports": "Desvio do Sir Dária e do Amu Dária nos anos 1960 para irrigar algodão; quarto maior lago; separação norte/sul; lobo oriental seco em 2014; barragem de Kok-Aral (2005) e recuperação do Aral do Norte"
+        },
+        {
+          "title": "Progress in Aral Sea Restoration",
+          "organization": "Yale Environment 360",
+          "url": "https://e360.yale.edu/digest/progress-in-aral-sea-restoration",
+          "published": "2008-08-02",
+          "accessed": "2026-12-01",
+          "supports": "Encolhimento de 75% por retiradas para irrigação de algodão; Kok-Aral, projeto do Banco Mundial com o Cazaquistão; Aral do Norte 30% maior e 40% mais profundo"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferido na série World of Change da NASA e na Yale e360 (2008). O catálogo tem dois registros do Amu Dária (mesmo ne_id); ambos são aceitos via accepted_alternatives."
+    },
+    {
+      "id": "q-phys-0103",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "O Canal da Crimeia do Norte, construído na era soviética, levava à península cerca de 85% da água que ela consumia; a Ucrânia o bloqueou em 2014, após a anexação, e forças russas destruíram essa barragem de bloqueio em fevereiro de 2022. De qual reservatório o canal capta água — esvaziado em grande parte depois que sua barragem foi destruída, em 6 de junho de 2023?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "reservoir"
+      ],
+      "correct_entity_ids": [
+        "reservoir:kakhovka"
+      ],
+      "map": null,
+      "explanation": "O reservatório de Kakhovka, no baixo Dnipro, alimentava quatro grandes redes de canais, entre elas o Canal da Crimeia do Norte. Com a destruição da barragem, cerca de 75% do reservatório se esvaziou, as tomadas d'água dos canais ficaram desconectadas e mais de 620 km² foram inundados rio abaixo. O reservatório era a principal fonte de água potável de mais de 700 mil pessoas no sul da Ucrânia.",
+      "context": "A água da Crimeia mostra como uma infraestrutura soviética virou alavanca de guerra: a Ucrânia cortou o fornecimento em 2014 e, dois dias após o início da invasão de 2022, forças russas o restabeleceram.",
+      "hints": [
+        "Fica no rio que atravessa Kiev.",
+        "A barragem fica na região de Kherson, junto a uma cidade que lhe dá o nome."
+      ],
+      "primary_concept_id": "reservoir:kakhovka",
+      "secondary_concept_ids": [
+        "river:dnieper",
+        "peninsula:crimean-peninsula",
+        "concept:agua-como-arma"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa"
+      ],
+      "entity_ids": [
+        "reservoir:kakhovka",
+        "river:dnieper",
+        "peninsula:crimean-peninsula",
+        "country:UKR",
+        "country:RUS",
+        "city:kherson"
+      ],
+      "sources": [
+        {
+          "title": "Canals in Ukraine Are Drying Up",
+          "organization": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/canals-in-ukraine-are-drying-up-151622",
+          "published": "2023-07-27",
+          "accessed": "2026-12-01",
+          "supports": "Canal da Crimeia do Norte entre os quatro canais alimentados pelo reservatório de Kakhovka, no Dnipro; rompimento de 6/6/2023; ~75% do reservatório drenado; tomadas desconectadas"
+        },
+        {
+          "title": "Kakhovka Dam destruction, one year on",
+          "organization": "Nações Unidas na Ucrânia",
+          "url": "https://ukraine.un.org/en/node/270890",
+          "published": "2024-06-06",
+          "accessed": "2026-12-01",
+          "supports": "Mais de 620 km² inundados; reservatório era a principal fonte de água potável de mais de 700 mil pessoas"
+        },
+        {
+          "title": "Russia has achieved at least one of its war goals: Return Ukraine's water to Crimea (Jason Beaubien, NPR; republicado pela KPBS)",
+          "organization": "NPR / KPBS",
+          "url": "https://www.kpbs.org/news/international/2022/06/12/russia-has-achieved-at-least-one-of-its-war-goals-return-ukrainian-water-to-crimea",
+          "published": "2022-06-12",
+          "accessed": "2026-12-01",
+          "supports": "~85% da água da Crimeia vinha do continente; bloqueio ucraniano após 2014; forças russas explodiram a barragem de bloqueio dois dias após o início da invasão"
+        },
+        {
+          "title": "North Crimean Canal Fills With Water After Russian Forces Destroyed Dam",
+          "organization": "The Moscow Times",
+          "url": "https://themoscowtimes.com/2022/03/04/north-crimean-canal-fills-with-water-after-russian-forces-destroyed-dam-a76755",
+          "published": "2022-03-04",
+          "accessed": "2026-12-01",
+          "supports": "Canal construído em 1975 levava água do Dnipro; 85% da água da Crimeia (estudo de 2015); Ucrânia represou o canal após 2014; enchimento em março de 2022"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Conferido na NASA Earth Observatory (27/7/2023), na ONU na Ucrânia (6/6/2024), na NPR/KPBS (12/6/2022) e no Moscow Times (4/3/2022). A autoria da destruição da barragem de Kakhovka é contestada e não é objeto da pergunta."
+    }
+  ]
+}

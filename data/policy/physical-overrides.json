@@ -18,6 +18,7 @@
     "river:panama-canal": { "type": "canal", "aliases": ["Panamá (canal)"] },
     "channel:kennedy-channel": { "name": "Canal Kennedy" },
     "gulf:gulf-of-honduras": { "name": "Golfo de Honduras", "aliases": ["Golfo das Honduras"] },
+    "peak:mount-hermon": { "name": "Monte Hermon", "aliases": ["Jabal al-Shaykh", "Jebel esh-Sheikh", "Har Hermon"] },
     "gulf:rio-de-la-plata": { "aliases": ["Estuário do Prata", "Río de la Plata", "River Plate"] }
   }
 }

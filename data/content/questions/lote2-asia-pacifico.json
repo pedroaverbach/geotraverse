@@ -1,0 +1,1916 @@
+{
+  "questions": [
+    {
+      "id": "q-geopol-0401",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "O Banco Second Thomas (Ayungin, para Manila; Ren’ai Jiao, para Pequim), onde a Marinha filipina encalhou de propósito o velho navio BRP Sierra Madre em 1999 para servir de posto avançado, foi palco de choques entre a guarda costeira chinesa e missões filipinas de reabastecimento em 2023–2024. Em qual arquipélago disputado do Mar da China Meridional ele fica?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "archipelago"
+      ],
+      "correct_entity_ids": [
+        "archipelago:spratly-islands"
+      ],
+      "map": null,
+      "explanation": "O Second Thomas fica nas Spratly, arquipélago reivindicado no todo ou em parte por vários países, e está dentro da zona econômica exclusiva filipina — mas também dentro da “linha de nove traços” chinesa. Desde 1999, um pequeno destacamento filipino vive no casco do Sierra Madre e depende de reabastecimentos que a guarda costeira chinesa passou a bloquear. Depois do choque de 17 de junho de 2024, em que um marinheiro filipino ficou ferido e a guarda costeira chinesa abordou botes filipinos, os dois governos fecharam em julho um “arranjo provisório” para os reabastecimentos, que cada lado descreve de um jeito.",
+      "context": "Segundo a AMTI/CSIS, as Filipinas fizeram 13 missões de rodízio e reabastecimento entre julho de 2024 e março de 2026 sem incidentes perigosos; o CFR registra novos choques em Second Thomas e Scarborough em julho de 2026. É um dos pontos em que um incidente pode envolver o tratado de defesa mútua entre Filipinas e EUA.",
+      "hints": [
+        "Não é o arquipélago das Paracel, controlado inteiramente pela China desde 1974.",
+        "Fica a oeste da ilha filipina de Palawan."
+      ],
+      "primary_concept_id": "archipelago:spratly-islands",
+      "secondary_concept_ids": [
+        "conflict:south-china-sea-disputes",
+        "concept:zona-economica-exclusiva",
+        "concept:reivindicacao-vs-controle"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "archipelago:spratly-islands",
+        "country:PHL",
+        "country:CHN",
+        "sea:south-china-sea",
+        "conflict:south-china-sea-disputes",
+        "island:palawan-island"
+      ],
+      "sources": [
+        {
+          "title": "Second Thomas Shoal: deal or no deal?",
+          "organization": "Radio Free Asia",
+          "url": "https://www.rfa.org/english/news/southchinasea/china-philippines-second-thomas-shoal-07222024043003.html",
+          "published": "2024-07-22",
+          "accessed": "2026-12-01",
+          "supports": "Nomes Ayungin/Ren’ai Jiao; Sierra Madre encalhado de propósito em 1999; feição dentro da ZEE filipina e da linha de nove traços; incidente de 17/6/2024; arranjo provisório de 21/7/2024 com versões divergentes"
+        },
+        {
+          "title": "Divergence and Tacit Understanding in the China-Philippines Provisional Arrangement at Second Thomas Shoal",
+          "organization": "Asia Maritime Transparency Initiative (CSIS)",
+          "url": "https://amti.csis.org/divergence-and-tacit-understanding-in-the-china-philippines-provisional-arrangement-at-second-thomas-shoal/",
+          "published": "2026-03-23",
+          "accessed": "2026-12-01",
+          "supports": "Second Thomas nas Spratly; encalhe de 1999; 13 missões sem encontros perigosos até 4/3/2026 (versão filipina)"
+        },
+        {
+          "title": "Territorial Disputes in the South China Sea — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/territorial-disputes-south-china-sea",
+          "accessed": "2026-12-01",
+          "supports": "Reabastecimentos do Sierra Madre; táticas da guarda costeira chinesa desde 2023; choques em Scarborough e Second Thomas em julho de 2026"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Localização nas Spratly conferida na AMTI (mar./2026); fatos de 1999 e de 2024 conferidos na RFA e na AMTI; desdobramentos de 2026 no CFR (atualizado em 2026). O enunciado pergunta pela localização, que é estável. O ferimento do marinheiro é descrito sem detalhes porque as fontes variam."
+    },
+    {
+      "id": "q-geopol-0402",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual estreito, entre Taiwan e o norte das Filipinas, liga o Mar da China Meridional ao Mar das Filipinas e ao Pacífico — rota de submarinos chineses e passagem-chave em qualquer conflito por Taiwan — e recebeu pela primeira vez mísseis antinavio dos fuzileiros navais dos EUA (sistema NMESIS), levados às ilhas Batanes no exercício Balikatan de 2025?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "strait",
+        "channel"
+      ],
+      "correct_entity_ids": [
+        "strait:luzon-strait"
+      ],
+      "map": null,
+      "explanation": "O Estreito de Luzon separa Taiwan do arquipélago filipino de Batanes e do norte de Luzon. Por ele passam navios e submarinos que saem do Mar da China Meridional para o Mar das Filipinas e o Pacífico, e é também o caminho da Marinha dos EUA no sentido inverso. Em 2023, as Filipinas abriram aos EUA quatro novos locais pelo Acordo de Cooperação de Defesa Reforçada (EDCA), incluindo bases nas províncias de Cagayan e Isabela, voltadas para Taiwan; em 2025, lançadores NMESIS foram levados a Batanes para simular ataques a navios no estreito.",
+      "context": "Com os estreitos de Taiwan e de Malaca, é um dos gargalos marítimos que definem a geografia militar do Leste Asiático: pelo Estreito de Luzon passa parte da dissuasão nuclear chinesa baseada em submarinos.",
+      "hints": [
+        "Fica ao sul de Taiwan, e não entre Taiwan e o continente chinês.",
+        "As ilhas Batanes, as mais setentrionais das Filipinas, ficam nele."
+      ],
+      "primary_concept_id": "strait:luzon-strait",
+      "secondary_concept_ids": [
+        "concept:gargalos-maritimos",
+        "concept:aliancas-militares"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "strait:luzon-strait",
+        "country:TWN",
+        "country:PHL",
+        "country:USA",
+        "country:CHN",
+        "island:luzon",
+        "island:taiwan",
+        "archipelago:babuyan-island",
+        "sea:south-china-sea",
+        "sea:philippine-sea",
+        "strait:taiwan-strait"
+      ],
+      "sources": [
+        {
+          "title": "USMC Anti-Ship Missile Deployment To Highly Strategic Luzon Strait Is Unprecedented",
+          "organization": "The War Zone (TWZ)",
+          "url": "https://www.twz.com/air/usmc-anti-ship-missile-deployment-to-highly-strategic-luzon-strait-is-unprecedented",
+          "published": "2025-04-21",
+          "accessed": "2026-12-01",
+          "supports": "Estreito entre Taiwan e Filipinas que liga o Mar da China Meridional ao Mar das Filipinas e ao Pacífico; rota de submarinos nucleares chineses e da Marinha dos EUA; primeira implantação de mísseis antinavio dos fuzileiros"
+        },
+        {
+          "title": "Marines, Army deploying missile systems to Luzon Strait",
+          "organization": "Military Times",
+          "url": "https://militarytimes.com/news/your-marine-corps/2025/05/28/marines-army-deploying-missile-systems-to-luzon-strait",
+          "published": "2025-05-28",
+          "accessed": "2026-12-01",
+          "supports": "Estreito entre Luzon e Taiwan; Batanes como território mais setentrional das Filipinas; NMESIS chegou a Basco e Batan no Balikatan 2025"
+        },
+        {
+          "title": "Philippines announces locations of 4 bases to be used by US army",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2023/4/3/philippines-announces-locations-of-4-bases-to-be-used-by-us-army",
+          "published": "2023-04-03",
+          "accessed": "2026-12-01",
+          "supports": "Quatro novos locais do EDCA em Isabela e Cagayan (voltados para Taiwan) e Palawan, somando nove"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Geografia e papel estratégico conferidos na TWZ; implantação em Batanes na Military Times; locais do EDCA na Al Jazeera. A largura do estreito foi omitida porque as fontes divergem (250 km vs. ~220 milhas)."
+    },
+    {
+      "id": "q-geopol-0403",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 28 de abril de 2025, qual país confirmou pela primeira vez ter enviado soldados para lutar ao lado da Rússia na retomada da região russa de Kursk — invadida em parte por forças ucranianas no verão de 2024 —, invocando o tratado de defesa mútua assinado com Moscou em junho de 2024?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:PRK"
+      ],
+      "map": null,
+      "explanation": "A Coreia do Norte reconheceu o envio dois dias depois de o chefe do Estado-Maior russo, Valery Gerasimov, anunciar a retomada de Kursk e elogiar os soldados norte-coreanos; a Ucrânia disse na época que ainda operava em partes da região. Relatos sobre a mobilização circulavam desde outubro de 2024; estimativas ucranianas falavam em até 14 mil militares, e a Coreia do Sul calculou cerca de 4 mil mortos ou feridos até março de 2025. Pyongyang citou o tratado de parceria estratégica abrangente firmado por Kim Jong Un e Vladimir Putin, que prevê ajuda militar imediata se uma das partes for atacada.",
+      "context": "O episódio liga a guerra na Ucrânia à segurança do Leste Asiático: a Coreia do Sul chamou o envio de ato criminoso, e os EUA pediram seu fim.",
+      "hints": [
+        "É um Estado sob sanções do Conselho de Segurança por seu programa nuclear.",
+        "Seu líder recebeu Vladimir Putin em junho de 2024."
+      ],
+      "primary_concept_id": "country:PRK",
+      "secondary_concept_ids": [
+        "concept:guerra-russia-ucrania",
+        "concept:aliancas-militares"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia",
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:PRK",
+        "country:RUS",
+        "country:UKR",
+        "country:KOR",
+        "treaty:tratado-russia-coreia-do-norte-2024"
+      ],
+      "sources": [
+        {
+          "title": "North Korea confirms the open secret of its troop deployment to Russia",
+          "organization": "Radio Free Asia",
+          "url": "https://www.rfa.org/english/korea/2025/04/28/north-korea-confirm-troop-russia/",
+          "published": "2025-04-28",
+          "accessed": "2026-12-01",
+          "supports": "Primeira confirmação em 28/4/2025; relatos desde outubro de 2024; tratado de defesa mútua de junho de 2024; até 14 mil soldados (Ucrânia); ~4 mil baixas (Coreia do Sul, março); reações de Seul e Washington"
+        },
+        {
+          "title": "North Korea confirms soldiers sent to fight with Russia against Ukraine",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/4/28/north-korea-confirms-soldiers-sent-to-fight-with-russia-against-ukraine",
+          "published": "2025-04-28",
+          "accessed": "2026-12-01",
+          "supports": "Declaração da Comissão Militar Central via KCNA; Gerasimov anunciou a retomada de Kursk e elogiou os norte-coreanos; Ucrânia diz que a operação continuava; tratado de parceria estratégica abrangente de junho de 2024"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Data, base jurídica e estimativas conferidas na RFA e na Al Jazeera (ambas de 28/4/2025). Os números de tropas e baixas são estimativas de governos e aparecem atribuídos."
+    },
+    {
+      "id": "q-geopol-0404",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 19 de novembro de 2026, a Corte Internacional de Justiça concluiu, por 9 votos a 6, que Mianmar cometeu genocídio contra os rohingyas nas “operações de limpeza” de 2016–2017 no norte do estado de Rakhine. Qual país africano, agindo em nome da Organização para a Cooperação Islâmica, abriu esse processo em novembro de 2019?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:GMB"
+      ],
+      "map": null,
+      "explanation": "A Gâmbia levou o caso à CIJ em 11 de novembro de 2019 com base no artigo IX da Convenção sobre o Genocídio, que permite submeter à Corte disputas sobre a responsabilidade de um Estado por genocídio; a Corte aceitou que todos os Estados-partes têm interesse comum no cumprimento da Convenção. Houve medidas provisórias em janeiro de 2020, rejeição das objeções de Mianmar em julho de 2022 e audiências de mérito em janeiro de 2026. Na sentença, a CIJ mandou Mianmar cessar as violações, dar garantias de não repetição e reparar as vítimas; segundo a Human Rights Watch, é a primeira vez que a Corte declara um país responsável por cometer genocídio.",
+      "context": "Onze Estados intervieram no processo sobre a interpretação da Convenção. A decisão pesa sobre a junta militar birmanesa num momento em que cerca de 1,2 milhão de rohingyas seguem em campos em Bangladesh.",
+      "hints": [
+        "É um país de maioria muçulmana da África Ocidental.",
+        "Seu território é uma faixa estreita ao longo de um rio, cercada pelo Senegal exceto no litoral."
+      ],
+      "primary_concept_id": "concept:corte-internacional-de-justica",
+      "secondary_concept_ids": [
+        "concept:convencao-sobre-o-genocidio",
+        "concept:rohingyas"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia",
+        "region:africa"
+      ],
+      "entity_ids": [
+        "country:GMB",
+        "country:MMR",
+        "country:BGD"
+      ],
+      "sources": [
+        {
+          "title": "ICJ – The Gambia v. Myanmar",
+          "organization": "Mecanismo Independente de Investigação para Mianmar (ONU)",
+          "url": "https://iimm.un.org/node/119",
+          "accessed": "2026-12-01",
+          "supports": "Ação de 11/11/2019 em nome dos 57 membros da OCI; artigo IX; medidas provisórias de 23/1/2020; jurisdição em 2022; audiências de 12 a 29/1/2026; sentença de 19/11/2026"
+        },
+        {
+          "title": "World Court Finds Myanmar Committed Rohingya Genocide",
+          "organization": "Human Rights Watch",
+          "url": "https://www.hrw.org/news/2026/11/19/world-court-finds-myanmar-committed-rohingya-genocide",
+          "published": "2026-11-19",
+          "accessed": "2026-12-01",
+          "supports": "Votação 9 a 6; genocídio nas operações de 2016–2017; primeira vez que a CIJ declara um país responsável por genocídio; cessação, não repetição e reparações; 11 Estados intervenientes"
+        },
+        {
+          "title": "World Court finds Myanmar responsible for Rohingya genocide in landmark ruling",
+          "organization": "Radio Free Asia",
+          "url": "https://rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/",
+          "published": "2026-11-19",
+          "accessed": "2026-12-01",
+          "supports": "Sentença de 19/11/2026 (9 a 6); argumento de Mianmar sobre ataques do ARSA; cerca de 1,2 milhão de rohingyas em campos em Bangladesh"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Cronologia processual conferida na página do IIMM (ONU); resultado e votação na HRW e na RFA. A qualificação de genocídio aparece atribuída à sentença da CIJ; a pergunta cobra o fato verificável (quem processou). O comunicado oficial da CIJ (refworld) não abriu (403)."
+    },
+    {
+      "id": "q-geopol-0405",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 24 de abril de 2021, menos de três meses depois do golpe militar em Mianmar, o general Min Aung Hlaing foi a Jacarta e aceitou um “Consenso de Cinco Pontos” (fim imediato da violência, diálogo entre as partes, enviado especial, ajuda humanitária e visita de mediação). Qual organização regional adotou esse plano e, em outubro de 2021, deixou o general fora de sua cúpula por “progresso insuficiente”?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "organization"
+      ],
+      "correct_entity_ids": [
+        "organization:asean"
+      ],
+      "map": null,
+      "explanation": "Os líderes da ASEAN se reuniram com o chefe da junta na sede do secretariado do bloco, em Jacarta, sem tratá-lo como chefe de Estado. Como a violência continuou, os chanceleres decidiram em 15 de outubro de 2021 convidar para a cúpula apenas um representante “não político” de Mianmar, alegando progresso insuficiente na aplicação do consenso. O plano previa um enviado especial da presidência rotativa, com apoio do secretário-geral, para mediar o diálogo entre todas as partes.",
+      "context": "O golpe de fevereiro de 2021 abriu uma guerra civil entre a junta, milícias de minorias étnicas e forças de resistência. Segundo o CFR, Min Aung Hlaing assumiu a presidência em abril de 2026, depois de eleições organizadas pelo próprio regime.",
+      "hints": [
+        "Mianmar é membro do bloco.",
+        "Em 2025, o bloco admitiu seu 11º membro."
+      ],
+      "primary_concept_id": "organization:asean",
+      "secondary_concept_ids": [
+        "concept:golpe-de-estado",
+        "concept:nao-interferencia"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "organization:asean",
+        "country:MMR",
+        "country:IDN"
+      ],
+      "sources": [
+        {
+          "title": "ASEAN demands ‘immediate cessation of violence’ in Myanmar",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2021/4/24/myanmar-coup-leader-in-jakarta-for-southeast-asian-summit",
+          "published": "2021-04-24",
+          "accessed": "2026-12-01",
+          "supports": "Reunião de 24/4/2021 no secretariado da ASEAN em Jacarta; presença de Min Aung Hlaing, não tratado como chefe de Estado; elementos do consenso"
+        },
+        {
+          "title": "ASEAN Leaders Meet, Call for Immediate Stop to Violence in Myanmar",
+          "organization": "Radio Free Asia",
+          "url": "https://rfa.org/english/news/myanmar/asean-junta-04242021144825.html",
+          "published": "2021-04-24",
+          "accessed": "2026-12-01",
+          "supports": "Os cinco pontos do consenso, incluindo o enviado especial com apoio do secretário-geral"
+        },
+        {
+          "title": "No invitation for Myanmar military leader at ASEAN summit",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2021/10/16/myanmar-military-government-leader-excluded-from-summit-asean",
+          "published": "2021-10-16",
+          "accessed": "2026-12-01",
+          "supports": "Decisão de 15/10/2021 de não convidar Min Aung Hlaing; “progresso insuficiente”; representante não político"
+        },
+        {
+          "title": "Rohingya Crisis in Myanmar — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar",
+          "accessed": "2026-12-01",
+          "supports": "Golpe de fevereiro de 2021; Min Aung Hlaing assumiu a presidência em abril de 2026"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Data, local e conteúdo do consenso conferidos na Al Jazeera e na RFA (abr./2021); exclusão da cúpula na Al Jazeera (out./2021); desdobramento de 2026 no CFR. O PDF oficial da ASEAN não pôde ser lido (texto comprimido)."
+    },
+    {
+      "id": "q-geopol-0406",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 26 de outubro de 2025, na cúpula de Kuala Lumpur, qual país se tornou o 11º membro da ASEAN — a primeira ampliação do bloco desde a entrada do Camboja, em 1999 —, depois de pedir adesão em 2011?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:TLS"
+      ],
+      "map": null,
+      "explanation": "Timor-Leste assinou a declaração de admissão na 47ª Cúpula da ASEAN, depois de 14 anos de candidatura e de ter recebido status de observador em 2022. A antiga colônia portuguesa foi anexada e ocupada pela Indonésia a partir de 1975 e só se tornou plenamente independente em 2002. Com a adesão, a ASEAN passou a reunir Brunei, Camboja, Filipinas, Indonésia, Laos, Malásia, Mianmar, Singapura, Tailândia, Vietnã e Timor-Leste.",
+      "context": "Com a entrada de Timor-Leste, todos os Estados soberanos do Sudeste Asiático passaram a integrar a ASEAN.",
+      "hints": [
+        "É o país mais jovem da Ásia.",
+        "Divide uma ilha com a Indonésia."
+      ],
+      "primary_concept_id": "organization:asean",
+      "secondary_concept_ids": [
+        "concept:integracao-regional",
+        "concept:descolonizacao"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "country:TLS",
+        "organization:asean",
+        "country:IDN",
+        "country:MYS",
+        "country:KHM"
+      ],
+      "sources": [
+        {
+          "title": "‘Dream realised’: East Timor becomes ASEAN’s 11th member",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/10/26/dream-realised-east-timor-becomes-aseans-11th-member",
+          "published": "2025-10-26",
+          "accessed": "2026-12-01",
+          "supports": "Admissão em 26/10/2025 na 47ª Cúpula, em Kuala Lumpur; primeiro novo membro desde o Camboja (1999); pedido de 2011; domínio português, anexação indonésia em 1975 e independência em 2002"
+        },
+        {
+          "title": "ASEAN Summit 47: Timor-Leste officially becomes ASEAN’s 11th member",
+          "organization": "Viet Nam News (Vietnam News Agency)",
+          "url": "https://vietnamnews.vn/politics-laws/1728144/asean-summit-47-timor-leste-officially-becomes-asean-s-11th-member.html",
+          "published": "2025-10-26",
+          "accessed": "2026-12-01",
+          "supports": "Declaração de admissão assinada; 11º membro; status de observador em 2022; pedido formal em 2011"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Fato datado conferido na Al Jazeera e na Viet Nam News (26/10/2025). Lista de membros conferida na mesma cobertura."
+    },
+    {
+      "id": "q-geopol-0407",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Um dia depois do ataque de 22 de abril de 2025 contra turistas em Pahalgam, na Caxemira administrada pela Índia, Nova Délhi declarou “em suspenso” qual tratado de 1960, assinado com o Paquistão e também pelo Banco Mundial, que reparte entre os dois países os rios da bacia do Indo?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:tratado-das-aguas-do-indo"
+      ],
+      "map": null,
+      "explanation": "Em 23 de abril de 2025, o Comitê de Gabinete de Segurança da Índia anunciou que o Tratado das Águas do Indo ficaria suspenso até que o Paquistão abandonasse “de forma crível e irrevogável” o apoio ao terrorismo transfronteiriço; 25 indianos e um nepalês haviam sido mortos no ataque. O Paquistão negou envolvimento, afirmou que o tratado não prevê suspensão unilateral e avisou que interromper ou desviar suas águas seria tratado como ato de guerra. Em 31 de agosto de 2026, uma Corte de Arbitragem em Haia decidiu por unanimidade que o tratado continua plenamente em vigor; a Índia, que não participou do processo, rejeitou a decisão.",
+      "context": "A crise escalou em maio de 2025, com a “Operação Sindoor” — ataques indianos a alvos no Paquistão e na Caxemira administrada pelo Paquistão — e um cessar-fogo mediado pelos EUA. A água virou instrumento de pressão entre duas potências nucleares.",
+      "hints": [
+        "Divide seis rios entre os dois países: três para cada lado.",
+        "Não é o acordo de 1972 que criou a Linha de Controle na Caxemira."
+      ],
+      "primary_concept_id": "treaty:tratado-das-aguas-do-indo",
+      "secondary_concept_ids": [
+        "concept:conflito-da-caxemira",
+        "concept:recursos-hidricos-transfronteiricos"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "treaty:tratado-das-aguas-do-indo",
+        "country:IND",
+        "country:PAK",
+        "river:indus",
+        "river:jhelum",
+        "river:chenab",
+        "river:ravi",
+        "river:beas",
+        "river:sutlej",
+        "valley:kashmir-valley",
+        "treaty:acordo-de-simla"
+      ],
+      "sources": [
+        {
+          "title": "Transcript of Special briefing by MEA (23 de abril de 2025)",
+          "organization": "Ministério das Relações Exteriores da Índia (via Embaixada da Índia em Hanói)",
+          "url": "https://www.indembassyhanoi.gov.in/page/transcript-of-special-briefing-by-mea/",
+          "published": "2025-04-23",
+          "accessed": "2026-12-01",
+          "supports": "Decisões do Comitê de Gabinete de Segurança: tratado de 1960 “em suspenso com efeito imediato” e condição imposta; 25 indianos e um nepalês mortos"
+        },
+        {
+          "title": "Pakistan rejects Indian announcement to hold Indus Waters Treaty in abeyance",
+          "organization": "Radio Pakistan",
+          "url": "https://www.radio.gov.pk/24-04-2025/pakistan-rejects-indian-announcement-to-hold-indus-waters-treaty-in-abeyance",
+          "published": "2025-04-24",
+          "accessed": "2026-12-01",
+          "supports": "Posição paquistanesa: tratado vinculante, mediado pelo Banco Mundial, sem cláusula de suspensão unilateral; desvio das águas seria ato de guerra"
+        },
+        {
+          "title": "Pakistan wins Indus waters battle at The Hague, but India threat remains",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/9/1/pakistan-wins-indus-waters-battle-at-the-hague-but-india-threat-remains",
+          "published": "2026-09-01",
+          "accessed": "2026-12-01",
+          "supports": "Decisão unânime de 31/8/2026: tratado plenamente em vigor; Índia rejeitou a corte e não participou"
+        },
+        {
+          "title": "Conflict Between India and Pakistan — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-between-india-and-pakistan",
+          "accessed": "2026-12-01",
+          "supports": "Paquistão negou envolvimento; Operação Sindoor (6/5/2025); cessar-fogo mediado pelos EUA desde maio"
+        },
+        {
+          "title": "Fact Sheet: The Indus Waters Treaty 1960 and the Role of the World Bank",
+          "organization": "Banco Mundial",
+          "url": "https://www.worldbank.org/en/region/sar/brief/fact-sheet-the-indus-waters-treaty-1960-and-the-world-bank",
+          "accessed": "2026-12-01",
+          "supports": "Tratado de 1960 assinado por Índia, Paquistão e Banco Mundial; três rios para cada país"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Versão indiana conferida no briefing oficial do MEA; versão paquistanesa na Radio Pakistan; decisão arbitral de 2026 na Al Jazeera (a nota da ASIL dá abril de 2026 para a suspensão, o que contradiz o briefing oficial de 23/4/2025 e foi tratado como erro). Pergunta formulada como fato datado; revisar o contexto se a Índia restabelecer o tratado."
+    },
+    {
+      "id": "q-geopol-0408",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 15 de junho de 2020, soldados indianos e chineses travaram no vale do Galwan, em Ladakh, o confronto mais letal em décadas na Linha de Controle Real (LAC). O vale fica junto a qual área administrada pela China e reivindicada pela Índia, ocupada pelos chineses desde a guerra de 1962?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "disputed_territory"
+      ],
+      "correct_entity_ids": [
+        "disputed_territory:aksai-chin"
+      ],
+      "map": null,
+      "explanation": "O choque, a cerca de 4.250 m de altitude, matou ao menos 20 soldados indianos, segundo o Exército da Índia; a China não divulgou suas baixas na época. O vale do Galwan encosta no Aksai Chin, planalto que a Índia reivindica e que a China ocupa desde 1962, depois de começar a construir uma estrada pela área em 1956. A LAC não é demarcada e segue em grande parte a linha de cessar-fogo de 1962, e os dois lados discordam sobre onde ela passa.",
+      "context": "Depois de quatro anos e meio de impasse militar, Índia e China concluíram em outubro de 2024 o desengajamento em Depsang e Demchok, no leste de Ladakh. A disputa tem outra frente no setor oriental, em Arunachal Pradesh, que a China reivindica como “Zangnan”.",
+      "hints": [
+        "Fica no setor ocidental da fronteira sino-indiana, não no oriental.",
+        "É um planalto de alta altitude quase despovoado."
+      ],
+      "primary_concept_id": "disputed_territory:aksai-chin",
+      "secondary_concept_ids": [
+        "concept:linha-de-controle-real",
+        "concept:reivindicacao-vs-controle"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "disputed_territory:aksai-chin",
+        "country:IND",
+        "country:CHN",
+        "mountain_range:himalayas"
+      ],
+      "sources": [
+        {
+          "title": "Why Are Chinese And Indian Troops Fighting In A Remote Himalayan Valley? (Reuters)",
+          "organization": "Radio Free Europe/Radio Liberty",
+          "url": "https://www.rferl.org/a/why-are-chinese-and-indian-troops-fighting-in-a-remote-himalayan-valley-/30675981.html",
+          "published": "2020-06-17",
+          "accessed": "2026-12-01",
+          "supports": "Galwan em Ladakh, a ~4.250 m, junto ao planalto do Aksai Chin (administrado pela China, reivindicado pela Índia); 20 mortos indianos; LAC segue a linha de cessar-fogo de 1962 e é contestada"
+        },
+        {
+          "title": "China-India Border Dispute: What to Know",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/in-brief/china-india-border-dispute-what-know",
+          "published": "2020-06-18",
+          "accessed": "2026-12-01",
+          "supports": "20 mortes indianas em 15/6/2020; China sem números; Aksai Chin ocupado desde 1962; estrada chinesa a partir de 1956; LAC não demarcada"
+        },
+        {
+          "title": "India, China complete disengagement at Depsang, Demchok; set to resume border patrolling soon",
+          "organization": "All India Radio (News on Air)",
+          "url": "https://www.newsonair.gov.in/india-china-complete-disengagement-at-depsang-demchok-set-to-resume-border-patrolling-soon",
+          "published": "2024-10-30",
+          "accessed": "2026-12-01",
+          "supports": "Desengajamento concluído em Depsang e Demchok após cerca de quatro anos e meio de tensão"
+        },
+        {
+          "title": "India slams China's renaming of places in its territory as 'vain and preposterous'",
+          "organization": "Radio Free Asia",
+          "url": "https://www.rfa.org/english/tibet/2025/05/14/china-tibet-india-arunachal-pradesh-renaming/",
+          "published": "2025-05-14",
+          "accessed": "2026-12-01",
+          "supports": "Reivindicação chinesa sobre Arunachal Pradesh como Zangnan (contexto)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Fatos de 2020 conferidos em RFE/RL (Reuters) e CFR; desengajamento de 2024 na All India Radio (fonte oficial indiana). Enunciado distingue controle (China) de reivindicação (Índia); a menção a 1962 exclui o Vale de Shaksgam, cedido pelo Paquistão em 1963."
+    },
+    {
+      "id": "q-geopol-0409",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Quase quatro anos depois de o Talibã retomar Cabul, em agosto de 2021, qual país se tornou, em 3 de julho de 2025, o primeiro a reconhecer formalmente o governo talibã, ao aceitar as credenciais de seu embaixador?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:RUS"
+      ],
+      "map": null,
+      "explanation": "A Rússia aceitou as credenciais do novo embaixador afegão depois de, em abril de 2025, tirar o Talibã de sua lista de organizações proibidas. Até então nenhum país havia reconhecido formalmente o regime, embora vários mantivessem contatos: a China, por exemplo, aceitou em 2024 um enviado talibã dizendo que isso não significava reconhecimento. Reconhecer um governo é um ato político distinto de manter relações práticas com quem controla o território.",
+      "context": "O Talibã voltou ao poder com a retirada das tropas dos EUA e da OTAN. Analistas ouvidos pela Al Jazeera previram que países da Ásia Central poderiam seguir o exemplo de Moscou.",
+      "hints": [
+        "Ocupou o Afeganistão entre 1979 e 1989, como parte de outro Estado.",
+        "É membro permanente do Conselho de Segurança da ONU."
+      ],
+      "primary_concept_id": "concept:reconhecimento-internacional",
+      "secondary_concept_ids": [
+        "country:AFG"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia",
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:RUS",
+        "country:AFG",
+        "country:CHN"
+      ],
+      "sources": [
+        {
+          "title": "Russia becomes 1st country to formally recognize Taliban's latest rule in Afghanistan (AP)",
+          "organization": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/russia-becomes-1st-country-to-formally-recognize-talibans-latest-rule-in-afghanistan",
+          "published": "2025-07-03",
+          "accessed": "2026-12-01",
+          "supports": "Primeiro reconhecimento formal em 3/7/2025; credenciais aceitas; Talibã retirado da lista de organizações proibidas em abril de 2025; tomada do poder em agosto de 2021"
+        },
+        {
+          "title": "Russia recognises the Taliban: Which other countries may follow?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/7/4/russia-recognises-the-taliban-which-other-countries-may-follow",
+          "published": "2025-07-04",
+          "accessed": "2026-12-01",
+          "supports": "Data do reconhecimento; China aceitou enviado em 2024 sem reconhecer o governo; análise sobre possíveis seguidores na Ásia Central"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Fato datado (“o primeiro”) conferido na AP/PBS e na Al Jazeera; não muda se outros países reconhecerem depois."
+    },
+    {
+      "id": "q-geopol-0410",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Considere os países do Sul da Ásia (Afeganistão, Bangladesh, Butão, Índia, Maldivas, Nepal, Paquistão e Sri Lanka). Selecione todos aqueles em que protestos de massa, liderados sobretudo por jovens, levaram à fuga ou à renúncia do chefe do Executivo entre 2022 e 2025.",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:LKA",
+        "country:BGD",
+        "country:NPL"
+      ],
+      "map": null,
+      "explanation": "No Sri Lanka, em meio ao calote da dívida externa, a apagões e à inflação acima de 50%, o movimento Aragalaya (“A Luta”) levou o presidente Gotabaya Rajapaksa a fugir do país em julho de 2022. Em Bangladesh, protestos estudantis contra cotas no funcionalismo, reprimidos com centenas de mortes, viraram revolta, e a primeira-ministra Sheikh Hasina renunciou e fugiu para a Índia em 5 de agosto de 2024. No Nepal, o bloqueio de 26 redes sociais detonou os protestos da “Geração Z” de 8 de setembro de 2025; com ao menos 75 mortos, o premiê K. P. Sharma Oli renunciou no dia seguinte.",
+      "context": "Os desfechos divergem: no Nepal, o novo partido RSP conquistou maioria nas eleições de 5 de março de 2026; em Bangladesh, Hasina foi condenada à morte à revelia em novembro de 2025, e Daca pediu sua extradição à Índia.",
+      "hints": [
+        "São três países, um deles insular.",
+        "Em um dos casos, a chefe de governo deposta se refugiou no vizinho mais populoso."
+      ],
+      "primary_concept_id": "concept:protestos-geracao-z",
+      "secondary_concept_ids": [
+        "concept:mudanca-de-regime",
+        "concept:crise-da-divida"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "country:LKA",
+        "country:BGD",
+        "country:NPL",
+        "country:IND",
+        "country:PAK",
+        "country:AFG",
+        "country:BTN",
+        "country:MDV"
+      ],
+      "sources": [
+        {
+          "title": "Nepal, Bangladesh, Sri Lanka: Is South Asia fertile for Gen Z revolutions?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2025/9/16/sri-lanka-bangladesh-nepal-is-south-asia-fertile-for-gen-z-revolutions",
+          "published": "2025-09-16",
+          "accessed": "2026-12-01",
+          "supports": "Os três casos: Aragalaya e fuga de Gotabaya (julho de 2022); renúncia e fuga de Hasina para a Índia (5/8/2024); renúncia de Oli após protestos contra o bloqueio de redes"
+        },
+        {
+          "title": "Parliamentary Elections in Nepal (IN12677)",
+          "organization": "Congressional Research Service (via EveryCRSReport)",
+          "url": "https://www.everycrsreport.com/reports/IN12677.html",
+          "published": "2026-03-31",
+          "accessed": "2026-12-01",
+          "supports": "Bloqueio de 26 plataformas em 4/9/2025; protestos a partir de 8/9; renúncia de Oli em 9/9; ao menos 75 mortos; RSP com 182 de 275 cadeiras em 5/3/2026"
+        },
+        {
+          "title": "Bangladesh asks India to extradite fugitive ex-PM Sheikh Hasina",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/11/23/bangladesh-asks-india-to-extradite-fugitive-ex-pm-sheikh-hasina",
+          "published": "2025-11-23",
+          "accessed": "2026-12-01",
+          "supports": "Hasina na Índia desde agosto de 2024; condenação à morte à revelia em novembro de 2025; pedido de extradição"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Os três casos conferidos na Al Jazeera (set./2025); Nepal detalhado no CRS; Bangladesh na Al Jazeera (nov./2025). Critério explícito no enunciado (lista fechada de países, protestos de massa, fuga ou renúncia do chefe do Executivo, 2022–2025). A queda de Imran Khan (Paquistão, 2022) veio de moção parlamentar, não de protestos, e não entra."
+    },
+    {
+      "id": "q-geopol-0411",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual porto do sul do Sri Lanka, construído com empréstimos chineses, teve sua operação arrendada por 99 anos à estatal China Merchants Port Holdings em 2017 e virou o exemplo mais citado — e mais contestado — da tese da “armadilha da dívida” chinesa?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "city"
+      ],
+      "correct_entity_ids": [
+        "city:hambantota"
+      ],
+      "map": null,
+      "explanation": "Com dificuldade para pagar os empréstimos do projeto, o governo cingalês fechou em julho de 2017 um acordo que deu à empresa chinesa o controle majoritário e a operação do porto de Hambantota por 99 anos, com cláusula que proíbe seu uso militar. Para os críticos, o caso mostrou como dívidas podem virar ativos estratégicos para Pequim junto a uma das rotas marítimas mais movimentadas do Índico. Outros pesquisadores contestam essa leitura: o arrendamento não foi uma troca de dívida por ações, e os empréstimos da construção continuaram a ser pagos pelo Tesouro do Sri Lanka.",
+      "context": "O calote externo do Sri Lanka em 2022 reacendeu o debate sobre a dependência de financiamento externo no país.",
+      "hints": [
+        "Fica na costa sul da ilha, de frente para a principal rota marítima leste–oeste do Índico.",
+        "Não é a capital comercial do país, Colombo."
+      ],
+      "primary_concept_id": "city:hambantota",
+      "secondary_concept_ids": [
+        "concept:armadilha-da-divida",
+        "concept:nova-rota-da-seda"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "city:hambantota",
+        "country:LKA",
+        "country:CHN",
+        "island:sri-lanka",
+        "ocean:indian-ocean"
+      ],
+      "sources": [
+        {
+          "title": "Game of Loans: How China Bought Hambantota",
+          "organization": "Asia Maritime Transparency Initiative (CSIS)",
+          "url": "https://amti.csis.org/game-of-loans-china-hambantota/",
+          "published": "2018-04-04",
+          "accessed": "2026-12-01",
+          "supports": "Leitura crítica: Sri Lanka não conseguiu pagar e cedeu participação de controle e arrendamento de 99 anos em 2017; porto junto a uma das rotas mais movimentadas do Índico"
+        },
+        {
+          "title": "Unloading debts: Authorities sell off majority stakes in state-owned infrastructure",
+          "organization": "Oxford Business Group",
+          "url": "https://oxfordbusinessgroup.com/reports/sri-lanka/2018-report/economy/unloading-debts-authorities-sell-off-majority-stakes-in-state-owned-infrastructure",
+          "accessed": "2026-12-01",
+          "supports": "Acordo de julho de 2017 com a China Merchants Port Holdings; 99 anos; participação majoritária; cláusula contra uso militar"
+        },
+        {
+          "title": "Questioning the “Debt-Trap Diplomacy” Rhetoric Surrounding Hambantota Port",
+          "organization": "Georgetown Journal of International Affairs",
+          "url": "https://gjia.georgetown.edu/2021/06/05/questioning-the-debt-trap-diplomacy-rhetoric-surrounding-hambantota-port/",
+          "published": "2021-06-05",
+          "accessed": "2026-12-01",
+          "supports": "Leitura contrária: acordo de concessão de 99 anos (2017) não foi troca de dívida por ações; empréstimos transferidos ao Tesouro nacional"
+        },
+        {
+          "title": "Nepal, Bangladesh, Sri Lanka: Is South Asia fertile for Gen Z revolutions?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2025/9/16/sri-lanka-bangladesh-nepal-is-south-asia-fertile-for-gen-z-revolutions",
+          "published": "2025-09-16",
+          "accessed": "2026-12-01",
+          "supports": "Calote da dívida do Sri Lanka em 2022 (contexto)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Fatos do arrendamento conferidos na AMTI e na Oxford Business Group; as duas leituras (crítica e contestadora) aparecem atribuídas. O percentual da participação chinesa foi omitido porque as fontes divergem (70% vs. 85%). A análise da Chatham House sobre o tema não abriu (403)."
+    },
+    {
+      "id": "q-geopol-0412",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em julho de 2025, cinco dias de combates na fronteira entre Tailândia e Camboja terminaram com um cessar-fogo mediado pelo primeiro-ministro de qual país, então na presidência rotativa da ASEAN — que também sediou, em outubro, o acordo de paz assinado na presença de Donald Trump?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:MYS"
+      ],
+      "map": null,
+      "explanation": "O cessar-fogo de 28 de julho foi assinado sob mediação do premiê malaio Anwar Ibrahim, com EUA e China como observadores, e Trump pressionou os dois lados ameaçando retirar vantagens comerciais. Em 26 de outubro, à margem da 47ª Cúpula da ASEAN, os dois governos assinaram o Acordo de Paz de Kuala Lumpur. A trégua não durou: a Tailândia suspendeu o acordo em novembro, depois que um soldado perdeu a perna numa mina, e combates mais intensos em dezembro deixaram dezenas de mortos e centenas de milhares de deslocados até um novo cessar-fogo, em 27 de dezembro.",
+      "context": "A disputa vem da fronteira traçada na era colonial francesa e envolve templos na serra de Dângrêk, como Preah Vihear, que a CIJ atribuiu ao Camboja em 1962. O episódio testou o princípio de não interferência da ASEAN e mostrou o peso da pressão comercial americana.",
+      "hints": [
+        "O país mediador faz fronteira terrestre com a Tailândia, mas não com o Camboja.",
+        "É uma federação com territórios na península e na ilha de Bornéu."
+      ],
+      "primary_concept_id": "concept:mediacao-regional",
+      "secondary_concept_ids": [
+        "organization:asean",
+        "concept:disputas-de-fronteira"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "country:MYS",
+        "country:THA",
+        "country:KHM",
+        "organization:asean",
+        "country:USA",
+        "country:CHN",
+        "mountain_range:dangrek-mountains",
+        "treaty:acordo-de-paz-de-kuala-lumpur-2025"
+      ],
+      "sources": [
+        {
+          "title": "From standoff to clashes: Thai-Cambodian border tensions in 2025",
+          "organization": "The Nation (Tailândia)",
+          "url": "https://www.nationthailand.com/news/asean/40060540",
+          "accessed": "2026-12-01",
+          "supports": "Cessar-fogo de 28/7/2025 em Kuala Lumpur sob Anwar Ibrahim, com EUA e China como observadores; Acordo de Paz de Kuala Lumpur em 26/10; suspensão após mina em 10/11; combates de dezembro; trégua de 27/12; sentença da CIJ de 1962"
+        },
+        {
+          "title": "Thailand and Cambodia sign new ceasefire agreement to end fighting over border disputes (AP)",
+          "organization": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/thailand-and-cambodia-sign-new-ceasefire-agreement-to-end-fighting-over-border-disputes",
+          "published": "2025-12-27",
+          "accessed": "2026-12-01",
+          "supports": "Malásia mediou o cessar-fogo de julho, com pressão comercial de Trump; acordo de outubro na Malásia; mortos e deslocados de dezembro; termos da trégua de 27/12"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Cronologia conferida no The Nation (perspectiva tailandesa) e na AP/PBS. Pergunta sobre fato datado (mediação de julho de 2025). Não foi possível confirmar a situação da fronteira em 2026, por isso o texto para em dezembro de 2025."
+    },
+    {
+      "id": "q-geopol-0413",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em novembro de 2026, quais países integravam ao mesmo tempo o AUKUS (pacto de segurança anunciado em setembro de 2021) e o Quad (Diálogo Quadrilateral de Segurança, cuja cúpula de líderes se reuniu em Manila em 17 de novembro de 2026)? Selecione todos.",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:AUS",
+        "country:USA"
+      ],
+      "map": null,
+      "explanation": "O AUKUS reúne Austrália, Reino Unido e EUA; seu primeiro pilar prevê que a Austrália adquira submarinos de propulsão nuclear com armamento convencional, e uma revisão do Pentágono concluída em dezembro de 2025 manteve o pacto. O Quad reúne Austrália, Índia, Japão e EUA, com agenda de segurança marítima, cabos submarinos e tecnologia. Só Austrália e EUA estão nos dois: o Reino Unido não integra o Quad, e Índia e Japão não são membros do AUKUS.",
+      "context": "Nenhum dos dois é uma aliança com cláusula de defesa mútua: o AUKUS é uma parceria de tecnologia e capacidades militares, e o Quad, um fórum de coordenação.",
+      "hints": [
+        "São dois países, um em cada hemisfério.",
+        "Um deles vai vender submarinos nucleares ao outro."
+      ],
+      "primary_concept_id": "concept:aliancas-indo-pacifico",
+      "secondary_concept_ids": [
+        "organization:aukus",
+        "organization:quad"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia",
+        "region:oceania",
+        "region:americas"
+      ],
+      "entity_ids": [
+        "organization:aukus",
+        "organization:quad",
+        "country:AUS",
+        "country:USA",
+        "country:GBR",
+        "country:IND",
+        "country:JPN",
+        "country:PHL"
+      ],
+      "sources": [
+        {
+          "title": "Joint Leaders Statement on AUKUS",
+          "organization": "Casa Branca (arquivo do governo Biden)",
+          "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/15/joint-leaders-statement-on-aukus/",
+          "published": "2021-09-15",
+          "accessed": "2026-12-01",
+          "supports": "Criação do AUKUS por Austrália, Reino Unido e EUA; submarinos nucleares para a Austrália"
+        },
+        {
+          "title": "AUKUS Defence Ministerial Joint Statement: 30 May 2026",
+          "organization": "Governo do Reino Unido",
+          "url": "https://www.gov.uk/government/publications/aukus-defence-ministerial-joint-statement-30-may-2026/aukus-defence-ministerial-joint-statement-30-may-2026",
+          "published": "2026-05-30",
+          "accessed": "2026-12-01",
+          "supports": "Pacto ativo em 2026 com os três membros; pilar I de submarinos nucleares com armamento convencional"
+        },
+        {
+          "title": "US says Pentagon review sees opportunities to strengthen AUKUS submarine deal",
+          "organization": "RNZ (Reuters)",
+          "url": "https://www.rnz.co.nz/news/world/580971/us-says-pentagon-review-sees-opportunities-to-strengthen-aukus-submarine-deal",
+          "published": "2025-12-05",
+          "accessed": "2026-12-01",
+          "supports": "Revisão do Pentágono concluída em dezembro de 2025, mantendo o pacto"
+        },
+        {
+          "title": "Quad Summit 2026: India, US, Australia, Japan announce new initiatives on AI, maritime security",
+          "organization": "Asia News Network",
+          "url": "https://asianews.network/?p=315368",
+          "published": "2026-11-18",
+          "accessed": "2026-12-01",
+          "supports": "Membros do Quad e cúpula de líderes em Manila em novembro de 2026; agenda marítima, de cabos e de tecnologia"
+        }
+      ],
+      "reference_date": "2026-11-18",
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Composição do AUKUS conferida na declaração de 2021 e no comunicado ministerial de maio de 2026; composição do Quad na cobertura da cúpula de Manila (nov./2026). Interseção = Austrália e EUA. Revisar em 365 dias."
+    },
+    {
+      "id": "q-geopol-0414",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Por qual estreito, entre a Península Malaia e a ilha de Sumatra, passaram cerca de 22,5 milhões de barris de petróleo por dia em 2024 — no caminho mais curto entre o Oriente Médio e o Leste Asiático —, rota cuja vulnerabilidade a “certas grandes potências” o presidente chinês Hu Jintao apontou em 2003?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "strait",
+        "channel"
+      ],
+      "correct_entity_ids": [
+        "strait:strait-of-malacca"
+      ],
+      "map": null,
+      "explanation": "O Estreito de Malaca liga o Índico ao Pacífico e é a passagem mais curta e barata entre os dois oceanos; segundo a EIA, 48% dos volumes de petróleo importado que cruzaram o estreito no primeiro semestre de 2025 iam para a China. Depois do alerta de Hu Jintao, estudiosos chineses passaram a falar em “dilema de Malaca” e a defender rotas alternativas. As opções — os estreitos de Sunda e Lombok, a volta pelo arquipélago indonésio ou dutos terrestres — são mais longas ou de menor capacidade.",
+      "context": "Malaca é um dos gargalos que entram nas travessias marítimas do jogo. Seu bloqueio forçaria os navios a desvios caros; o CSIS estima que, se Malaca, Sunda e Lombok fechassem juntos, contornar a Austrália custaria bilhões de dólares por mês.",
+      "hints": [
+        "Seu extremo sul passa junto a Singapura.",
+        "Não é o estreito entre Java e Sumatra."
+      ],
+      "primary_concept_id": "strait:strait-of-malacca",
+      "secondary_concept_ids": [
+        "concept:gargalos-maritimos",
+        "concept:seguranca-energetica"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "strait:strait-of-malacca",
+        "country:MYS",
+        "country:IDN",
+        "country:SGP",
+        "country:THA",
+        "country:CHN",
+        "peninsula:malay-peninsula",
+        "island:sumatra",
+        "sea:andaman-sea",
+        "sea:south-china-sea",
+        "strait:sunda-strait",
+        "strait:lombok-strait"
+      ],
+      "sources": [
+        {
+          "title": "World Oil Transit Chokepoints",
+          "organization": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+          "published": "2026-03-03",
+          "accessed": "2026-12-01",
+          "supports": "22,5 milhões de b/d em 2024; rota mais curta entre o Oriente Médio e a Ásia; 48% para a China no 1º semestre de 2025; alternativas Sunda, Lombok, volta pelo arquipélago e duto por Mianmar"
+        },
+        {
+          "title": "How Much Trade Transits the South China Sea?",
+          "organization": "CSIS ChinaPower",
+          "url": "https://chinapower.csis.org/much-trade-transits-south-china-sea/",
+          "accessed": "2026-12-01",
+          "supports": "Alerta de Hu Jintao em 2003 sobre “certas grandes potências”; expressão “dilema de Malaca”; Malaca como passagem mais curta e econômica; custo de contornar a Austrália"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Fluxos conferidos na EIA (atualizada em 3/3/2026); origem do “dilema de Malaca” no ChinaPower (CSIS). Os números estão datados no enunciado."
+    },
+    {
+      "id": "q-geopol-0415",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em qual mar ficam as ilhas Senkaku — administradas pelo Japão e reivindicadas pela China e por Taiwan, que as chamam de Diaoyu e Diaoyutai —, cuja compra de três ilhotas pelo governo japonês em setembro de 2012 provocou grandes protestos na China?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "sea",
+        "ocean",
+        "gulf",
+        "bay"
+      ],
+      "correct_entity_ids": [
+        "sea:east-china-sea"
+      ],
+      "map": null,
+      "explanation": "As Senkaku ficam na borda sul do Mar da China Oriental, a nordeste de Taiwan e a cerca de 120 milhas náuticas a sudoeste de Okinawa. Os EUA as administraram depois da Segunda Guerra e as devolveram à administração japonesa pelo acordo de reversão de Okinawa (1971), sob protesto de China e Taiwan; um relatório de 1969 sobre possíveis hidrocarbonetos no entorno aumentou o interesse. Em resposta à compra de 2012, a China traçou linhas de base ao redor das ilhas e, em 2013, criou uma zona de identificação de defesa aérea que as inclui.",
+      "context": "Washington diz que o tratado de segurança EUA–Japão cobre as ilhas, sem endossar a soberania japonesa. Em dezembro de 2025, guardas costeiras chinesas e japonesas voltaram a se enfrentar ali, em meio à tensão causada por sinais de mudança na política japonesa para Taiwan.",
+      "hints": [
+        "Fica entre Taiwan, a costa chinesa e o arquipélago de Ryukyu.",
+        "Não é o mar onde ficam as Spratly e as Paracel."
+      ],
+      "primary_concept_id": "sea:east-china-sea",
+      "secondary_concept_ids": [
+        "concept:reivindicacao-vs-controle",
+        "concept:zona-economica-exclusiva"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "sea:east-china-sea",
+        "country:JPN",
+        "country:CHN",
+        "country:TWN",
+        "country:USA",
+        "archipelago:ryukyu-islands",
+        "archipelago:sakishima-islands"
+      ],
+      "sources": [
+        {
+          "title": "East China Sea — Regions of Interest",
+          "organization": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/international/analysis/regions-of-interest/East_China_Sea",
+          "published": "2024-07-01",
+          "accessed": "2026-12-01",
+          "supports": "Localização na borda sul do Mar da China Oriental, a nordeste de Taiwan e ~120 milhas náuticas de Okinawa; administração japonesa após 1971; reivindicações de China e Taiwan; compra de 2012; relatório de 1969"
+        },
+        {
+          "title": "China's Maritime Disputes (timeline)",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/timeline/chinas-maritime-disputes",
+          "accessed": "2026-12-01",
+          "supports": "Compra de três das cinco ilhas em 10/9/2012 e protestos; linhas de base chinesas; ADIZ de 23/11/2013; tratado EUA–Japão cobre as ilhas sem endossar soberania; choque de guardas costeiras em 2/12/2025"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Localização e histórico conferidos na EIA e na cronologia do CFR. O enunciado separa administração (Japão) de reivindicação (China e Taiwan). O site do MRE japonês não abriu (403)."
+    },
+    {
+      "id": "q-geopol-0416",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual Estado insular da Melanésia rompeu com Taipé e reconheceu Pequim em setembro de 2019, assinou em abril de 2022 um acordo-quadro de cooperação de segurança com a China que alarmou Austrália e EUA e, em novembro de 2026, sob o premiê Matthew Wale, pôs esse pacto em revisão e foi a Canberra firmar um tratado que trata a Austrália como principal parceira de segurança?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:SLB"
+      ],
+      "map": null,
+      "explanation": "O governo de Manasseh Sogavare trocou o reconhecimento em setembro de 2019, e Taiwan, acusando a “diplomacia do dólar” chinesa, fechou sua embaixada em Honiara. O acordo de 2022, cujo rascunho vazou, permite que o governo das Ilhas Salomão peça policiais armados e militares chineses para manter a “ordem social” e que navios chineses façam escalas de reabastecimento; Sogavare negou que ele previsse uma base naval. Em 2026, o governo de Matthew Wale abriu uma revisão formal do pacto, inclusive do papel da equipe policial chinesa no país, e negociou com a Austrália um tratado que cobre segurança, saúde, educação, justiça e infraestrutura.",
+      "context": "O caso resume a disputa de influência no Pacífico Sul: reconhecimento diplomático, policiamento e ajuda ao desenvolvimento viraram moedas de troca entre China, Austrália e EUA. Sogavare, agora na oposição, advertiu contra abandonar o pacto com Pequim.",
+      "hints": [
+        "Sua capital fica na ilha de Guadalcanal, palco de uma grande batalha na Segunda Guerra.",
+        "Fica a leste de Papua-Nova Guiné."
+      ],
+      "primary_concept_id": "country:SLB",
+      "secondary_concept_ids": [
+        "concept:reconhecimento-internacional",
+        "concept:aliancas-militares"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:oceania"
+      ],
+      "entity_ids": [
+        "country:SLB",
+        "country:CHN",
+        "country:TWN",
+        "country:AUS",
+        "country:USA",
+        "archipelago:solomon-islands",
+        "sea:solomon-sea",
+        "sea:coral-sea",
+        "treaty:acordo-de-seguranca-china-ilhas-salomao"
+      ],
+      "sources": [
+        {
+          "title": "Solomon Islands cuts ties with Taiwan after China ‘dollar diplomacy’",
+          "organization": "ABC News (Austrália)",
+          "url": "https://www.abc.net.au/news/2019-09-16/solomon-islands-cuts-taiwan-ties-after-china-dollar-diplomacy/11510898",
+          "published": "2019-09-16",
+          "accessed": "2026-12-01",
+          "supports": "Decisão do gabinete de Sogavare em setembro de 2019; Taiwan acusa “diplomacia do dólar” e fecha a embaixada"
+        },
+        {
+          "title": "Does the China-Solomon Islands security pact portend a more interventionist Beijing?",
+          "organization": "Brookings Institution",
+          "url": "https://www.brookings.edu/blog/order-from-chaos/2022/05/06/does-the-china-solomon-islands-security-pact-portend-a-more-interventionist-beijing/",
+          "published": "2022-05-06",
+          "accessed": "2026-12-01",
+          "supports": "Conteúdo do rascunho vazado (polícia armada e militares chineses a pedido de Honiara; escalas de navios); alarme em Washington e Canberra; Sogavare nega base naval"
+        },
+        {
+          "title": "Sogavare warns Solomon Islands government against ditching China security pact",
+          "organization": "RNZ",
+          "url": "https://www.rnz.co.nz/news/pacific/2761984/sogavare-warns-solomon-islands-government-against-ditching-china-security-pact",
+          "published": "2026-11-24",
+          "accessed": "2026-12-01",
+          "supports": "Acordo-quadro assinado em abril de 2022; revisão formal anunciada pelo governo Wale; viagem a Canberra para assinar tratado com a Austrália como principal parceira de segurança; advertência de Sogavare"
+        }
+      ],
+      "reference_date": "2026-11-24",
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Troca de 2019 conferida na ABC; conteúdo do pacto de 2022 na Brookings; situação de novembro de 2026 na RNZ (24/11/2026), que dava a assinatura do tratado com a Austrália como prevista para o dia seguinte — por isso o enunciado diz “foi a Canberra firmar”. Revisar quando o pacto com a China expirar ou for encerrado."
+    },
+    {
+      "id": "q-geopol-0417",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Depois de três referendos (2018, 2020 e 2021) em que a maioria votou por continuar na França, qual território francês da Melanésia viveu, a partir de 13 de maio de 2024, distúrbios violentos com mais de dez mortos contra uma reforma constitucional que ampliaria o eleitorado das eleições provinciais, congelado desde 2007?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "dependency",
+        "territory",
+        "country"
+      ],
+      "correct_entity_ids": [
+        "territory:NCL"
+      ],
+      "map": null,
+      "explanation": "Na Nova Caledônia, o “não” à independência venceu com cerca de 56,6% em 2018 e 53,2% em 2020; em 2021, com boicote da maioria dos independentistas, chegou a 96,5%, resultado cuja legitimidade o movimento independentista rejeita. A revolta de 2024 foi contra a abertura do eleitorado provincial a cerca de 25 mil residentes; Paris decretou estado de emergência e abandonou a reforma em outubro. Em julho de 2025, o acordo de Bougival propôs um “Estado da Nova Caledônia” dentro da França, com dupla nacionalidade, mas a FLNKS depois retirou seu apoio.",
+      "context": "O congelamento do eleitorado protege o peso político do povo kanak, nativo, diante dos moradores vindos depois; o níquel, principal riqueza do território, ganhou um plano estratégico próprio no acordo de Bougival.",
+      "hints": [
+        "Fica a leste da Austrália, no Mar de Coral.",
+        "Os kanak são o povo nativo do território."
+      ],
+      "primary_concept_id": "territory:NCL",
+      "secondary_concept_ids": [
+        "concept:descolonizacao",
+        "concept:autodeterminacao"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:oceania"
+      ],
+      "entity_ids": [
+        "territory:NCL",
+        "country:FRA",
+        "archipelago:new-caledonia",
+        "sea:coral-sea",
+        "treaty:acordo-de-bougival",
+        "treaty:acordo-de-noumea",
+        "treaty:acordos-de-matignon"
+      ],
+      "sources": [
+        {
+          "title": "2024 New Caledonia unrest",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/2024_New_Caledonia_unrest",
+          "accessed": "2026-12-01",
+          "supports": "Início em 13/5/2024; causa (descongelamento do eleitorado, ~25,8 mil pessoas); ao menos 13 mortos na violência; estado de emergência; reforma abandonada em outubro de 2024; resultados de 2018, 2020 e 2021; retirada do apoio da FLNKS ao acordo de Bougival"
+        },
+        {
+          "title": "New Caledonia's political parties commit to 'historic' deal in France",
+          "organization": "RNZ",
+          "url": "https://www.rnz.co.nz/international/pacific-news/566745/new-caledonia-s-political-parties-commit-to-historic-deal-in-france",
+          "published": "2025-07-14",
+          "accessed": "2026-12-01",
+          "supports": "Acordo de Bougival: “Estado da Nova Caledônia” dentro da França, dupla nacionalidade, eleitorado congelado desde 2007, plano estratégico do níquel; três referendos entre 2018 e 2021; distúrbios de maio de 2024 ligados ao eleitorado"
+        },
+        {
+          "title": "Le statut de la Nouvelle-Calédonie",
+          "organization": "Haut-commissariat de la République en Nouvelle-Calédonie",
+          "url": "https://www.nouvelle-caledonie.gouv.fr/Actions-de-l-Etat/Avenir-institutionnel-de-la-Nouvelle-Caledonie/Le-statut-de-la-Nouvelle-Caledonie",
+          "accessed": "2026-12-01",
+          "supports": "Estatuto de coletividade sui generis da França; acordos de Matignon (1988) e Nouméa (1998)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Pergunta sobre fato datado (maio de 2024). Números e cronologia conferidos no verbete da Wikipedia (com referências a AP, RNZ, Le Monde e France 24) e na RNZ; estatuto no site do Estado francês. O site do Haut-commissariat lista um “Accord Élysée-Oudinot”, posterior a Bougival, cuja página não exibiu conteúdo: o texto para na retirada da FLNKS. Os percentuais dos referendos vêm só da Wikipedia."
+    },
+    {
+      "id": "q-geopol-0418",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em agosto de 2022, depois da visita a Taiwan da presidente da Câmara dos EUA, Nancy Pelosi, a China fez quatro dias de exercícios que simularam um bloqueio da ilha e lançou mísseis balísticos, alguns dos quais caíram na zona econômica exclusiva de qual país?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:JPN"
+      ],
+      "map": null,
+      "explanation": "Segundo o CFR, os exercícios cercaram Taiwan, foram mais extensos que os da Terceira Crise do Estreito (1995–96) e incluíram mísseis disparados por cima da ilha, alguns dos quais caíram na ZEE do Japão — um aviso a Tóquio para não se envolver. Aeronaves chinesas cruzaram a linha mediana do Estreito de Taiwan mais de 300 vezes durante a demonstração e passaram a cruzá-la quase diariamente.",
+      "context": "As ilhas mais ao sul do Japão ficam muito perto de Taiwan, o que faz de qualquer crise no estreito também uma questão de segurança japonesa.",
+      "hints": [
+        "É um aliado dos EUA por tratado.",
+        "Suas ilhas mais meridionais ficam a leste de Taiwan."
+      ],
+      "primary_concept_id": "concept:crise-do-estreito-de-taiwan",
+      "secondary_concept_ids": [
+        "strait:taiwan-strait",
+        "concept:zona-economica-exclusiva"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "country:JPN",
+        "country:CHN",
+        "country:TWN",
+        "country:USA",
+        "strait:taiwan-strait",
+        "archipelago:sakishima-islands"
+      ],
+      "sources": [
+        {
+          "title": "Confrontation Over Taiwan — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-over-taiwan",
+          "accessed": "2026-12-01",
+          "supports": "Exercícios de quatro dias em agosto de 2022 após a visita de Pelosi; simulação de bloqueio; mísseis sobre Taiwan, alguns na ZEE japonesa; mais de 300 cruzamentos da linha mediana"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "draft",
+      "volatility": "stable",
+      "verification_note": "RASCUNHO: só uma fonte aberta (CFR). Para publicar, abrir uma segunda fonte (ex.: comunicado do Ministério da Defesa do Japão de 4/8/2022, que deu cinco mísseis na ZEE — a página retornou 403) e confirmar a distância entre Yonaguni e Taiwan antes de citá-la."
+    },
+    {
+      "id": "q-hist-0401",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "A partir de agosto de 2017, as “operações de limpeza” do exército de Mianmar no norte do estado de Rakhine, lançadas depois de ataques de um grupo armado rohingya a postos policiais, fizeram mais de 700 mil rohingyas fugirem para qual país vizinho, onde ainda vivem cerca de 1,2 milhão deles em campos de refugiados?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:BGD"
+      ],
+      "map": null,
+      "explanation": "A ofensiva matou ao menos 6.700 pessoas entre agosto e setembro de 2017, segundo o CFR, e empurrou mais de 700 mil rohingyas para Bangladesh, que hoje os abriga em 33 campos superlotados no distrito de Cox’s Bazar e na ilha de Bhasan Char. Mianmar justificou as operações como resposta a ataques do Exército de Salvação Rohingya de Arakan (ARSA). Em 19 de novembro de 2026, a Corte Internacional de Justiça concluiu que essas operações constituíram genocídio.",
+      "context": "O êxodo de 2017 deu origem ao processo Gâmbia v. Mianmar na Corte Internacional de Justiça.",
+      "hints": [
+        "É o vizinho a oeste de Mianmar, junto à Baía de Bengala.",
+        "Tornou-se independente em 1971."
+      ],
+      "primary_concept_id": "concept:crise-dos-rohingyas",
+      "secondary_concept_ids": [
+        "concept:refugiados",
+        "concept:limpeza-etnica"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "country:BGD",
+        "country:MMR",
+        "bay:bay-of-bengal"
+      ],
+      "sources": [
+        {
+          "title": "Rohingya Crisis in Myanmar — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar",
+          "accessed": "2026-12-01",
+          "supports": "Resposta militar a ataques de agosto de 2017; ao menos 6.700 mortos em agosto–setembro; mais de 700 mil fugiram para Bangladesh"
+        },
+        {
+          "title": "World Court finds Myanmar responsible for Rohingya genocide in landmark ruling",
+          "organization": "Radio Free Asia",
+          "url": "https://rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/",
+          "published": "2026-11-19",
+          "accessed": "2026-12-01",
+          "supports": "Mais de 730 mil fugiram em 2017; quase 1,2 milhão segue em campos em Bangladesh; justificativa de Mianmar (ataques do ARSA); sentença da CIJ de 19/11/2026"
+        },
+        {
+          "title": "Bangladesh — Operational Data Portal",
+          "organization": "ACNUR (UNHCR)",
+          "url": "https://data.unhcr.org/en/country/bgd",
+          "accessed": "2026-12-01",
+          "supports": "33 campos superlotados no distrito de Cox’s Bazar; cerca de 35 mil realocados para Bhasan Char desde 2021"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Números de 2017 conferidos no CFR e na RFA (que dá 730 mil; o enunciado usa “mais de 700 mil”, comum às duas); estrutura dos campos no portal do ACNUR. A justificativa de Mianmar aparece atribuída."
+    },
+    {
+      "id": "q-hist-0402",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Qual acordo, assinado em 29 de fevereiro de 2020 entre os EUA e o Talibã — sem que o governo afegão da época fosse parte —, previa a retirada de todas as tropas americanas e da OTAN do Afeganistão em 14 meses, em troca da garantia de que o território afegão não seria usado contra a segurança dos EUA?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:acordo-de-doha-2020"
+      ],
+      "map": null,
+      "explanation": "O Acordo de Doha foi assinado na capital do Catar, que mediava as conversas e abrigava o escritório político do Talibã, pelo enviado americano Zalmay Khalilzad e pelo mulá Abdul Ghani Baradar. Além da retirada, previa a libertação de 5 mil presos talibãs e o início de negociações entre o Talibã e outras forças afegãs. A retirada das tropas estrangeiras terminou em agosto de 2021, quando o Talibã tomou o poder em Cabul.",
+      "context": "O acordo é a ponte entre a guerra iniciada em 2001 e o regime talibã atual, que em julho de 2025 obteve da Rússia o primeiro reconhecimento formal.",
+      "hints": [
+        "Foi assinado num emirado do Golfo Pérsico.",
+        "Não é o acordo de 1988 que regulou a retirada soviética."
+      ],
+      "primary_concept_id": "treaty:acordo-de-doha-2020",
+      "secondary_concept_ids": [
+        "concept:guerra-do-afeganistao",
+        "concept:retirada-militar"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia",
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "treaty:acordo-de-doha-2020",
+        "country:USA",
+        "country:AFG",
+        "country:QAT",
+        "treaty:acordos-de-genebra-1988"
+      ],
+      "sources": [
+        {
+          "title": "Agreement for Bringing Peace to Afghanistan Signed Under Auspices of the State of Qatar",
+          "organization": "Ministério das Relações Exteriores do Catar",
+          "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2020/02/29/agreement-for-bringing-peace-to-afghanistan-signed-under-auspices-of-the-state-of-qatar",
+          "published": "2020-02-29",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em Doha em 29/2; Khalilzad pelos EUA e Baradar, chefe do escritório político, pelo Talibã; mediação catariana"
+        },
+        {
+          "title": "Afghanistan's Taliban, US sign agreement aimed at ending war",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2020/2/29/afghanistans-taliban-us-sign-agreement-aimed-at-ending-war",
+          "published": "2020-02-29",
+          "accessed": "2026-12-01",
+          "supports": "Retirada de tropas dos EUA e da OTAN em 14 meses; garantia talibã sobre o território afegão; libertação de 5 mil presos; diálogo intra-afegão"
+        },
+        {
+          "title": "Russia becomes 1st country to formally recognize Taliban's latest rule in Afghanistan (AP)",
+          "organization": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/russia-becomes-1st-country-to-formally-recognize-talibans-latest-rule-in-afghanistan",
+          "published": "2025-07-03",
+          "accessed": "2026-12-01",
+          "supports": "Talibã tomou o poder em agosto de 2021, após a retirada dos EUA e da OTAN"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Signatários e local conferidos no comunicado oficial do Catar; termos na Al Jazeera; desfecho de 2021 na AP/PBS."
+    },
+    {
+      "id": "q-hist-0403",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Ordene cronologicamente, do mais antigo ao mais recente, estes acordos entre Índia e Paquistão: (a) a declaração de Lal Bahadur Shastri e Ayub Khan, assinada sob mediação soviética; (b) a declaração de Atal Bihari Vajpayee e Nawaz Sharif, assinada poucos meses antes da Guerra de Kargil; (c) o acordo que transformou a linha de cessar-fogo da Caxemira na Linha de Controle; (d) o tratado, assinado também pelo Banco Mundial, que repartiu os rios da bacia do Indo.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:tratado-das-aguas-do-indo",
+        "treaty:declaracao-de-tashkent",
+        "treaty:acordo-de-simla",
+        "treaty:declaracao-de-lahore"
+      ],
+      "map": null,
+      "explanation": "O Tratado das Águas do Indo é de 1960. A Declaração de Tashkent (10 de janeiro de 1966) encerrou a guerra de 1965 com a retirada às posições anteriores a 5 de agosto de 1965. O Acordo de Simla (julho de 1972), sete meses depois da guerra de 1971, criou a Linha de Controle e o compromisso de resolver as disputas pacificamente. A Declaração de Lahore (21 de fevereiro de 1999) reafirmou Simla, mas logo depois tropas paquistanesas se infiltraram em Kargil, o que levou à guerra de maio a julho de 1999.",
+      "context": "Em abril de 2025, depois de a Índia suspender o Tratado das Águas do Indo, o Comitê de Segurança Nacional do Paquistão declarou que poderia pôr em suspenso todos os acordos bilaterais com a Índia, incluindo o de Simla — sinal de como essa arquitetura de acordos ficou frágil.",
+      "hints": [
+        "Dois deles foram assinados depois de guerras (1965 e 1971).",
+        "O mais recente foi assinado na cidade paquistanesa onde o premiê indiano chegou de ônibus."
+      ],
+      "primary_concept_id": "concept:conflito-da-caxemira",
+      "secondary_concept_ids": [
+        "concept:acordos-de-paz",
+        "concept:linha-de-controle"
+      ],
+      "difficulty": 4,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "treaty:tratado-das-aguas-do-indo",
+        "treaty:declaracao-de-tashkent",
+        "treaty:acordo-de-simla",
+        "treaty:declaracao-de-lahore",
+        "country:IND",
+        "country:PAK",
+        "valley:kashmir-valley"
+      ],
+      "sources": [
+        {
+          "title": "Fact Sheet: The Indus Waters Treaty 1960 and the Role of the World Bank",
+          "organization": "Banco Mundial",
+          "url": "https://www.worldbank.org/en/region/sar/brief/fact-sheet-the-indus-waters-treaty-1960-and-the-world-bank",
+          "accessed": "2026-12-01",
+          "supports": "Tratado assinado em 1960 por Índia, Paquistão e Banco Mundial"
+        },
+        {
+          "title": "Foreign Relations of the United States, 1964–1968, Volume XXV, Document 278 (nota editorial)",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v25/d278",
+          "accessed": "2026-12-01",
+          "supports": "Declaração de Tashkent de 10/1/1966; papel de Kosygin; retirada às posições anteriores a 5/8/1965"
+        },
+        {
+          "title": "Pahalgam attack: A simple guide to the Kashmir conflict",
+          "organization": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2025/5/2/pahalgam-attack-a-simple-guide-to-the-kashmir-conflict",
+          "published": "2025-05-02",
+          "accessed": "2026-12-01",
+          "supports": "Acordo de Simla de julho de 1972, sete meses após a guerra de 1971; criação da Linha de Controle; compromisso de solução pacífica"
+        },
+        {
+          "title": "The Lahore Declaration (and Joint Statement)",
+          "organization": "PA-X Peace Agreements Database (Universidade de Edimburgo)",
+          "url": "https://www.peaceagreements.org/agreements/577/",
+          "accessed": "2026-12-01",
+          "supports": "Declaração de Lahore de 21/2/1999, assinada por Vajpayee e Sharif, reafirmando o Acordo de Simla"
+        },
+        {
+          "title": "Pakistan violated peace agreement with India in 1999, says former Prime Minister Nawaz Sharif",
+          "organization": "Scroll.in",
+          "url": "https://scroll.in/latest/1068500/pakistan-violated-peace-agreement-with-india-in-1999-says-former-prime-minister-nawaz-sharif",
+          "published": "2024-05-29",
+          "accessed": "2026-12-01",
+          "supports": "Infiltração em Kargil (março–maio de 1999) e guerra de maio a julho de 1999"
+        },
+        {
+          "title": "Pakistan rejects Indian announcement to hold Indus Waters Treaty in abeyance",
+          "organization": "Radio Pakistan",
+          "url": "https://www.radio.gov.pk/24-04-2025/pakistan-rejects-indian-announcement-to-hold-indus-waters-treaty-in-abeyance",
+          "published": "2025-04-24",
+          "accessed": "2026-12-01",
+          "supports": "Decisão do Comitê de Segurança Nacional de 24/4/2025 sobre os acordos bilaterais, incluindo Simla"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Cada data conferida em uma fonte própria (Banco Mundial, FRUS, Al Jazeera, PA-X); Kargil no Scroll. Ordem inequívoca: 1960 < 1966 < 1972 < 1999. A Radio Pakistan relata a suspensão de Simla como decisão; a Geo News a descreve como direito que o Paquistão poderia exercer — por isso o contexto diz “poderia pôr em suspenso”."
+    },
+    {
+      "id": "q-hist-0404",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Qual documento, assinado em Pequim em 19 de dezembro de 1984, previu a devolução de Hong Kong à China em 1º de julho de 1997 e garantiu que as políticas básicas do território, com “alto grau de autonomia”, ficariam inalteradas por 50 anos — compromisso no centro das críticas à Lei de Segurança Nacional imposta por Pequim em 2020?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:declaracao-conjunta-sino-britanica"
+      ],
+      "map": null,
+      "explanation": "A Declaração Conjunta Sino-Britânica fez de Hong Kong uma Região Administrativa Especial com alto grau de autonomia, exceto em relações exteriores e defesa, e determinou que essas políticas, depois detalhadas na Lei Básica, durassem 50 anos — até 2047. É a base do arranjo conhecido como “um país, dois sistemas”. Em 30 de junho de 2020, Pequim impôs a Lei de Segurança Nacional sem passar pelo Legislativo local, e em março de 2024 Hong Kong aprovou a lei do Artigo 23, que ampliou as definições de interferência externa e espionagem.",
+      "context": "Depois de 2020, o Reino Unido abriu caminhos de residência e cidadania para cerca de 3 milhões de moradores de Hong Kong e encerrou seu acordo de extradição com o território.",
+      "hints": [
+        "É um acordo bilateral entre a antiga potência colonial e a China.",
+        "O prazo de 50 anos que ele fixou termina em 2047."
+      ],
+      "primary_concept_id": "treaty:declaracao-conjunta-sino-britanica",
+      "secondary_concept_ids": [
+        "concept:um-pais-dois-sistemas",
+        "concept:descolonizacao"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia",
+        "region:europa"
+      ],
+      "entity_ids": [
+        "treaty:declaracao-conjunta-sino-britanica",
+        "territory:HKG",
+        "country:CHN",
+        "country:GBR"
+      ],
+      "sources": [
+        {
+          "title": "Joint Declaration of the Government of the United Kingdom of Great Britain and Northern Ireland and the Government of the People's Republic of China on the Question of Hong Kong",
+          "organization": "Governo de Hong Kong — Constitutional and Mainland Affairs Bureau",
+          "url": "https://www.cmab.gov.hk/en/issues/jd2.htm",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em Pequim em 19/12/1984; devolução em 1/7/1997; alto grau de autonomia exceto relações exteriores e defesa; políticas inalteradas por 50 anos, a constar na Lei Básica"
+        },
+        {
+          "title": "Hong Kong's Freedoms: What China Promised and How It's Cracking Down",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/backgrounder/hong-kong-freedoms-democracy-protests-china-crackdown",
+          "accessed": "2026-12-01",
+          "supports": "Declaração de 1984; “um país, dois sistemas” até 2047; Lei de Segurança Nacional de 30/6/2020; lei do Artigo 23 em março de 2024; medidas britânicas (cidadania para 3 milhões, fim da extradição)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Texto integral conferido no site do governo de Hong Kong (a expressão “um país, dois sistemas” não aparece no texto, por isso é apresentada como o arranjo derivado dele); desdobramentos de 2020–2024 no CFR (modificado em 9/2/2026)."
+    },
+    {
+      "id": "q-hist-0405",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Entre 23 de novembro e 7 de dezembro de 2019, cerca de 97,7% dos votos no referendo de Bougainville — previsto no acordo de paz de 2001 que encerrou o conflito iniciado em torno da mina de cobre de Panguna — foram pela independência. De qual país Bougainville votou por se separar?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:PNG"
+      ],
+      "map": null,
+      "explanation": "Foram 176.928 votos pela independência contra 3.043 pela “autonomia ampliada”. O conflito começou em 1988, quando o Exército Revolucionário de Bougainville se formou em meio a tensões sobre a mina de Panguna, operada por uma subsidiária da Rio Tinto, e deixou entre 15 mil e 20 mil mortos, segundo o governo autônomo; o Acordo de Paz de Bougainville foi assinado em Arawa em 30 de agosto de 2001. O resultado do referendo não é vinculante: passa por consultas entre os governos de Bougainville e de Papua-Nova Guiné e pode ser levado ao Parlamento Nacional.",
+      "context": "Em novembro de 2026, o Governo Autônomo de Bougainville fixou 1º de setembro de 2027 como meta para declarar e assumir o “autogoverno”.",
+      "hints": [
+        "Bougainville fica no arquipélago das Salomão, mas não pertence ao Estado das Ilhas Salomão.",
+        "O país ocupa a metade oriental de uma grande ilha dividida com a Indonésia."
+      ],
+      "primary_concept_id": "concept:autodeterminacao",
+      "secondary_concept_ids": [
+        "concept:secessao",
+        "concept:acordos-de-paz"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:oceania"
+      ],
+      "entity_ids": [
+        "country:PNG",
+        "archipelago:bougainville-island",
+        "country:SLB",
+        "sea:solomon-sea",
+        "island:new-guinea",
+        "treaty:acordo-de-paz-de-bougainville"
+      ],
+      "sources": [
+        {
+          "title": "Bougainville Referendum Commission — resultados",
+          "organization": "Bougainville Referendum Commission",
+          "url": "https://bougainville-referendum.org/",
+          "accessed": "2026-12-01",
+          "supports": "Votação de 23/11 a 7/12/2019; anúncio em 11/12/2019; 176.928 votos pela independência, 3.043 pela autonomia ampliada, 1.096 inválidos (97,7% do total)"
+        },
+        {
+          "title": "History",
+          "organization": "Autonomous Bougainville Government",
+          "url": "https://www.abg.gov.pg/index.php/about/history",
+          "accessed": "2026-12-01",
+          "supports": "Formação do BRA em 1988 em torno da mina de Panguna (subsidiária da Rio Tinto); 15–20 mil mortos; acordo de paz assinado em Arawa em 30/8/2001"
+        },
+        {
+          "title": "Referendum",
+          "organization": "Autonomous Bougainville Government",
+          "url": "https://www.abg.gov.pg/index.php/peace-agreement/referendum",
+          "accessed": "2026-12-01",
+          "supports": "Referendo previsto no Acordo de Paz e nas Constituições; resultado não vinculante, sujeito a consultas e ao Parlamento Nacional"
+        },
+        {
+          "title": "ABG targets June 2027 for completion of Self-Government preparations",
+          "organization": "Autonomous Bougainville Government",
+          "url": "https://abg.gov.pg/index.php?/news/read/abg-targets-june-2027-for-completion-of-self-government-preparations",
+          "published": "2026-11-26",
+          "accessed": "2026-12-01",
+          "supports": "Meta de 1º/9/2027 para declarar e assumir o autogoverno"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Resultados conferidos na comissão oficial do referendo (97,7% calculado sobre o total de cédulas); histórico, base legal e meta de 2027 em páginas do governo autônomo."
+    },
+    {
+      "id": "q-hist-0406",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Em que ano o governo indiano revogou o artigo 370 da Constituição, que dava status especial e semiautonomia a Jammu e Caxemira — medida que o Paquistão condenou como violação do Acordo de Simla?",
+      "answer_type": "year",
+      "answer_categories": [],
+      "correct_number": 2019,
+      "number_tolerance": 0,
+      "map": null,
+      "explanation": "Em agosto de 2019, cerca de seis meses depois do atentado de Pulwama, o governo de Narendra Modi revogou unilateralmente o artigo 370 e acabou com a semiautonomia de Jammu e Caxemira. O Paquistão, que administra Azad Caxemira e Gilgit-Baltistão e reivindica a região inteira, viu a medida como grave injustiça e violação do Acordo de Simla. A decisão é o pano de fundo da escalada de 2025: o ataque de Pahalgam, a suspensão do Tratado das Águas do Indo e a Operação Sindoor.",
+      "context": "Em setembro de 2026, o Paquistão voltou a rejeitar declarações indianas sobre o status da Caxemira e a pedir um plebiscito supervisionado pela ONU.",
+      "hints": [
+        "Foi no fim da década de 2010.",
+        "Aconteceu no mesmo ano do atentado de Pulwama, em fevereiro."
+      ],
+      "primary_concept_id": "concept:conflito-da-caxemira",
+      "secondary_concept_ids": [
+        "concept:autonomia-territorial",
+        "treaty:acordo-de-simla"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "valley:kashmir-valley",
+        "country:IND",
+        "country:PAK",
+        "treaty:acordo-de-simla",
+        "disputed_territory:gilgit-baltistao"
+      ],
+      "sources": [
+        {
+          "title": "Conflict Between India and Pakistan — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-between-india-and-pakistan",
+          "accessed": "2026-12-01",
+          "supports": "“In August 2019”, revogação do artigo 370 e fim do status especial; reação paquistanesa; rejeição paquistanesa de 7/9/2026 e pedido de plebiscito"
+        },
+        {
+          "title": "Pahalgam attack: A simple guide to the Kashmir conflict",
+          "organization": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2025/5/2/pahalgam-attack-a-simple-guide-to-the-kashmir-conflict",
+          "published": "2025-05-02",
+          "accessed": "2026-12-01",
+          "supports": "Revogação unilateral cerca de seis meses após o atentado de Pulwama (fevereiro de 2019); fim da semiautonomia; Paquistão a condenou como violação do Acordo de Simla"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Ano conferido no CFR (frase literal “In August 2019”) e coerente com a Al Jazeera (seis meses após Pulwama, fev./2019)."
+    },
+    {
+      "id": "q-phys-0401",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Pelo Tratado das Águas do Indo (1960), seis rios da bacia foram divididos entre Índia e Paquistão. Selecione os três “rios ocidentais”, cujas águas ficaram reservadas principalmente ao Paquistão.",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "river"
+      ],
+      "correct_entity_ids": [
+        "river:indus",
+        "river:jhelum",
+        "river:chenab"
+      ],
+      "map": null,
+      "explanation": "Os rios ocidentais — Indo, Jhelum e Chenab — cabem ao Paquistão, e os orientais — Ravi, Beas e Sutlej —, à Índia. Os três ocidentais passam por território administrado pela Índia antes de chegar ao Paquistão, e por isso usinas indianas como as de Kishenganga e Ratle viraram objeto de arbitragem. Desde abril de 2025 a Índia mantém o tratado “em suspenso”, e Islamabad diz que qualquer tentativa de interromper ou desviar esses fluxos seria tratada como ato de guerra.",
+      "context": "Em agosto de 2026, a Corte de Arbitragem do caso dos Rios Ocidentais decidiu que o tratado segue em vigor e limitou obras na usina de Ratle, no Chenab, até um parecer técnico previsto para 2027.",
+      "hints": [
+        "O maior deles dá nome ao tratado.",
+        "Um deles corta o Vale da Caxemira e passa por Srinagar."
+      ],
+      "primary_concept_id": "concept:recursos-hidricos-transfronteiricos",
+      "secondary_concept_ids": [
+        "treaty:tratado-das-aguas-do-indo",
+        "river:indus"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "river:indus",
+        "river:jhelum",
+        "river:chenab",
+        "river:ravi",
+        "river:beas",
+        "river:sutlej",
+        "treaty:tratado-das-aguas-do-indo",
+        "country:IND",
+        "country:PAK",
+        "country:CHN",
+        "valley:kashmir-valley"
+      ],
+      "sources": [
+        {
+          "title": "Fact Sheet: The Indus Waters Treaty 1960 and the Role of the World Bank",
+          "organization": "Banco Mundial",
+          "url": "https://www.worldbank.org/en/region/sar/brief/fact-sheet-the-indus-waters-treaty-1960-and-the-world-bank",
+          "accessed": "2026-12-01",
+          "supports": "Rios orientais (Ravi, Beas, Sutlej) para a Índia; ocidentais (Indo, Jhelum, Chenab) para o Paquistão"
+        },
+        {
+          "title": "Court of Arbitration Finds that the Indus Water Treaty Remains in Force",
+          "organization": "American Society of International Law (ASIL)",
+          "url": "https://asil.org/ilib/court-of-arbitration-finds-that-the-indus-water-treaty-remains-in-force/",
+          "accessed": "2026-12-01",
+          "supports": "Sentença de 31/8/2026 (caso dos Rios Ocidentais); usinas de Kishenganga e Ratle; limite a obras em Ratle até decisão do perito neutro prevista para julho de 2027"
+        },
+        {
+          "title": "Pakistan rejects Indian announcement to hold Indus Waters Treaty in abeyance",
+          "organization": "Radio Pakistan",
+          "url": "https://www.radio.gov.pk/24-04-2025/pakistan-rejects-indian-announcement-to-hold-indus-waters-treaty-in-abeyance",
+          "published": "2025-04-24",
+          "accessed": "2026-12-01",
+          "supports": "Interromper ou desviar as águas seria ato de guerra (posição paquistanesa)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Divisão dos rios conferida na ficha oficial do Banco Mundial; usinas e decisão de 2026 na ASIL; posição paquistanesa na Radio Pakistan. A passagem dos três rios por território administrado pela Índia é geografia básica do curso (Ladakh/Caxemira/Jammu)."
+    },
+    {
+      "id": "q-phys-0402",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "O templo khmer de Preah Vihear, que a Corte Internacional de Justiça atribuiu ao Camboja em 1962 e que foi danificado nos combates de dezembro de 2025, fica num promontório de qual cordilheira, que marca a fronteira entre Tailândia e Camboja nesse setor?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "mountain_range"
+      ],
+      "correct_entity_ids": [
+        "mountain_range:dangrek-mountains"
+      ],
+      "map": null,
+      "explanation": "Os Montes Dângrêk formam a divisa entre os dois países no norte do Camboja. O tratado franco-siamês de 1904 mandava a fronteira seguir a linha divisória de águas da cordilheira; um mapa produzido em 1907 por oficiais da comissão mista pôs o templo do lado cambojano, e a CIJ concluiu em 1962 que a Tailândia havia aceitado esse mapa por décadas. A sentença mandou a Tailândia retirar suas forças do templo, mas não encerrou a disputa sobre as áreas em volta.",
+      "context": "Nos combates de dezembro de 2025, o templo de Preah Vihear e o de Ta Kwai foram danificados, e os dois países trocaram acusações com base na Convenção de Haia de 1954 sobre bens culturais.",
+      "hints": [
+        "Nesse setor, a fronteira deveria seguir a divisória de águas da serra.",
+        "Não é a Cordilheira dos Cardamomos, no sudoeste do Camboja."
+      ],
+      "primary_concept_id": "mountain_range:dangrek-mountains",
+      "secondary_concept_ids": [
+        "concept:disputas-de-fronteira",
+        "concept:divisor-de-aguas"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "mountain_range:dangrek-mountains",
+        "country:KHM",
+        "country:THA"
+      ],
+      "sources": [
+        {
+          "title": "Summary of the Judgment of 15 June 1962 — Temple of Preah Vihear (Cambodia v. Thailand)",
+          "organization": "Corte Internacional de Justiça",
+          "url": "https://icj-cij.org/node/103890",
+          "accessed": "2026-12-01",
+          "supports": "Templo num promontório da cordilheira Dangrek, que forma a fronteira; tratado de 1904 e divisória de águas; mapa de 1907; aceitação tailandesa; templo em território cambojano; retirada de forças"
+        },
+        {
+          "title": "Temple of Preah Vihear (Cambodia v. Thailand)",
+          "organization": "Corte Internacional de Justiça",
+          "url": "https://www.icj-cij.org/case/45",
+          "accessed": "2026-12-01",
+          "supports": "Sentença de mérito de 15/6/1962"
+        },
+        {
+          "title": "From standoff to clashes: Thai-Cambodian border tensions in 2025",
+          "organization": "The Nation (Tailândia)",
+          "url": "https://www.nationthailand.com/news/asean/40060540",
+          "accessed": "2026-12-01",
+          "supports": "Danos a Prasat Preah Vihear e Prasat Ta Kwai em dezembro de 2025; invocação da Convenção de Haia de 1954; leitura tailandesa de que a CIJ não fixou a linha de fronteira em volta"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Localização e raciocínio jurídico conferidos no resumo oficial da CIJ; danos de 2025 no The Nation. O placar exato da votação de 1962 foi omitido porque o texto do resumo estava parcialmente ilegível."
+    },
+    {
+      "id": "q-phys-0403",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "map_locate",
+      "prompt": "Identifique o estreito destacado no mapa.",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "strait",
+        "channel",
+        "sound"
+      ],
+      "correct_entity_ids": [
+        "strait:taiwan-strait"
+      ],
+      "map": {
+        "highlight_entity_ids": [
+          "strait:taiwan-strait"
+        ],
+        "focus_bbox": [
+          115,
+          20.5,
+          125,
+          27.5
+        ]
+      },
+      "explanation": "O Estreito de Taiwan separa a ilha de Taiwan do continente chinês e liga o Mar da China Meridional, ao sul, ao Mar da China Oriental, ao norte; tem cerca de 180 km de largura, com 126 km no ponto mais estreito. A “linha mediana”, traçada em 1955 por um general da Força Aérea dos EUA, nunca teve status legal; Pequim nega desde 2020 que ela exista, e aviões militares chineses passaram a cruzá-la quase diariamente depois dos exercícios de agosto de 2022. As ilhas de Penghu, Kinmen e Matsu, controladas por Taiwan, ficam no estreito ou junto à costa chinesa.",
+      "context": "É o cenário central de uma eventual crise entre China e EUA: qualquer bloqueio ou travessia militar passaria por essas águas.",
+      "hints": [
+        "Separa os dois governos que disputam a herança da China desde 1949.",
+        "Liga os dois “mares da China”."
+      ],
+      "primary_concept_id": "strait:taiwan-strait",
+      "secondary_concept_ids": [
+        "concept:gargalos-maritimos",
+        "concept:crise-do-estreito-de-taiwan"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "strait:taiwan-strait",
+        "country:TWN",
+        "country:CHN",
+        "island:taiwan",
+        "sea:south-china-sea",
+        "sea:east-china-sea"
+      ],
+      "sources": [
+        {
+          "title": "Taiwan Strait",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/Taiwan_Strait",
+          "accessed": "2026-12-01",
+          "supports": "Largura (~180 km; 126 km no ponto mais estreito); Mar da China Meridional ao sul e Oriental ao norte; Penghu, Kinmen e Matsu sob controle de Taiwan; linha mediana de 1955 (Davis), sem status legal; negação chinesa em 2020"
+        },
+        {
+          "title": "Confrontation Over Taiwan — Global Conflict Tracker",
+          "organization": "Council on Foreign Relations",
+          "url": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-over-taiwan",
+          "accessed": "2026-12-01",
+          "supports": "Mais de 300 cruzamentos da linha mediana em 2022 e cruzamentos quase diários desde então"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Geografia conferida na Wikipedia; uso militar da linha mediana no CFR (atualizado em out./2026). Conferir no jogo se a geometria NE do estreito aparece bem no recorte informado."
+    },
+    {
+      "id": "q-phys-0404",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Ordene, da nascente à foz, os países atravessados pelo rio que nasce no Tibete como Yarlung Tsangpo e chega à Baía de Bengala — rio em cujo curso inferior tibetano a China começou a construir, em julho de 2025, um megaprojeto hidrelétrico que preocupa os vizinhos a jusante.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:CHN",
+        "country:IND",
+        "country:BGD"
+      ],
+      "map": null,
+      "explanation": "O rio nasce no sudoeste do Tibete, corre para leste como Yarlung Tsangpo e atravessa gargantas profundas até entrar em Arunachal Pradesh, na Índia, onde se chama Siang; em Assam passa a ser o Brahmaputra. Em Bangladesh, recebe o nome de Jamuna, junta-se ao Ganges (Padma) e deságua na Baía de Bengala como Meghna. A obra lançada pelo premiê Li Qiang em 19 de julho de 2025, em Nyingchi, prevê cinco usinas em cascata e investimento de cerca de 1,2 trilhão de yuans.",
+      "context": "Índia e Bangladesh pedem transparência e dados hidrológicos, temendo efeitos sobre vazão, cheias e agricultura. A obra fica perto de Arunachal Pradesh, estado indiano que a China reivindica.",
+      "hints": [
+        "São três países, e o rio muda de nome em cada um.",
+        "A foz é compartilhada com o Ganges num grande delta."
+      ],
+      "primary_concept_id": "river:brahmaputra",
+      "secondary_concept_ids": [
+        "concept:recursos-hidricos-transfronteiricos",
+        "river:yarlung"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "country:CHN",
+        "country:IND",
+        "country:BGD",
+        "river:yarlung",
+        "river:brahmaputra",
+        "river:ganges",
+        "bay:bay-of-bengal",
+        "plateau:tibetan-plateau",
+        "gorge:yarlung-tsangpo-grand-canyon",
+        "disputed_territory:arunachal-pradesh"
+      ],
+      "sources": [
+        {
+          "title": "Brahmaputra River",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+          "accessed": "2026-12-01",
+          "supports": "Curso: Yarlung Tsangpo no Tibete; Siang/Dihang em Arunachal Pradesh; Brahmaputra em Assam; Jamuna em Bangladesh; junção com o Padma e foz na Baía de Bengala pelo Meghna"
+        },
+        {
+          "title": "Premier Li announces start of construction of hydropower project on lower reaches of Yarlung Zangbo River",
+          "organization": "China Daily",
+          "url": "https://www.chinadaily.com.cn/a/202507/19/WS687b6e94a310ad07b5d90d42.html",
+          "published": "2025-07-19",
+          "accessed": "2026-12-01",
+          "supports": "Início das obras em 19/7/2025 em Nyingchi; cinco usinas em cascata; ~1,2 trilhão de yuans"
+        },
+        {
+          "title": "Medog Hydropower Station",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/Medog_Hydropower_Station",
+          "accessed": "2026-12-01",
+          "supports": "Preocupações de Índia e Bangladesh (vazão, cheias, dados hidrológicos); proximidade de Arunachal Pradesh"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Sequência CHN → IND → BGD conferida na Wikipedia; obra de 2025 na fonte oficial chinesa (China Daily) e reações no verbete do projeto (que tem avisos de manutenção; usado só para o contexto). O dataset do jogo (ponto de vista do Brasil) atribui Arunachal Pradesh à Índia."
+    }
+  ]
+}

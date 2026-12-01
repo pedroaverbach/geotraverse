@@ -1,0 +1,1785 @@
+{
+  "questions": [
+    {
+      "id": "q-geopol-0501",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em fevereiro de 2025, dias depois de uma visita do secretário de Estado americano Marco Rubio, qual país latino-americano formalizou sua saída da Iniciativa Cinturão e Rota, da China — e, em janeiro de 2026, teve declarada inconstitucional por sua Suprema Corte a concessão de dois terminais portuários operados por uma subsidiária da CK Hutchison, de Hong Kong?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:PAN"
+      ],
+      "map": null,
+      "explanation": "O Panamá foi o primeiro país latino-americano a aderir formalmente à Iniciativa Cinturão e Rota, em 2017, e o primeiro a deixá-la: o presidente José Raúl Mulino anunciou em 6 de fevereiro de 2025 que havia notificado a saída, depois de Washington cobrar menos influência chinesa sobre o canal. No fim de janeiro de 2026, a Suprema Corte declarou inconstitucionais as normas que sustentavam a concessão da Panama Ports Company sobre os terminais de Balboa (lado do Pacífico) e Cristóbal (lado do Atlântico), renovada em 2021 por 25 anos sem licitação. Com a decisão publicada em fevereiro, a Autoridade Marítima do Panamá assumiu a transição com operadores provisórios, e a CK Hutchison anunciou arbitragem internacional.",
+      "context": "Trump voltou à Casa Branca em 2025 dizendo que a presença chinesa no canal — devolvido pelos EUA ao Panamá em 1999 e por onde passa cerca de 5% do comércio marítimo mundial — ameaçava a segurança americana. Pequim acusou Washington de “coerção” e prometeu proteger suas empresas, o que fez dos portos panamenhos um caso exemplar da rivalidade EUA–China no hemisfério.",
+      "hints": [
+        "Foi o primeiro país da América Latina a aderir formalmente à iniciativa chinesa, em 2017.",
+        "Washington alegava que a presença chinesa ameaçava uma infraestrutura que os próprios EUA construíram."
+      ],
+      "primary_concept_id": "country:PAN",
+      "secondary_concept_ids": [
+        "concept:rivalidade-eua-china",
+        "concept:canais-interoceanicos",
+        "concept:gargalos-maritimos"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "country:PAN",
+        "country:USA",
+        "country:CHN",
+        "river:panama-canal",
+        "sea:caribbean-sea",
+        "gulf:gulf-of-panama"
+      ],
+      "sources": [
+        {
+          "title": "China slams US as Panama quits Belt and Road Initiative",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/2/7/china-blasts-us-as-panama-quits-belt-and-road-initiative",
+          "published": "2025-02-07",
+          "accessed": "2026-12-01",
+          "supports": "Anúncio de Mulino (6/2/2025), visita de Rubio, adesão em 2017 como primeiro país latino-americano, reação chinesa"
+        },
+        {
+          "title": "Panama court rules Chinese control of canal ports unconstitutional",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/1/30/panama-court-rules-chinese-control-of-canal-ports-unconstitutional",
+          "published": "2026-01-30",
+          "accessed": "2026-12-01",
+          "supports": "Decisão da Suprema Corte; Panama Ports Company (CK Hutchison); Balboa no Pacífico e Cristóbal no Atlântico; renovação de 2021; pressão de Trump; 5% do comércio marítimo"
+        },
+        {
+          "title": "Panama finalizes Supreme Court ruling scrapping Hutchison ports deal",
+          "organization": "The Tico Times",
+          "url": "https://ticotimes.net/2026/02/23/panama-finalizes-supreme-court-ruling-scrapping-hutchison-ports-deal",
+          "published": "2026-02-23",
+          "accessed": "2026-12-01",
+          "supports": "Publicação da decisão (23/2/2026), transição pela Autoridade Marítima, operadores provisórios e arbitragem anunciada pela CK Hutchison"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Saída da Iniciativa Cinturão e Rota conferida na Al Jazeera (fev./2025). Decisão judicial conferida na Al Jazeera (30/1/2026) e no Tico Times (23/2/2026); as fontes divergem entre 29 e 30 de janeiro para a data da decisão, por isso o texto diz “fim de janeiro de 2026”."
+    },
+    {
+      "id": "q-geopol-0502",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Uma ordem executiva assinada por Donald Trump em 20 de janeiro de 2025 mandou o governo federal americano chamar de “Golfo da América” a porção sob jurisdição dos EUA de um golfo cujo nome tradicional o México fez questão de manter. Selecione todos os países que têm litoral nesse golfo.",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:USA",
+        "country:MEX",
+        "country:CUB"
+      ],
+      "map": null,
+      "explanation": "O Golfo do México é margeado pelos EUA (Texas, Louisiana, Mississippi, Alabama e Flórida), pela costa leste do México e por Cuba; liga-se ao Atlântico pelo Estreito da Flórida e ao Mar do Caribe pelo Canal de Iucatã. A ordem executiva renomeou, para uso do governo federal, a área da plataforma continental americana até o limite marítimo com o México e com Cuba. O México rejeitou a mudança, sustentou que ela só poderia valer para a porção sob jurisdição americana e, em maio de 2025, processou o Google por exibir o novo nome aos usuários nos EUA.",
+      "context": "A troca vale para o governo federal americano; fora dos EUA, até o Google Maps continuou exibindo “Golfo do México”. Foi um gesto simbólico de afirmação no hemisfério — a mesma ordem restabeleceu o nome Monte McKinley para o pico mais alto da América do Norte.",
+      "hints": [
+        "Um dos três é uma ilha.",
+        "O golfo se comunica com o Atlântico por um estreito e com o Caribe por um canal."
+      ],
+      "primary_concept_id": "gulf:gulf-of-mexico",
+      "secondary_concept_ids": [
+        "concept:toponimia-politica",
+        "concept:relacoes-eua-mexico"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "gulf:gulf-of-mexico",
+        "country:USA",
+        "country:MEX",
+        "country:CUB",
+        "strait:florida-strait",
+        "channel:yucatan-channel"
+      ],
+      "sources": [
+        {
+          "title": "Restoring Names That Honor American Greatness (ordem executiva)",
+          "organization": "Casa Branca (whitehouse.gov)",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/01/restoring-names-that-honor-american-greatness/",
+          "published": "2025-01-20",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em 20/1/2025; área renomeada (plataforma continental dos EUA até o limite marítimo com México e Cuba); Monte McKinley"
+        },
+        {
+          "title": "Mexico is suing Google over 'Gulf of America' label, Sheinbaum says",
+          "organization": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2025/5/9/mexico-is-suing-google-over-gulf-of-america-label-sheinbaum-says",
+          "published": "2025-05-09",
+          "accessed": "2026-12-01",
+          "supports": "Processo do México contra o Google (maio/2025) e argumento de que o novo nome só valeria sobre a plataforma continental americana"
+        },
+        {
+          "title": "Gulf of Mexico",
+          "organization": "Encyclopedia.com (World of Earth Science)",
+          "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/gulf-mexico",
+          "accessed": "2026-12-01",
+          "supports": "Golfo limitado pelos EUA (Alabama, Flórida, Louisiana, Mississippi e Texas), por Cuba e pelo leste do México; ligações pelo Estreito da Flórida e pelo Canal de Iucatã"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Texto da ordem executiva lido no site da Casa Branca. Posição mexicana conferida na Al Jazeera (9/5/2025). Países ribeirinhos conferidos na Encyclopedia.com e coerentes com o grafo marítimo do jogo (costa USA, MEX, CUB)."
+    },
+    {
+      "id": "q-geopol-0503",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 14 de junho de 2022, um acordo assinado em Ottawa encerrou a chamada “guerra do uísque” — quase 50 anos de disputa pela minúscula Ilha Hans (Tartupaluk), no estreito entre a Groenlândia e a Ilha Ellesmere — com uma linha de fronteira que corta a ilha ao meio. Quais dois Estados passaram a ter, assim, uma fronteira terrestre entre si?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country",
+        "dependency"
+      ],
+      "correct_entity_ids": [
+        "country:CAN",
+        "country:DNK"
+      ],
+      "accepted_alternatives": [
+        [
+          "country:CAN",
+          "territory:GRL"
+        ]
+      ],
+      "map": null,
+      "explanation": "Em 1973, Canadá e Dinamarca traçaram sua divisa no Estreito de Nares, a meio caminho entre as duas margens, mas deixaram em aberto a soberania sobre a ilhota de cerca de 1,3 km². A partir de 1984, os dois lados se revezaram fincando bandeiras e deixando garrafas de bebida na ilha, o que deu apelido à disputa. O acordo de 2022, firmado pelo Canadá e pelo Reino da Dinamarca junto com o governo da Groenlândia, dividiu a ilha e também delimitou a fronteira marítima no Mar de Lincoln e a plataforma continental no Mar do Labrador; o Parlamento dinamarquês o aprovou em dezembro de 2023.",
+      "context": "Foi a primeira fronteira em terra firme da Groenlândia. A solução negociada contrasta com a pressão dos EUA sobre a ilha: em janeiro de 2026, Trump ameaçou com tarifas os europeus que se opunham à compra da Groenlândia e depois anunciou, com o secretário-geral da OTAN, um “marco” para um acordo sobre o Ártico, enquanto Dinamarca e Groenlândia repetiam que ela não está à venda.",
+      "hints": [
+        "A ilha fica a cerca de 1.100 km do Polo Norte, no estreito que separa a Groenlândia da América do Norte.",
+        "Um dos lados não é a Groenlândia em si, mas o Estado do qual ela é território autônomo."
+      ],
+      "primary_concept_id": "concept:fronteiras-no-artico",
+      "secondary_concept_ids": [
+        "concept:solucao-pacifica-de-disputas",
+        "territory:GRL"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas",
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:CAN",
+        "country:DNK",
+        "territory:GRL",
+        "island:greenland",
+        "island:ellesmere-island",
+        "strait:nares-strait",
+        "channel:kennedy-channel",
+        "sea:lincoln-sea",
+        "sea:labrador-sea",
+        "country:USA"
+      ],
+      "sources": [
+        {
+          "title": "Canada and the Kingdom of Denmark, together with Greenland, reach historic agreement on long-standing boundary disputes",
+          "organization": "Global Affairs Canada (Governo do Canadá)",
+          "url": "https://www.canada.ca/en/global-affairs/news/2022/06/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-long-standing-boundary-disputes.html",
+          "published": "2022-06-14",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em Ottawa em 14/6/2022; fronteira terrestre em Tartupaluk (Ilha Hans); limites no Mar de Lincoln e no Mar do Labrador; partes signatárias"
+        },
+        {
+          "title": "Denmark, Canada to sign deal ending dispute over tiny Arctic isle",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2022/6/14/denmark-canada-to-sign-deal-ending-dispute-over-tiny-arctic-isle",
+          "published": "2022-06-14",
+          "accessed": "2026-12-01",
+          "supports": "Localização no Estreito de Nares, área de 1,3 km², divisa de 1973, ritual de bandeiras e bebidas desde 1984, apelido “whisky war”"
+        },
+        {
+          "title": "Greenland officially receives first border on solid land",
+          "organization": "Polar Journal",
+          "url": "https://polarjournal.net/greenland-officially-receives-first-border-on-solid-land/",
+          "published": "2023-12-21",
+          "accessed": "2026-12-01",
+          "supports": "Aprovação do acordo pelo Parlamento dinamarquês em dezembro de 2023; primeira fronteira terrestre da Groenlândia"
+        },
+        {
+          "title": "Trump's Greenland 'framework' deal: What we know about it, what we don't",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/1/22/trumps-greenland-framework-deal-what-we-know-about-it-what-we-dont",
+          "published": "2026-01-22",
+          "accessed": "2026-12-01",
+          "supports": "Contexto de 2026: ameaça de tarifas a oito países europeus, “marco” anunciado com Mark Rutte, posição de Dinamarca e Groenlândia"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Acordo conferido no comunicado do governo canadense; histórico da disputa na Al Jazeera (2022); aprovação dinamarquesa no Polar Journal (dez./2023). Não foi localizada fonte com a data de entrada em vigor, por isso o texto fala só em assinatura e aprovação. Aceita-se Groenlândia no lugar da Dinamarca, pois a ilha pertence ao Reino da Dinamarca no grafo."
+    },
+    {
+      "id": "q-geopol-0504",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual rota marítima, que cruza o arquipélago ártico canadense entre o Mar de Beaufort e a Baía de Baffin, o Canadá considera águas interiores por título histórico, enquanto os EUA a tratam como estreito usado para a navegação internacional, com direito de passagem em trânsito?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "channel",
+        "strait",
+        "sea",
+        "sound"
+      ],
+      "correct_entity_ids": [
+        "channel:northwest-passage"
+      ],
+      "map": null,
+      "explanation": "Para Ottawa, todas as águas do arquipélago ártico — incluindo os vários canais chamados de Passagem do Noroeste — são águas interiores canadenses, delimitadas por linhas de base retas fixadas em 1985–1986; nelas não haveria direito de passagem de navios estrangeiros. Washington sustenta que a passagem liga áreas de alto-mar e é, portanto, um estreito internacional. Depois que o quebra-gelo americano Polar Sea a atravessou em 1985 sem pedir autorização, os dois países assinaram em 1988 o Acordo de Cooperação Ártica: os EUA passaram a pedir consentimento para as viagens de seus quebra-gelos, sem que nenhum lado abrisse mão de sua posição jurídica.",
+      "context": "Com o recuo do gelo marinho, a passagem pode encurtar rotas entre Europa e Ásia, o que aumenta o peso da disputa. A Rússia defende posição parecida com a canadense para os estreitos da Rota do Mar do Norte — e os EUA, que não ratificaram a Convenção da ONU sobre o Direito do Mar, contestam as duas.",
+      "hints": [
+        "Durante séculos, exploradores europeus procuraram por ela um atalho para a Ásia.",
+        "Seu equivalente russo, ao longo da costa da Sibéria, é a Rota do Mar do Norte."
+      ],
+      "primary_concept_id": "channel:northwest-passage",
+      "secondary_concept_ids": [
+        "concept:aguas-interiores-vs-estreito-internacional",
+        "treaty:cnudm"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "channel:northwest-passage",
+        "country:CAN",
+        "country:USA",
+        "archipelago:canadian-arctic-archipelago",
+        "sea:beaufort-sea",
+        "bay:baffin-bay",
+        "strait:m-clure-strait",
+        "strait:prince-of-wales-strait",
+        "treaty:cnudm"
+      ],
+      "sources": [
+        {
+          "title": "Question Period Note: Arctic Sovereignty - General",
+          "organization": "Global Affairs Canada (Open Government)",
+          "url": "https://search.open.canada.ca/qpnotes/record/dfatd-maecd%2C00093-2010",
+          "accessed": "2026-12-01",
+          "supports": "Posição canadense: águas interiores por título histórico, linhas de base retas de 1986; posição americana de estreito internacional; acordo de 1988"
+        },
+        {
+          "title": "Agree to Disagree: Revisiting the Legal Status of Canada's Northwest Passage Claim",
+          "organization": "Georgetown Journal of International Law",
+          "url": "https://www.law.georgetown.edu/international-law-journal/blog/agree-to-disagree-revisiting-the-legal-status-of-canadas-northwest-passage-claim/",
+          "published": "2021-04-26",
+          "accessed": "2026-12-01",
+          "supports": "Posição americana (estreito internacional, passagem em trânsito) e cláusula do acordo de 1988 que preserva as posições jurídicas"
+        },
+        {
+          "title": "1985 Polar Sea controversy",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/1985_Polar_Sea_controversy",
+          "accessed": "2026-12-01",
+          "supports": "Travessia do Polar Sea em 1985 sem autorização formal; linhas de base de 10/9/1985; Acordo de Cooperação Ártica de 11/1/1988"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Posição canadense conferida em nota oficial do governo do Canadá; posição americana em análise jurídica de Georgetown (perspectiva independente). As fontes datam as linhas de base de 1985 (decreto) e 1986 (vigência), daí “1985–1986”."
+    },
+    {
+      "id": "q-geopol-0505",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em setembro de 2024, Canadá e EUA criaram uma força-tarefa conjunta para negociar sua fronteira marítima em qual mar do Ártico, ao norte do Alasca e do Yukon, onde o Canadá defende o prolongamento do meridiano 141° O e os EUA, uma linha equidistante das costas?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "sea",
+        "gulf",
+        "bay",
+        "ocean"
+      ],
+      "correct_entity_ids": [
+        "sea:beaufort-sea"
+      ],
+      "map": null,
+      "explanation": "A divergência nasce da leitura do tratado anglo-russo de 1825, que fixou a divisa no meridiano 141° O “até o Oceano Glacial”: para o Canadá, a linha continua mar adentro; para os EUA — que herdaram o tratado ao comprar o Alasca da Rússia em 1867 —, ele só trata da fronteira terrestre, e o limite no mar deve seguir a equidistância. Entre as duas linhas fica uma cunha de mar e de fundo marinho com potencial de petróleo e gás. A força-tarefa anunciada em 24 de setembro de 2024 também deve tratar da sobreposição das plataformas continentais dos dois países no Oceano Ártico central.",
+      "context": "É uma das poucas disputas de fronteira pendentes entre dois aliados com a fronteira pacífica mais longa do mundo. O anúncio citou a “competição estratégica crescente” no Ártico, onde o degelo valoriza recursos e rotas.",
+      "hints": [
+        "Leva o nome de um hidrógrafo da Marinha britânica.",
+        "Fica a leste do Mar de Chukchi e banha a entrada ocidental da Passagem do Noroeste."
+      ],
+      "primary_concept_id": "sea:beaufort-sea",
+      "secondary_concept_ids": [
+        "concept:fronteiras-no-artico",
+        "concept:fronteira-maritima"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "sea:beaufort-sea",
+        "country:CAN",
+        "country:USA",
+        "component:USA#1",
+        "sea:chukchi-sea",
+        "ocean:arctic-ocean",
+        "channel:northwest-passage"
+      ],
+      "sources": [
+        {
+          "title": "Joint Statement on Creation of Joint Task Force to Negotiate Beaufort Sea Boundary",
+          "organization": "Global Affairs Canada (Governo do Canadá)",
+          "url": "https://www.canada.ca/en/global-affairs/news/2024/09/joint-statement-on-creation-of-joint-task-force-to-negotiate-beaufort-sea-boundary.html",
+          "published": "2024-09-24",
+          "accessed": "2026-12-01",
+          "supports": "Criação da força-tarefa em 24/9/2024; área ao norte do Alasca, do Yukon e dos Territórios do Noroeste; plataforma continental no Ártico central; competição estratégica"
+        },
+        {
+          "title": "Canada-US Territorial Dispute in the Beaufort Sea",
+          "organization": "Craig Forcese (professor de direito internacional, Universidade de Ottawa)",
+          "url": "https://craigforcese.substack.com/p/canada-us-territorial-dispute-in",
+          "published": "2025-01-04",
+          "accessed": "2026-12-01",
+          "supports": "Tratado de São Petersburgo de 1825 (meridiano 141° “até o Oceano Glacial”); posição canadense e posição americana de equidistância"
+        },
+        {
+          "title": "I Didn't Know That: Arctic Borders Still Aren't Settled",
+          "organization": "Wilson Center — Canada Institute",
+          "url": "https://www.wilsoncenter.org/sites/default/files/media/documents/publication/I%20Didn%27t%20Know%20That%20Arctic%20Borders_1117.pdf",
+          "accessed": "2026-12-01",
+          "supports": "Disputa no Mar de Beaufort (141° vs. equidistância), potencial de petróleo e gás, fronteira pacífica mais longa do mundo"
+        },
+        {
+          "title": "Purchase of Alaska, 1867",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1866-1898/alaska-purchase",
+          "accessed": "2026-12-01",
+          "supports": "Compra do Alasca à Rússia em 1867"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Força-tarefa conferida no comunicado conjunto (governo do Canadá). Origem jurídica conferida em análise de professor canadense e em ficha do Wilson Center (EUA). Não foi localizado anúncio de acordo final até a data de revisão; a pergunta é datada (2024), por isso estável."
+    },
+    {
+      "id": "q-geopol-0506",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "O Conselho do Ártico tem oito Estados-membros. Em 2008, só cinco deles — os Estados costeiros do Oceano Ártico — assinaram a Declaração de Ilulissat, afirmando que o direito do mar basta para governar aquele oceano. Selecione os três membros do Conselho que ficaram de fora dessa declaração.",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:FIN",
+        "country:ISL",
+        "country:SWE"
+      ],
+      "map": null,
+      "explanation": "Canadá, Dinamarca (pela Groenlândia), Noruega, Rússia e EUA reuniram-se em Ilulissat, na Groenlândia, em 28 de maio de 2008, e declararam não ver necessidade de um novo regime jurídico internacional para o Oceano Ártico, comprometendo-se a resolver eventuais sobreposições de plataforma continental pelas regras do direito do mar. Finlândia, Islândia e Suécia são Estados árticos e membros plenos do Conselho, mas não estão entre os cinco que a declaração apresentou como Estados costeiros daquele oceano. Em 3 de março de 2022, os sete membros ocidentais suspenderam a participação nas reuniões do Conselho, então presidido pela Rússia, em reação à invasão da Ucrânia.",
+      "context": "A distinção entre os “cinco costeiros” e os “oito do Conselho” pesa nas disputas por plataforma continental e rotas polares. Com a entrada da Finlândia (2023) e da Suécia (2024) na OTAN, sete dos oito membros passaram a ser aliados militares — só a Rússia está fora. A Dinamarca preside o Conselho em 2025–2027.",
+      "hints": [
+        "Dois deles aderiram à OTAN em 2023 e 2024.",
+        "O terceiro é uma ilha do Atlântico Norte, membro fundador da OTAN."
+      ],
+      "primary_concept_id": "organization:conselho-do-artico",
+      "secondary_concept_ids": [
+        "concept:governanca-do-artico",
+        "treaty:cnudm"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:europa",
+        "region:americas"
+      ],
+      "entity_ids": [
+        "country:FIN",
+        "country:ISL",
+        "country:SWE",
+        "country:CAN",
+        "country:DNK",
+        "country:NOR",
+        "country:RUS",
+        "country:USA",
+        "territory:GRL",
+        "ocean:arctic-ocean",
+        "organization:conselho-do-artico",
+        "organization:nato"
+      ],
+      "sources": [
+        {
+          "title": "Arctic States",
+          "organization": "Conselho do Ártico (arctic-council.org)",
+          "url": "https://arctic-council.org/about/states/",
+          "accessed": "2026-12-01",
+          "supports": "Os oito Estados árticos e a presidência dinamarquesa de 2025–2027"
+        },
+        {
+          "title": "2008 Ilulissat Declaration (Arctic Ocean Conference, 27–29 May 2008)",
+          "organization": "Centre for International Law, National University of Singapore (texto da declaração)",
+          "url": "https://cil.nus.edu.sg/wp-content/uploads/2019/02/2008-Ilulissat-Declaration-1.pdf",
+          "published": "2008-05-28",
+          "accessed": "2026-12-01",
+          "supports": "Os cinco Estados costeiros (Canadá, Dinamarca, Noruega, Rússia e EUA), data e local, compromisso com o direito do mar e dispensa de novo regime jurídico"
+        },
+        {
+          "title": "Joint statement on Arctic Council cooperation following Russia's invasion of Ukraine",
+          "organization": "Global Affairs Canada (Governo do Canadá)",
+          "url": "https://www.canada.ca/en/global-affairs/news/2022/03/joint-statement-on-arctic-council-cooperation-following-russias-invasion-of-ukraine.html",
+          "published": "2022-03-03",
+          "accessed": "2026-12-01",
+          "supports": "Suspensão de 3/3/2022 pelos sete membros ocidentais; Rússia na presidência"
+        },
+        {
+          "title": "NATO member countries",
+          "organization": "OTAN (nato.int)",
+          "url": "https://www.nato.int/cps/en/natohq/nato_countries.htm",
+          "accessed": "2026-12-01",
+          "supports": "Adesão da Finlândia (2023) e da Suécia (2024); Islândia membro fundador (1949)"
+        }
+      ],
+      "reference_date": "2026-12-01",
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Membros conferidos no site oficial do Conselho do Ártico; signatários conferidos no texto integral da Declaração de Ilulissat; suspensão de 2022 no comunicado conjunto (governo do Canadá); adesões à OTAN no site da OTAN. A pergunta usa o critério da própria declaração (cinco Estados costeiros), sem afirmar quem tem ou não litoral ártico."
+    },
+    {
+      "id": "q-geopol-0507",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Autorizada pelo Conselho de Segurança da ONU em outubro de 2023 para apoiar a polícia haitiana contra as gangues, a Missão Multinacional de Apoio à Segurança (MSS) teve seus primeiros policiais desembarcados em Porto Príncipe em junho de 2024. Qual país africano liderou essa missão?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:KEN"
+      ],
+      "map": null,
+      "explanation": "O Quênia aceitou comandar a missão depois que o governo haitiano pediu ajuda internacional, em 2022; os primeiros policiais quenianos chegaram em 25 de junho de 2024, mas a força, planejada para cerca de 2.500 agentes de vários países, sofreu com falta crônica de verbas e de pessoal. Em 30 de setembro de 2025, a Resolução 2793 do Conselho de Segurança (12 votos a favor e abstenções de China, Rússia e Paquistão) autorizou convertê-la numa Força de Supressão de Gangues, com até 5.550 integrantes e mandato inicial de 12 meses. Os primeiros militares da nova força, do Chade, chegaram em abril de 2026; ao contrário da MSS, ela pode efetuar prisões.",
+      "context": "Nem a MSS nem a nova força são operações de paz da ONU: são coalizões de Estados autorizadas pelo Conselho, com apoio logístico de um escritório da organização. A missão de paz anterior no Haiti, a MINUSTAH (2004–2017), teve o componente militar liderado pelo Brasil.",
+      "hints": [
+        "Fica na África Oriental, às margens do Oceano Índico.",
+        "Fala-se ali inglês e suaíli — nenhum laço linguístico com o Haiti."
+      ],
+      "primary_concept_id": "country:KEN",
+      "secondary_concept_ids": [
+        "concept:missoes-de-seguranca-multinacionais",
+        "concept:crise-do-haiti"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas",
+        "region:africa"
+      ],
+      "entity_ids": [
+        "country:KEN",
+        "country:HTI",
+        "country:TCD",
+        "country:BRA",
+        "island:hispaniola",
+        "sea:caribbean-sea"
+      ],
+      "sources": [
+        {
+          "title": "Security Council authorizes new Gang Suppression Force for Haiti",
+          "organization": "UN News (Nações Unidas)",
+          "url": "https://news.un.org/en/story/2025/09/1166006",
+          "published": "2025-09-30",
+          "accessed": "2026-12-01",
+          "supports": "Resolução de 30/9/2025: 12 votos e abstenções de China, Paquistão e Rússia; conversão da MSS liderada pelo Quênia em Força de Supressão de Gangues de 5.550 integrantes por 12 meses; MSS autorizada em outubro de 2023"
+        },
+        {
+          "title": "Kenya-led police force arrives in Haiti to tackle gang violence",
+          "organization": "NBC News",
+          "url": "https://www.nbcnews.com/news/world/kenya-led-police-force-arrives-haiti-tackle-gang-violence-rcna158974",
+          "published": "2024-06-25",
+          "accessed": "2026-12-01",
+          "supports": "Chegada em 25/6/2024; pedido haitiano; efetivo planejado de cerca de 2.500 agentes; países contribuintes"
+        },
+        {
+          "title": "First troops from UN-backed Gang Suppression Force arrive in Haiti",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/1/first-troops-from-un-backed-gang-suppression-force-arrive-in-haiti",
+          "published": "2026-04-01",
+          "accessed": "2026-12-01",
+          "supports": "Primeiras tropas (Chade) em abril de 2026; poder de prisão da nova força"
+        },
+        {
+          "title": "United Nations Stabilization Mission in Haiti",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/United_Nations_Stabilization_Mission_in_Haiti",
+          "accessed": "2026-12-01",
+          "supports": "MINUSTAH (2004–2017) com componente militar liderado pelo Brasil"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Resolução 2793 conferida na UN News; chegada dos quenianos na NBC; início da nova força na Al Jazeera (que, por engano, data a primeira mobilização da MSS de 2023 — usou-se a data de junho de 2024, confirmada pela NBC). Papel do Brasil na MINUSTAH conferido na Wikipédia, que registra dois comandantes interinos chilenos; por isso se diz “liderado”, não “sempre comandado”."
+    },
+    {
+      "id": "q-geopol-0508",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Segundo levantamento publicado pela Al Jazeera em janeiro de 2026, ao menos 7,9 milhões de venezuelanos viviam fora do país. Ordene estes destinos do que abrigava mais venezuelanos para o que abrigava menos: Brasil, Colômbia, Estados Unidos e Peru.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:COL",
+        "country:PER",
+        "country:USA",
+        "country:BRA"
+      ],
+      "map": null,
+      "explanation": "A Colômbia abrigava cerca de 2,8 milhões de venezuelanos; o Peru, cerca de 1,7 milhão; os EUA, quase 990 mil; e o Brasil, cerca de 730 mil. O plano regional de 2026 da plataforma R4V, coordenada pela ACNUR e pela OIM, confirma a Colômbia como principal país de acolhida (mais de 2,8 milhões em 2025) e o Peru em segundo (1,66 milhão em maio de 2025), e estima em mais de 6,9 milhões os refugiados e migrantes venezuelanos na América Latina e no Caribe no fim de 2025.",
+      "context": "O êxodo venezuelano é um dos fatores que mais pesam na política interna e externa da região. Em 2025, o R4V registrou queda forte do fluxo rumo ao norte e aumento dos movimentos para o sul, efeito do endurecimento das políticas migratórias nos EUA; após a captura de Maduro, em janeiro de 2026, a hipótese de retornos em massa passou a depender da estabilização da Venezuela.",
+      "hints": [
+        "Os dois primeiros colocados são países andinos.",
+        "O Brasil não está entre os dois primeiros."
+      ],
+      "primary_concept_id": "concept:exodo-venezuelano",
+      "secondary_concept_ids": [
+        "country:VEN",
+        "concept:migracao-forcada"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "country:VEN",
+        "country:COL",
+        "country:PER",
+        "country:USA",
+        "country:BRA"
+      ],
+      "sources": [
+        {
+          "title": "Which countries host the largest Venezuelan populations?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/1/12/which-countries-host-the-largest-venezuelan-populations",
+          "published": "2026-01-12",
+          "accessed": "2026-12-01",
+          "supports": "Pelo menos 7,9 milhões de venezuelanos no exterior; Colômbia 2,8 milhões, Peru 1,7 milhão, EUA 987,6 mil, Brasil 732,3 mil"
+        },
+        {
+          "title": "RMRP 2026 — Regional Refugee and Migrant Response Plan",
+          "organization": "R4V (ACNUR/OIM), arquivo hospedado pela Chancelaria da Colômbia",
+          "url": "https://nexusmigracion.cancilleria.gov.co/sites/default/files/documentos/2026-03/RMRP_2026_ENG.pdf",
+          "accessed": "2026-12-01",
+          "supports": "Mais de 6,9 milhões na América Latina e no Caribe (fim de 2025); Colômbia principal país de acolhida (mais de 2,8 milhões); Peru segundo (1,66 milhão em maio/2025); queda do fluxo para o norte em 2025"
+        }
+      ],
+      "reference_date": "2026-01-12",
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "periodic",
+      "verification_note": "Ordem conferida no levantamento da Al Jazeera (jan./2026) e, para os dois primeiros, no plano regional RMRP 2026 do R4V (págs. 12, 71 e 111). As diferenças entre os quatro países são grandes o bastante para a ordem não depender da fonte. Revisar anualmente: os números mudam com retornos e novas políticas migratórias."
+    },
+    {
+      "id": "q-geopol-0509",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 9 de janeiro de 2024, o presidente equatoriano Daniel Noboa declarou o país em “conflito armado interno” contra 22 grupos criminosos tratados como terroristas. O Equador não é grande produtor de cocaína, mas fica espremido entre os dois maiores produtores do mundo, cuja droga escoa pelos portos equatorianos. Quais são esses dois países?",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:COL",
+        "country:PER"
+      ],
+      "map": null,
+      "explanation": "Entre Colômbia e Peru, o Equador oferece portos no Pacífico — sobretudo Guayaquil — e infraestrutura para armazenar e embarcar a cocaína produzida pelos vizinhos rumo aos EUA e à Europa. A disputa entre facções como Los Choneros e Los Lobos fez a taxa de homicídios chegar a 46,5 por 100 mil habitantes em 2023, nove vezes a de 2018. O decreto de 2024 veio após a fuga do chefe dos Choneros, motins em presídios e a invasão armada de uma emissora de TV, ao vivo, em Guayaquil.",
+      "context": "A estratégia de “mão dura” tem limites políticos: em 16 de novembro de 2025, os eleitores rejeitaram em referendo a volta de bases militares estrangeiras, defendida por Noboa contra o narcotráfico. Em junho de 2026, o decreto 424 renovou a declaração de conflito armado interno, agora sem lista fechada de grupos.",
+      "hints": [
+        "Os dois são países andinos com litoral no Pacífico.",
+        "Um fica ao norte do Equador; o outro, ao sul e a leste."
+      ],
+      "primary_concept_id": "concept:narcotrafico-andino",
+      "secondary_concept_ids": [
+        "country:ECU",
+        "concept:crime-organizado-transnacional"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "country:ECU",
+        "country:COL",
+        "country:PER",
+        "gulf:gulf-of-guayaquil"
+      ],
+      "sources": [
+        {
+          "title": "Organized crime declares war: The road to chaos in Ecuador",
+          "organization": "Global Initiative Against Transnational Organized Crime (GI-TOC)",
+          "url": "https://globalinitiative.net/wp-content/uploads/2024/02/Felipe-Botero-Organized-crime-declares-war-The-road-to-chaos-in-Ecuador-GI-TOC-February-2024.pdf",
+          "published": "2024-02-01",
+          "accessed": "2026-12-01",
+          "supports": "Declaração de 9/1/2024 contra 22 grupos; Equador “espremido entre Colômbia e Peru, os dois maiores produtores de cocaína do mundo”; portos; homicídios de 46,5/100 mil em 2023; fuga de Fito, motins e invasão de TV"
+        },
+        {
+          "title": "Qué diferencias tiene el nuevo conflicto armado interno en Ecuador frente al decreto de 2024",
+          "organization": "El Comercio (Equador)",
+          "url": "https://www.elcomercio.com/actualidad/seguridad/cambia-nuevo-conflicto-armado-interno-ecuador/",
+          "published": "2026-06-18",
+          "accessed": "2026-12-01",
+          "supports": "Decreto 424 de 18/6/2026 substitui o decreto de janeiro de 2024, sem lista de grupos"
+        },
+        {
+          "title": "Voters in Ecuador reject return of foreign military bases",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/11/17/no-vote-leads-in-ecuador-referendum-on-hosting-foreign-military-bases",
+          "published": "2025-11-17",
+          "accessed": "2026-12-01",
+          "supports": "Referendo de 16/11/2025 rejeitou bases militares estrangeiras"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Relação geográfica e dados de violência conferidos no relatório do GI-TOC (fev./2024). Atualização de 2026 conferida no El Comercio; referendo na Al Jazeera. Sem acesso ao texto integral do Relatório Mundial sobre Drogas da UNODC (páginas fora do ar), o ranking dos produtores apoia-se no GI-TOC."
+    },
+    {
+      "id": "q-geopol-0510",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Selecione os países que se tornaram membros plenos do BRICS em 2024 e 2025. (Não inclua a Arábia Saudita, convidada em 2023 mas que não formalizou a adesão.)",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:EGY",
+        "country:ETH",
+        "country:IRN",
+        "country:ARE",
+        "country:IDN"
+      ],
+      "map": null,
+      "explanation": "Na cúpula de Johannesburgo, em agosto de 2023, o bloco convidou seis países; a Argentina, já sob Javier Milei, recusou no fim daquele ano, e a Arábia Saudita passou a participar das reuniões sem confirmar oficialmente a entrada. Egito, Etiópia, Irã e Emirados Árabes Unidos tornaram-se membros em 1º de janeiro de 2024. A Indonésia, cuja candidatura fora endossada em 2023, foi anunciada como membro pleno em 6 de janeiro de 2025, no início da presidência brasileira do grupo.",
+      "context": "A expansão levou o BRICS ao Oriente Médio, ao Chifre da África e ao Sudeste Asiático e incluiu grandes exportadores de petróleo, como Irã e Emirados. As fontes ainda divergem sobre contar ou não a Arábia Saudita como membro.",
+      "hints": [
+        "Dois deles ficam no nordeste da África.",
+        "O mais recente entrou logo no início da presidência brasileira do bloco."
+      ],
+      "primary_concept_id": "organization:brics",
+      "secondary_concept_ids": [
+        "concept:sul-global",
+        "concept:expansao-de-blocos"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:mundo"
+      ],
+      "entity_ids": [
+        "organization:brics",
+        "country:EGY",
+        "country:ETH",
+        "country:IRN",
+        "country:ARE",
+        "country:IDN",
+        "country:SAU",
+        "country:ARG",
+        "country:BRA",
+        "country:RUS",
+        "country:IND",
+        "country:CHN",
+        "country:ZAF"
+      ],
+      "sources": [
+        {
+          "title": "Saudi Arabia, Argentina and Egypt among 6 nations set to join China and India in BRICS economic bloc",
+          "organization": "Associated Press (via PBS NewsHour)",
+          "url": "https://www.pbs.org/newshour/world/saudi-arabia-argentina-and-egypt-among-6-nations-set-to-join-china-and-india-in-brics-economic-bloc",
+          "published": "2023-08-24",
+          "accessed": "2026-12-01",
+          "supports": "Seis convidados anunciados em Johannesburgo em 24/8/2023, com entrada prevista para 2024"
+        },
+        {
+          "title": "BRICS expansion: five countries join ranks",
+          "organization": "Africanews",
+          "url": "https://www.africanews.com/2024/01/02/brics-expansion-five-countries-join-ranks/",
+          "published": "2024-01-02",
+          "accessed": "2026-12-01",
+          "supports": "Expansão em vigor em 1/1/2024; recusa argentina no fim de dezembro de 2023 (a nota lista a Arábia Saudita entre os novos membros)"
+        },
+        {
+          "title": "Brazil announces Indonesia's entry as full BRICS member",
+          "organization": "Agência Brasil (EBC)",
+          "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2025-01/brazil-announces-indonesias-entry-full-brics-member",
+          "published": "2025-01-07",
+          "accessed": "2026-12-01",
+          "supports": "Anúncio de 6/1/2025; Indonésia endossada em 2023; Arábia Saudita sem adesão oficial, mas presente nas reuniões"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Convite de 2023 conferido na AP; entrada de 2024 na Africanews; Indonésia e situação saudita na Agência Brasil. Como as fontes divergem sobre a Arábia Saudita, o enunciado a exclui explicitamente. Nenhuma nova adesão de membro pleno em 2026 foi encontrada."
+    },
+    {
+      "id": "q-geopol-0511",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Ordene estes três países pelo tamanho de suas reservas provadas de petróleo bruto, da maior para a menor, segundo as estimativas para 2023: Arábia Saudita, Irã e Venezuela.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:VEN",
+        "country:SAU",
+        "country:IRN"
+      ],
+      "map": null,
+      "explanation": "A Venezuela tinha cerca de 303 bilhões de barris (perto de 17% das reservas mundiais), à frente da Arábia Saudita (cerca de 267 bilhões) e do Irã (cerca de 209 bilhões). A maior parte do petróleo venezuelano é extrapesado, da Faixa do Orinoco, caro de extrair e de refinar; com má gestão, falta de investimento e sanções, o país produziu só 0,8% do petróleo bruto mundial em 2023. A Venezuela é membro fundador da OPEP, criada em 1960.",
+      "context": "O descompasso entre reservas e produção ajuda a entender o interesse externo pela Venezuela: depois da captura de Maduro pelos EUA, em janeiro de 2026, o governo americano disse querer recuperar rapidamente a produção venezuelana. As reservas saudita e iraniana, por sua vez, fazem do Estreito de Ormuz o principal gargalo do petróleo mundial.",
+      "hints": [
+        "O primeiro colocado fica na América do Sul.",
+        "O último colocado controla a margem norte do Estreito de Ormuz."
+      ],
+      "primary_concept_id": "resource:crude-oil",
+      "secondary_concept_ids": [
+        "country:VEN",
+        "organization:opep",
+        "concept:geopolitica-da-energia"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas",
+        "region:oriente-medio"
+      ],
+      "entity_ids": [
+        "country:VEN",
+        "country:SAU",
+        "country:IRN",
+        "organization:opep",
+        "resource:crude-oil",
+        "river:orinoco",
+        "strait:strait-of-hormuz"
+      ],
+      "sources": [
+        {
+          "title": "Country Analysis Brief: Venezuela",
+          "organization": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/international/content/analysis/countries_long/Venezuela/pdf/venezuela_2024.pdf",
+          "published": "2024-02-08",
+          "accessed": "2026-12-01",
+          "supports": "Maiores reservas provadas do mundo em 2023 (cerca de 303 bilhões de barris, 17% do total); Faixa do Orinoco; 0,8% da produção mundial; sanções e má gestão"
+        },
+        {
+          "title": "Venezuela has the world's most oil: Why doesn't it earn more from exports?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/9/4/venezuela-has-the-worlds-most-oil-why-doesnt-it-earn-more-from-exports",
+          "published": "2025-09-04",
+          "accessed": "2026-12-01",
+          "supports": "Reservas de 2023: Venezuela 303, Arábia Saudita 267,2 e Irã 208,6 bilhões de barris; Venezuela fundadora da OPEP em 14/9/1960"
+        },
+        {
+          "title": "What resources does Venezuela have — apart from the world's most oil?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/1/8/what-resources-does-venezuela-have-apart-from-the-worlds-most",
+          "published": "2026-01-08",
+          "accessed": "2026-12-01",
+          "supports": "Após a captura de Maduro, o governo americano diz querer restaurar rapidamente a produção de petróleo"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Ordem conferida no EIA (Venezuela em 1º) e na Al Jazeera (valores dos três). A diferença entre os países é grande; o jornal El Español (mar./2026), citando OPEP e EIA, traz a mesma ordem. Pergunta datada (2023), por isso estável."
+    },
+    {
+      "id": "q-geopol-0512",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual país sediou, em novembro de 2025, a primeira cúpula de líderes do G20 realizada na África — boicotada pelo governo Trump, que depois anunciou que não o convidaria para a cúpula de 2026, sob presidência americana?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:ZAF"
+      ],
+      "map": null,
+      "explanation": "A cúpula de Johannesburgo, em 22 e 23 de novembro de 2025, adotou logo no primeiro dia uma declaração de 122 pontos sobre financiamento para países pobres atingidos por desastres climáticos, alívio da dívida e transição energética, sem os EUA e com objeções da Argentina. Washington justificou o boicote alegando que a África do Sul persegue a minoria africâner e criticando a agenda sul-africana. Sem delegação americana para receber a presidência rotativa, a passagem do cargo ficou num impasse, e Trump anunciou que a cúpula de 2026 seria em seu clube de golfe de Doral, na Flórida, sem a África do Sul e com a Polônia, que não é membro, como convidada.",
+      "context": "O episódio expôs o choque entre a agenda sul-africana, centrada em clima, dívida e desigualdade, e a do governo americano, que preside o G20 em 2026 com uma agenda mais estreita. Mostrou também como a rivalidade política pode atingir até fóruns informais que funcionam por consenso.",
+      "hints": [
+        "É membro do BRICS.",
+        "A cúpula foi realizada na maior cidade do país, que não é sua sede de governo."
+      ],
+      "primary_concept_id": "organization:g20",
+      "secondary_concept_ids": [
+        "concept:multilateralismo",
+        "concept:sul-global"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:africa",
+        "region:mundo"
+      ],
+      "entity_ids": [
+        "country:ZAF",
+        "country:USA",
+        "country:ARG",
+        "country:POL",
+        "organization:g20"
+      ],
+      "sources": [
+        {
+          "title": "G20 summit in South Africa ends with glaring U.S. absence after Trump's boycott",
+          "organization": "Associated Press (via PBS NewsHour)",
+          "url": "https://www.pbs.org/newshour/world/g20-summit-in-south-africa-ends-with-glaring-u-s-absence-after-trumps-boycott",
+          "published": "2025-11-23",
+          "accessed": "2026-12-01",
+          "supports": "Primeira cúpula na África; datas; declaração de 122 pontos adotada no primeiro dia; motivos do boicote; objeção argentina; impasse na passagem da presidência; Doral"
+        },
+        {
+          "title": "The U.S. G20 Presidency and a Narrow Agenda for 2026",
+          "organization": "Council on Foreign Relations (CFR)",
+          "url": "https://www.cfr.org/articles/us-g20-presidency-narrow-agenda-2026",
+          "published": "2025-12-19",
+          "accessed": "2026-12-01",
+          "supports": "África do Sul desconvidada da cúpula de 2026; convite à Polônia; cúpula em dezembro no Trump National Doral Miami"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Cúpula e boicote conferidos na AP (via PBS); exclusão e convite à Polônia no CFR (texto com seção de autora sul-africana do SAIIA). Fatos datados (2025), por isso estável; a cúpula de Miami está marcada para dezembro de 2026."
+    },
+    {
+      "id": "q-geopol-0513",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Em 17 de janeiro de 2026, em Assunção, a União Europeia assinou seu acordo comercial com o Mercosul. Selecione os países sul-americanos que o firmaram.",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:ARG",
+        "country:BRA",
+        "country:PRY",
+        "country:URY"
+      ],
+      "map": null,
+      "explanation": "O acordo foi negociado e assinado pelos quatro membros fundadores do Mercosul; a Bolívia, membro mais recente do bloco, não participou das negociações e poderá aderir mais tarde. Os Congressos de Uruguai, Argentina, Brasil e Paraguai aprovaram o texto entre fevereiro e março de 2026, e a parte comercial passou a ser aplicada provisoriamente a partir de 1º de maio de 2026. No lado europeu, o Parlamento decidiu em 21 de janeiro de 2026, por 334 votos a 324, pedir um parecer ao Tribunal de Justiça da UE sobre a compatibilidade do acordo com os tratados, o que congelou sua aprovação definitiva.",
+      "context": "O acordo cria uma área de livre comércio de mais de 700 milhões de pessoas. França e Polônia lideraram a oposição europeia, e a votação apertada no Parlamento mostrou quanto o tema divide a UE.",
+      "hints": [
+        "O membro mais novo do bloco ficou de fora.",
+        "A cidade da assinatura é a capital de um dos signatários."
+      ],
+      "primary_concept_id": "concept:acordo-mercosul-ue",
+      "secondary_concept_ids": [
+        "organization:mercosul",
+        "concept:acordos-comerciais"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:americas",
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:ARG",
+        "country:BRA",
+        "country:PRY",
+        "country:URY",
+        "country:BOL",
+        "organization:mercosul",
+        "country:FRA",
+        "country:POL"
+      ],
+      "sources": [
+        {
+          "title": "Contentious EU-Mercosur trade deal takes provisional effect",
+          "organization": "Euronews",
+          "url": "https://www.euronews.com/2026/05/01/contentious-eu-mercosur-trade-deal-takes-provisional-effect",
+          "published": "2026-05-01",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em 17/1/2026 em Assunção; aplicação provisória a partir de 1/5/2026; Bolívia fora das negociações"
+        },
+        {
+          "title": "Paraguay becomes final South American country to approve Mercosur-European Union trade deal",
+          "organization": "Associated Press (via WTOP)",
+          "url": "https://wtop.com/europe/2026/03/paraguay-becomes-final-south-american-country-to-approve-mercosur-european-union-trade-deal/",
+          "published": "2026-03-17",
+          "accessed": "2026-12-01",
+          "supports": "Aprovação pelos legislativos de Uruguai, Argentina, Brasil e Paraguai (fev.–mar./2026); Bolívia poderá aderir"
+        },
+        {
+          "title": "European Parliament freezes Mercosur deal, referring it to EU Court of Justice",
+          "organization": "Euronews",
+          "url": "https://www.euronews.com/2026/01/21/european-parliament-freezes-mercosur-deal-referring-it-to-eu-court-of-justice",
+          "published": "2026-01-21",
+          "accessed": "2026-12-01",
+          "supports": "Votação de 21/1/2026 (334 a 324); efeito sobre a aprovação; França e Polônia contrárias; mais de 700 milhões de pessoas"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Assinatura, aplicação provisória e situação da Bolívia conferidas na Euronews; aprovações legislativas na AP; votação do Parlamento Europeu na Euronews. A Euronews de maio dizia que o Paraguai ainda não havia notificado a ratificação, por isso o texto fala em aprovação pelos Congressos. Margem de 10 votos conferida na Euronews."
+    },
+    {
+      "id": "q-geopol-0514",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "Qual país centro-americano deixou formalmente de ser membro da Organização dos Estados Americanos (OEA) em 19 de novembro de 2023, dois anos depois de denunciar a Carta da organização, que havia questionado a lisura de sua eleição presidencial de 2021?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:NIC"
+      ],
+      "map": null,
+      "explanation": "Em 19 de novembro de 2021, o governo de Daniel Ortega e Rosario Murillo notificou à OEA a denúncia da Carta, em resposta a resoluções que apontavam violações da Carta Democrática Interamericana na eleição daquele ano e condenavam abusos no país. Pelo artigo 143, a Carta deixa de valer para o Estado denunciante dois anos depois da notificação, prazo que expirou em 19 de novembro de 2023. A saída não anula as obrigações assumidas em outras convenções interamericanas de direitos humanos que a Nicarágua ratificou.",
+      "context": "O governo nicaraguense acusou a OEA de “ingerência”. A saída reduziu os canais de pressão regional sobre Manágua, mas não eliminou as obrigações e o monitoramento previstos em tratados de direitos humanos.",
+      "hints": [
+        "Tem litoral no Mar do Caribe e no Oceano Pacífico.",
+        "Abriga o maior lago da América Central."
+      ],
+      "primary_concept_id": "country:NIC",
+      "secondary_concept_ids": [
+        "organization:oea",
+        "concept:retrocesso-democratico"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "country:NIC",
+        "organization:oea"
+      ],
+      "sources": [
+        {
+          "title": "Nicaragua Leaves the OAS on November 19th: What Does It Mean?",
+          "organization": "Confidencial (Nicarágua)",
+          "url": "https://confidencial.digital/english/nicaragua-leaves-oas-on-november-19th-what-does-it-mean/",
+          "published": "2023-11-10",
+          "accessed": "2026-12-01",
+          "supports": "Notificação em 19/11/2021; argumento de “ingerência”; artigo 143 (dois anos); efeito em 19/11/2023; obrigações remanescentes"
+        },
+        {
+          "title": "Nicaragua left the OAS on November 19th",
+          "organization": "Universiteit Leiden",
+          "url": "https://www.universiteitleiden.nl/en/news/2023/11/nicaragua-left-the-oas-on-november-19th",
+          "published": "2023-11-30",
+          "accessed": "2026-12-01",
+          "supports": "Saída em 19/11/2023; denúncia de 2021 em resposta a acusações de violação da Carta Democrática nas eleições presidenciais"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Datas e base jurídica conferidas no Confidencial (imprensa independente nicaraguense) e em nota da Universidade de Leiden."
+    },
+    {
+      "id": "q-geopol-0515",
+      "version": 1,
+      "mode": "geopolitics",
+      "format": "text",
+      "prompt": "O Acordo sobre a Biodiversidade Marinha em Áreas além da Jurisdição Nacional (BBNJ, o “Tratado do Alto-Mar”), em vigor desde 17 de janeiro de 2026, foi concluído no âmbito de qual convenção de 1982 — a mesma que define o mar territorial de 12 milhas náuticas e a zona econômica exclusiva de 200 milhas?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "treaty"
+      ],
+      "correct_entity_ids": [
+        "treaty:cnudm"
+      ],
+      "map": null,
+      "explanation": "Adotada em Montego Bay, na Jamaica, em dezembro de 1982 e em vigor desde 1994, a Convenção das Nações Unidas sobre o Direito do Mar (CNUDM) define mar territorial, zona econômica exclusiva, plataforma continental e o regime dos estreitos. Como o acordo de 1994 sobre a mineração do leito marinho e o de 1995 sobre estoques de peixes, o BBNJ, adotado em 19 de junho de 2023, complementa a Convenção — no caso, com regras para áreas marinhas protegidas e recursos genéticos no alto-mar. Entrou em vigor quatro meses depois da 60ª ratificação, depositada pelo Marrocos em 19 de setembro de 2025; o Brasil o ratificou em 16 de dezembro de 2025.",
+      "context": "A CNUDM é a base jurídica de muitas disputas atuais — da Passagem do Noroeste e da Rota do Mar do Norte ao Mar do Sul da China. Os EUA dizem respeitar suas regras, mas não ratificaram a Convenção, nem o BBNJ, que assinaram em 2023.",
+      "hints": [
+        "Foi adotada numa cidade da Jamaica.",
+        "Também criou a Autoridade Internacional dos Fundos Marinhos."
+      ],
+      "primary_concept_id": "treaty:cnudm",
+      "secondary_concept_ids": [
+        "treaty:acordo-bbnj",
+        "concept:direito-do-mar"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:mundo"
+      ],
+      "entity_ids": [
+        "treaty:cnudm",
+        "treaty:acordo-bbnj",
+        "treaty:acordo-de-estoques-pesqueiros-1995",
+        "country:USA",
+        "country:BRA",
+        "country:MAR"
+      ],
+      "sources": [
+        {
+          "title": "BBNJ Agreement — status of ratifications",
+          "organization": "United Nations Treaty Collection",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXI-10&chapter=21&clang=_en",
+          "accessed": "2026-12-01",
+          "supports": "Título oficial (acordo no âmbito da CNUDM), adoção em 19/6/2023, vigência em 17/1/2026, ratificação brasileira em 16/12/2025, EUA só signatários"
+        },
+        {
+          "title": "High Seas Treaty",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/High_Seas_Treaty",
+          "accessed": "2026-12-01",
+          "supports": "60ª ratificação pelo Marrocos em 19/9/2025 e entrada em vigor em 17/1/2026"
+        },
+        {
+          "title": "United Nations Convention on the Law of the Sea",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/United_Nations_Convention_on_the_Law_of_the_Sea",
+          "accessed": "2026-12-01",
+          "supports": "Adoção em Montego Bay (10/12/1982), vigência em 1994, 12 e 200 milhas, acordo de 1994 sobre a Parte XI, EUA sem ratificação"
+        },
+        {
+          "title": "United Nations Fish Stocks Agreement",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/United_Nations_Fish_Stocks_Agreement",
+          "accessed": "2026-12-01",
+          "supports": "Acordo de 1995 de implementação da CNUDM sobre estoques de peixes"
+        },
+        {
+          "title": "I Didn't Know That: Arctic Borders Still Aren't Settled",
+          "organization": "Wilson Center — Canada Institute",
+          "url": "https://www.wilsoncenter.org/sites/default/files/media/documents/publication/I%20Didn%27t%20Know%20That%20Arctic%20Borders_1117.pdf",
+          "accessed": "2026-12-01",
+          "supports": "EUA “honram” a CNUDM sem ratificá-la; Autoridade Internacional dos Fundos Marinhos como órgão da Convenção"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Situação do BBNJ conferida diretamente na Coleção de Tratados da ONU (112 partes, 145 signatários na consulta). Datas da CNUDM e dos acordos complementares conferidas na Wikipédia; papel dos EUA também no Wilson Center. Distratores criados: Tratado da Antártida, MARPOL e Acordo de Estoques de Peixes."
+    },
+    {
+      "id": "q-hist-0501",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "As negociações de paz entre o governo colombiano e as FARC (2012–2016) tiveram dois países “garantes” e dois “acompanhantes”. Selecione os dois países garantes.",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:CUB",
+        "country:NOR"
+      ],
+      "map": null,
+      "explanation": "Instaladas formalmente em Oslo em outubro de 2012 e transferidas para Havana no mês seguinte, as conversas tiveram Cuba e Noruega como garantes; Venezuela (indicada pelas FARC) e Chile (indicado pelo governo) foram acompanhantes. O acordo final, anunciado em Havana em agosto de 2016, foi rejeitado em plebiscito em 2 de outubro, por 50,2% a 49,8%; uma versão revisada, assinada em 24 de novembro, foi aprovada pelo Congresso sem nova consulta. O acordo previa a entrega das armas à ONU e a conversão das FARC em partido político, e o presidente Juan Manuel Santos recebeu o Nobel da Paz de 2016.",
+      "context": "O plebiscito perdido mostrou a polarização em torno da justiça de transição: críticos liderados pelo ex-presidente Álvaro Uribe rejeitavam que ex-guerrilheiros pudessem escapar da prisão. O acordo é até hoje referência — e objeto de disputa — na política colombiana.",
+      "hints": [
+        "Um deles sediou quase todas as rodadas de negociação.",
+        "O outro, europeu, sediou a instalação formal da mesa de diálogo."
+      ],
+      "primary_concept_id": "concept:acordo-de-paz-colombia-farc",
+      "secondary_concept_ids": [
+        "concept:mediacao-internacional",
+        "country:COL"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas",
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:CUB",
+        "country:NOR",
+        "country:COL",
+        "country:VEN",
+        "country:CHL"
+      ],
+      "sources": [
+        {
+          "title": "Colombian peace process",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/Colombian_peace_process",
+          "accessed": "2026-12-01",
+          "supports": "Instalação em Oslo (out./2012) e transferência para Havana; garantes (Cuba e Noruega) e acompanhantes (Venezuela e Chile); plebiscito de 2/10/2016 (50,2% x 49,8%); acordo revisado de 24/11/2016 aprovado pelo Congresso; entrega de armas à ONU"
+        },
+        {
+          "title": "Colombia's Civil Conflict",
+          "organization": "Council on Foreign Relations (CFR)",
+          "url": "https://www.cfr.org/backgrounder/colombias-civil-conflict",
+          "accessed": "2026-12-01",
+          "supports": "Negociações em Havana a partir de 2012 com Cuba, Noruega, Chile e Venezuela; rejeição no referendo; críticas lideradas por Uribe; acordo revisado sem referendo; Nobel de Santos em 2016"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Papéis de garante e acompanhante conferidos na Wikipédia; o CFR confirma a participação dos quatro países e os demais fatos. As fontes divergem sobre a data da aprovação parlamentar (fim de novembro x dezembro de 2016), por isso o texto não a cita."
+    },
+    {
+      "id": "q-hist-0502",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Para encerrar a Crise dos Mísseis de Cuba, em outubro de 1962, o governo Kennedy prometeu secretamente retirar mísseis americanos Júpiter apontados para a URSS. Até abril de 1963, todos os Júpiter instalados na Europa foram desativados. Selecione os dois países que os abrigavam.",
+      "answer_type": "entity_set",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:TUR",
+        "country:ITA"
+      ],
+      "map": null,
+      "explanation": "Os Júpiter, mísseis balísticos de alcance intermediário, estavam operacionais desde 1961 na Itália (30 mísseis, com comando na base de Gioia del Colle) e na Turquia (15, perto de Esmirna). Em 27 de outubro de 1962, Khrushchev acrescentou às suas condições a retirada dos mísseis da Turquia; Robert Kennedy disse ao embaixador soviético Dobrynin que os EUA já planejavam retirá-los, mas que isso não poderia constar de nenhum acordo público. No dia 28, Moscou anunciou o desmonte das bases em Cuba, em troca, publicamente, da garantia americana de não invadir a ilha.",
+      "context": "A crise mostrou que a segurança de Cuba e a de aliados europeus dos EUA estavam amarradas pelo equilíbrio nuclear. É a referência histórica mais lembrada sempre que se discute a instalação de armas perto das fronteiras de uma potência rival.",
+      "hints": [
+        "Um dos países fica entre o Mar Negro e o Mediterrâneo.",
+        "O outro é membro fundador da OTAN."
+      ],
+      "primary_concept_id": "concept:crise-dos-misseis-de-cuba",
+      "secondary_concept_ids": [
+        "concept:guerra-fria",
+        "concept:dissuasao-nuclear"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas",
+        "region:europa"
+      ],
+      "entity_ids": [
+        "country:TUR",
+        "country:ITA",
+        "country:CUB",
+        "country:USA",
+        "country:RUS",
+        "organization:nato"
+      ],
+      "sources": [
+        {
+          "title": "The Cuban Missile Crisis, October 1962",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+          "accessed": "2026-12-01",
+          "supports": "Cronologia da crise; exigência de 27/10 sobre os Júpiter da Turquia; conversa de Robert Kennedy com Dobrynin; anúncio de 28/10; garantia de não invadir Cuba; retirada dos Júpiter da Turquia em abril de 1963"
+        },
+        {
+          "title": "PGM-19 Jupiter",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/PGM-19_Jupiter",
+          "accessed": "2026-12-01",
+          "supports": "Mobilização na Itália (30 mísseis, Gioia del Colle) e na Turquia (15, perto de Esmirna), 1961–1963; retirada de todos os Júpiter até abril de 1963 como contrapartida informal"
+        },
+        {
+          "title": "NATO member countries",
+          "organization": "OTAN (nato.int)",
+          "url": "https://www.nato.int/cps/en/natohq/nato_countries.htm",
+          "accessed": "2026-12-01",
+          "supports": "Itália membro fundador (1949); Turquia membro desde 1952"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Fatos da crise e a negociação secreta conferidos no Office of the Historian; a presença dos Júpiter também na Itália e a retirada total até abril de 1963 conferidas na Wikipédia (o Office of the Historian só cita a Turquia). Ao selecionar a Rússia em entity_ids, o jogo trata a URSS por seu Estado sucessor."
+    },
+    {
+      "id": "q-hist-0503",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Ordene cronologicamente, da mais antiga à mais recente, estas intervenções militares diretas dos EUA na bacia do Caribe, pelo país em que ocorreram: Granada, Panamá, República Dominicana e Venezuela.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": [
+        "country"
+      ],
+      "correct_entity_ids": [
+        "country:DOM",
+        "country:GRD",
+        "country:PAN",
+        "country:VEN"
+      ],
+      "map": null,
+      "explanation": "Em abril de 1965, a Operação Power Pack desembarcou tropas em plena guerra civil dominicana, com o argumento de evitar uma “segunda Cuba”; em maio, a OEA criou uma Força Interamericana de Paz comandada por um general brasileiro. Em 25 de outubro de 1983, a Operação Urgent Fury derrubou em Granada o conselho militar que executara o primeiro-ministro Maurice Bishop. Em 20 de dezembro de 1989, a Operação Just Cause invadiu o Panamá para depor Manuel Noriega, levado aos EUA e condenado por narcotráfico. Em 3 de janeiro de 2026, forças americanas capturaram Nicolás Maduro em Caracas e o levaram para ser processado em Nova York por narcoterrorismo.",
+      "context": "A captura de Maduro reavivou o paralelo com a de Noriega: nos dois casos, Washington tratou um governante latino-americano como réu da Justiça americana. As invasões de Granada e do Panamá foram condenadas pela Assembleia Geral da ONU, e a intervenção de 2026 reacendeu o debate sobre soberania e uso da força no hemisfério.",
+      "hints": [
+        "Duas das operações ocorreram na década de 1980.",
+        "A mais recente aconteceu no segundo mandato de Donald Trump."
+      ],
+      "primary_concept_id": "concept:intervencoes-dos-eua-na-america-latina",
+      "secondary_concept_ids": [
+        "concept:guerra-fria",
+        "concept:mudanca-de-regime"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "country:DOM",
+        "country:GRD",
+        "country:PAN",
+        "country:VEN",
+        "country:USA",
+        "country:BRA",
+        "organization:oea",
+        "sea:caribbean-sea"
+      ],
+      "sources": [
+        {
+          "title": "United States occupation of the Dominican Republic (1965–1966)",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_the_Dominican_Republic_(1965%E2%80%931966)",
+          "accessed": "2026-12-01",
+          "supports": "Operação Power Pack a partir de 28/4/1965; temor de uma segunda Cuba; Força Interamericana de Paz da OEA (6/5/1965) comandada pelo brasileiro Hugo Panasco Alvim"
+        },
+        {
+          "title": "United States invasion of Grenada",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/United_States_invasion_of_Grenada",
+          "accessed": "2026-12-01",
+          "supports": "Invasão em 25/10/1983 após a execução de Maurice Bishop; condenação pela Assembleia Geral da ONU"
+        },
+        {
+          "title": "United States invasion of Panama",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/United_States_invasion_of_Panama",
+          "accessed": "2026-12-01",
+          "supports": "Invasão em 20/12/1989 para depor Noriega; rendição em 3/1/1990; condenação por narcotráfico; condenação pela OEA e pela Assembleia Geral da ONU"
+        },
+        {
+          "title": "How U.S. forces captured Venezuelan leader Nicolás Maduro in Caracas",
+          "organization": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/how-u-s-forces-captured-venezuelan-leader-nicolas-maduro-in-caracas",
+          "published": "2026-01-03",
+          "accessed": "2026-12-01",
+          "supports": "Operação de 3/1/2026 em Caracas; Maduro e Cilia Flores levados para responder em Nova York por narcoterrorismo; Delcy Rodríguez como presidente interina"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Datas conferidas em verbetes da Wikipédia (1965, 1983, 1989) e na PBS (2026). A ordem é inequívoca: abr./1965 < out./1983 < dez./1989 < jan./2026. O enunciado diz “intervenções militares diretas” para evitar discutir a natureza jurídica de cada operação."
+    },
+    {
+      "id": "q-hist-0504",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Na Guerra das Malvinas (1982), um dia depois de desembarcar nas Malvinas, a Argentina ocupou outra possessão britânica no Atlântico Sul, onde semanas antes um grupo de sucateiros argentinos havia hasteado a bandeira do país. Que ilha foi essa?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "island",
+        "archipelago"
+      ],
+      "correct_entity_ids": [
+        "island:south-georgia"
+      ],
+      "map": null,
+      "explanation": "Em 19 de março de 1982, trabalhadores argentinos contratados para desmontar uma antiga estação baleeira desembarcaram em Leith Harbour, na Geórgia do Sul, sem autorização, e hastearam a bandeira argentina; entre eles havia fuzileiros disfarçados de cientistas. A crise precipitou a invasão das Malvinas em 2 de abril e a tomada de Grytviken, na Geórgia do Sul, no dia 3. Os britânicos retomaram a ilha em 25 de abril, na Operação Paraquet, no início da contraofensiva.",
+      "context": "A Argentina reivindica a Geórgia do Sul desde 1927 e as Ilhas Sandwich do Sul desde 1948, além das Malvinas. O Reino Unido administra as ilhas, que desde 1985 formam um território ultramarino separado das Malvinas; a disputa de soberania continua aberta.",
+      "hints": [
+        "Foi um grande centro da caça à baleia no século XX.",
+        "Hoje forma, com ilhas mais ao sul, um território britânico separado das Malvinas."
+      ],
+      "primary_concept_id": "island:south-georgia",
+      "secondary_concept_ids": [
+        "concept:guerra-das-malvinas",
+        "concept:reivindicacao-vs-controle"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas",
+        "region:europa"
+      ],
+      "entity_ids": [
+        "island:south-georgia",
+        "territory:FLK",
+        "archipelago:falkland-islands",
+        "country:ARG",
+        "country:GBR",
+        "sea:scotia-sea",
+        "ocean:atlantic-ocean-1159115149"
+      ],
+      "sources": [
+        {
+          "title": "Invasion of South Georgia",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/Invasion_of_South_Georgia",
+          "accessed": "2026-12-01",
+          "supports": "Episódio de Leith (19/3/1982), invasão das Malvinas (2/4) e tomada de Grytviken (3/4); retomada britânica em 25/4/1982 (Operação Paraquet)"
+        },
+        {
+          "title": "About SGSSI",
+          "organization": "Governo da Geórgia do Sul e Ilhas Sandwich do Sul (gov.gs)",
+          "url": "https://gov.gs/about-sgssi/",
+          "accessed": "2026-12-01",
+          "supports": "Ocupação argentina breve em 1982; reivindicação argentina desde 1927 (Geórgia do Sul) e 1948 (Sandwich do Sul); território separado das Malvinas desde 1985"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Cronologia conferida no verbete da Wikipédia; contexto administrativo e reivindicações argentinas no site do governo do território (perspectiva britânica). A pergunta evita a qualificação de soberania e trata a ilha só como “possessão britânica” em 1982, fato de controle efetivo."
+    },
+    {
+      "id": "q-hist-0505",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Entre abril e outubro de 1980, cerca de 125 mil cubanos partiram do porto de Mariel rumo a Key West, no episódio conhecido como “êxodo de Mariel”. Qual estreito, entre o arquipélago das Keys e Cuba, eles atravessaram?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "strait",
+        "channel",
+        "sea",
+        "gulf"
+      ],
+      "correct_entity_ids": [
+        "strait:florida-strait"
+      ],
+      "map": null,
+      "explanation": "A crise começou quando cerca de 10 mil cubanos buscaram asilo na Embaixada do Peru em Havana e o governo de Fidel Castro anunciou que quem quisesse partir poderia fazê-lo; exilados nos EUA organizaram cerca de 1.700 barcos para buscá-los. O Estreito da Flórida, com cerca de 150 km no ponto mais estreito, entre Key West e a costa cubana, liga o Golfo do México ao Oceano Atlântico e conduz a Corrente da Flórida, início da Corrente do Golfo. O êxodo terminou em outubro de 1980 por acordo entre Washington e Havana.",
+      "context": "A emigração funcionou como válvula de escape para o regime cubano e como fonte de pressão política nos EUA: o êxodo criou problemas para o governo Jimmy Carter. Separados por apenas 150 km de mar, os dois países têm na migração um dos eixos permanentes de sua relação.",
+      "hints": [
+        "Separa a península mais meridional dos EUA continentais da maior ilha do Caribe.",
+        "Por ele passa o início da Corrente do Golfo."
+      ],
+      "primary_concept_id": "strait:florida-strait",
+      "secondary_concept_ids": [
+        "concept:relacoes-eua-cuba",
+        "concept:migracao-forcada"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "strait:florida-strait",
+        "country:CUB",
+        "country:USA",
+        "peninsula:florida",
+        "island:cuba",
+        "gulf:gulf-of-mexico"
+      ],
+      "sources": [
+        {
+          "title": "Mariel boatlift",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/Mariel_boatlift",
+          "accessed": "2026-12-01",
+          "supports": "Datas (15/4 a 31/10/1980), cerca de 125 mil cubanos, travessia do Estreito da Flórida até Key West, crise da Embaixada do Peru, cerca de 1.700 barcos, fim por acordo e efeito sobre o governo Carter"
+        },
+        {
+          "title": "Straits of Florida",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/Straits_of_Florida",
+          "accessed": "2026-12-01",
+          "supports": "Localização entre as Keys e Cuba, largura de 150 km entre Key West e Cuba, ligação Golfo do México–Atlântico, Corrente da Flórida"
+        },
+        {
+          "title": "Gulf of Mexico",
+          "organization": "Encyclopedia.com (World of Earth Science)",
+          "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/gulf-mexico",
+          "accessed": "2026-12-01",
+          "supports": "O Estreito da Flórida liga o Golfo do México ao Atlântico"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Fatos do êxodo conferidos no verbete da Wikipédia; geografia do estreito na Wikipédia e na Encyclopedia.com."
+    },
+    {
+      "id": "q-hist-0506",
+      "version": 1,
+      "mode": "history",
+      "format": "text",
+      "prompt": "Desde que os EUA compraram o Alasca da Rússia, em 1867, os dois países ficaram frente a frente, no extremo noroeste da América, de cada lado de qual estreito — onde as ilhas Diômedes Maior (russa) e Menor (americana) distam menos de 4 km uma da outra?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "strait",
+        "channel",
+        "sea"
+      ],
+      "correct_entity_ids": [
+        "strait:bering-strait"
+      ],
+      "map": null,
+      "explanation": "O tratado, negociado pelo secretário de Estado William Seward em março de 1867, transferiu o Alasca aos EUA por US$ 7,2 milhões; a entrega formal ocorreu em 18 de outubro daquele ano. O Estreito de Bering tem cerca de 82 km na parte mais estreita, entre o Cabo Dezhnev, na Península de Chukotka, e o Cabo Príncipe de Gales, no Alasca, e liga o Mar de Bering, ao sul, ao Mar de Chukchi e ao Oceano Ártico, ao norte. Na Guerra Fria, ganhou o apelido de “Cortina de Gelo”, e a fronteira marítima russo-americana passa entre as duas Diômedes.",
+      "context": "A vizinhança voltou ao noticiário em 15 de agosto de 2025, quando Trump e Putin se reuniram em Anchorage, no Alasca, para discutir a guerra na Ucrânia, sem acordo anunciado. Com o degelo, o estreito ganha peso como porta de entrada das rotas árticas, incluindo a Rota do Mar do Norte russa.",
+      "hints": [
+        "Leva o nome de um navegador a serviço do Império Russo que o atravessou em 1728.",
+        "É a única ligação marítima entre o Pacífico Norte e o Oceano Ártico."
+      ],
+      "primary_concept_id": "strait:bering-strait",
+      "secondary_concept_ids": [
+        "concept:compra-do-alasca",
+        "concept:fronteiras-no-artico"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:americas",
+        "region:asia"
+      ],
+      "entity_ids": [
+        "strait:bering-strait",
+        "country:RUS",
+        "country:USA",
+        "component:USA#1",
+        "peninsula:chukchi-peninsula",
+        "sea:bering-sea",
+        "sea:chukchi-sea",
+        "ocean:arctic-ocean"
+      ],
+      "sources": [
+        {
+          "title": "Purchase of Alaska, 1867",
+          "organization": "Office of the Historian, U.S. Department of State",
+          "url": "https://history.state.gov/milestones/1866-1898/alaska-purchase",
+          "accessed": "2026-12-01",
+          "supports": "Acordo de 30/3/1867 negociado por Seward; US$ 7,2 milhões; transferência em 18/10/1867"
+        },
+        {
+          "title": "Bering Strait",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/Bering_Strait",
+          "accessed": "2026-12-01",
+          "supports": "Largura de 82 km entre o Cabo Dezhnev e o Cabo Príncipe de Gales; ligação Mar de Bering–Mar de Chukchi; Diômedes a 3,8 km; fronteira marítima; “Cortina de Gelo”; Bering em 1728"
+        },
+        {
+          "title": "2025 Russia–United States summit",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/2025_Russia%E2%80%93United_States_summit",
+          "accessed": "2026-12-01",
+          "supports": "Encontro Trump–Putin em 15/8/2025 na base Elmendorf–Richardson, em Anchorage, sobre a guerra na Ucrânia, sem acordo"
+        },
+        {
+          "title": "Northern Sea Route. Background information",
+          "organization": "Atommedia (Rosatom)",
+          "url": "https://atommedia.online/en/reference/severnyy-morskoy-put-spravochnaya-informatsiya-/",
+          "accessed": "2026-12-01",
+          "supports": "A Rota do Mar do Norte termina no Estreito de Bering (paralelo do Cabo Dezhnev)"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Compra do Alasca conferida no Office of the Historian; geografia do estreito e das Diômedes na Wikipédia; cúpula de Anchorage na Wikipédia. A dica 2 é coerente com o grafo marítimo do jogo, em que Bering é o único conector entre o Mar de Bering e o Mar de Chukchi."
+    },
+    {
+      "id": "q-phys-0501",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Em 2023 e 2024, uma seca agravada pelo El Niño obrigou a Autoridade do Canal do Panamá a limitar o número e o calado dos navios — os trânsitos diários chegaram a cair para 22. Cada travessia gasta água doce de qual lago artificial, principal reservatório do canal, formado pelo represamento do rio Chagres?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "reservoir",
+        "lake"
+      ],
+      "correct_entity_ids": [
+        "reservoir:gatun"
+      ],
+      "map": null,
+      "explanation": "As eclusas funcionam por gravidade: a água desce do Lago Gatún, cerca de 26 m acima do nível do mar, para elevar e baixar os navios, e cada passagem consome em média cerca de 200 milhões de litros de água doce, que acabam no mar. Com pouca chuva, o nível do lago cai e o canal precisa reduzir o tráfego. Um estudo do World Weather Attribution (2024) concluiu que o El Niño reduziu as chuvas em cerca de 8%, mas não conseguiu atribuir a seca às mudanças climáticas; o aumento da demanda por água também pesou.",
+      "context": "Em agosto de 2026, com um novo El Niño, o Panamá declarou emergência nacional e o canal voltou a cortar trânsitos. A solução de longo prazo em estudo é um novo reservatório no rio Indio, para abastecer o canal e mais da metade da população do país — sinal de que navegação e consumo humano disputam a mesma água.",
+      "hints": [
+        "Os navios o atravessam a cerca de 26 m acima do nível do mar.",
+        "Leva o nome de uma localidade do lado caribenho do canal, onde fica a represa que o formou."
+      ],
+      "primary_concept_id": "reservoir:gatun",
+      "secondary_concept_ids": [
+        "concept:gargalos-maritimos",
+        "concept:seguranca-hidrica"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "reservoir:gatun",
+        "river:panama-canal",
+        "country:PAN",
+        "sea:caribbean-sea",
+        "gulf:gulf-of-panama"
+      ],
+      "sources": [
+        {
+          "title": "Low water levels in Panama Canal due to increasing demand exacerbated by El Niño event",
+          "organization": "World Weather Attribution",
+          "url": "https://www.worldweatherattribution.org/low-water-levels-in-panama-canal-due-to-increasing-demand-exacerbated-by-el-nino-event",
+          "published": "2024-05-01",
+          "accessed": "2026-12-01",
+          "supports": "Gatún como principal reserva do canal; restrições desde junho de 2023; El Niño reduziu chuvas em cerca de 8%; mudança climática não atribuída; demanda crescente"
+        },
+        {
+          "title": "Panama Canal may cut ship traffic further as El Niño strengthens",
+          "organization": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/9/8/panama-canal-may-cut-ship-traffic-further-as-el-nio-strengthens",
+          "published": "2026-09-08",
+          "accessed": "2026-12-01",
+          "supports": "Mínimo de 22 trânsitos diários em 2023–2024; emergência nacional de 26/8/2026; cortes de 2026; reservatório do rio Indio"
+        },
+        {
+          "title": "Panama Canal",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/Panama_Canal",
+          "accessed": "2026-12-01",
+          "supports": "Lago artificial a cerca de 26 m de altitude formado pelo represamento do Chagres; cerca de 200 milhões de litros por passagem"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Papel do Gatún e atribuição climática conferidos no World Weather Attribution; mínimo de 22 trânsitos e situação de 2026 na Al Jazeera; altitude e consumo por passagem na Wikipédia. A dica 2 (nome da localidade de Gatún) é conhecimento geral sobre a represa."
+    },
+    {
+      "id": "q-phys-0502",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "A Rota do Mar do Norte, que a Rússia administra como corredor nacional ao longo da costa siberiana, vai da Nova Zembla (Novaya Zemlya) ao Estreito de Bering. Ordene, de oeste para leste, os quatro mares do Oceano Ártico que ela atravessa.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": [
+        "sea"
+      ],
+      "correct_entity_ids": [
+        "sea:kara-sea",
+        "sea:laptev-sea",
+        "sea:east-siberian-sea",
+        "sea:chukchi-sea"
+      ],
+      "map": null,
+      "explanation": "Pela definição russa, a rota começa nos estreitos da Nova Zembla, na divisa com o Mar de Barents (que não faz parte dela), e segue pelos mares de Kara, Laptev, Siberiano Oriental e Chukchi até o paralelo do Cabo Dezhnev, no Estreito de Bering — cerca de 5.600 km. Entre Kara e Laptev, os navios passam pelo Estreito de Vilkitsky. A Rosatom, operadora da infraestrutura desde 2018, emite as permissões de navegação e coordena a escolta de quebra-gelos nucleares.",
+      "context": "Em 2025, a rota movimentou cerca de 37 milhões de toneladas, com recorde de 3,2 milhões de toneladas em trânsito entre Europa e Ásia. Moscou trata alguns estreitos do trajeto como águas interiores e exige autorização prévia; os EUA sustentam que são estreitos internacionais, com direito de passagem em trânsito.",
+      "hints": [
+        "O primeiro é limitado a oeste pelo arquipélago da Nova Zembla.",
+        "O último também banha o Alasca."
+      ],
+      "primary_concept_id": "concept:rota-do-mar-do-norte",
+      "secondary_concept_ids": [
+        "concept:rotas-articas",
+        "concept:aguas-interiores-vs-estreito-internacional"
+      ],
+      "difficulty": 3,
+      "region_ids": [
+        "region:asia"
+      ],
+      "entity_ids": [
+        "sea:kara-sea",
+        "sea:laptev-sea",
+        "sea:east-siberian-sea",
+        "sea:chukchi-sea",
+        "country:RUS",
+        "sea:barents-sea",
+        "strait:kara-strait",
+        "strait:vilkitsky-strait",
+        "strait:bering-strait",
+        "ocean:arctic-ocean"
+      ],
+      "sources": [
+        {
+          "title": "Northern Sea Route. Background information",
+          "organization": "Atommedia (Rosatom)",
+          "url": "https://atommedia.online/en/reference/severnyy-morskoy-put-spravochnaya-informatsiya-/",
+          "accessed": "2026-12-01",
+          "supports": "Mares de Kara, Laptev, Siberiano Oriental e Chukchi; limites (Nova Zembla e Cabo Dezhnev); 5.600 km; Rosatom operadora desde 2018; carga de 37,02 milhões de t e trânsito recorde de 3,2 milhões de t em 2025"
+        },
+        {
+          "title": "Northern Sea Route",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/Northern_Sea_Route",
+          "accessed": "2026-12-01",
+          "supports": "Os mesmos quatro mares de oeste para leste; Mar de Barents fora da rota; limite no Estreito de Kara e no Cabo Dezhnev; permissões emitidas pela Glavsevmorput (Rosatom)"
+        },
+        {
+          "title": "The Northern Sea Route: A National or an International Transportation Corridor?",
+          "organization": "Russian International Affairs Council (RIAC)",
+          "url": "https://russiancouncil.ru/en/analytics-and-comments/analytics/the-northern-sea-route-a-national-or-an-international-transportation-corridor",
+          "published": "2018-09-24",
+          "accessed": "2026-12-01",
+          "supports": "Regime russo de autorização; estreitos de Vilkitsky, Shokalsky, Laptev e Sannikov tratados como águas interiores; posição americana de passagem em trânsito"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Sequência de mares conferida em fonte ligada à Rosatom e na Wikipédia; posição russa e americana sobre os estreitos em análise do RIAC (perspectiva russa, que expõe os argumentos dos EUA). A Wikipédia chama 2024 de recorde de carga total (37,9 milhões de t), por isso o texto só diz “recorde” para o trânsito de 2025. Ordem coerente com o grafo marítimo do jogo (Kara–Vilkitsky–Laptev)."
+    },
+    {
+      "id": "q-phys-0503",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Qual passagem marítima, com cerca de 800 km de largura entre o Cabo Horn e as Ilhas Shetland do Sul, é a travessia mais curta entre a Antártida e outro continente e o gargalo por onde a Corrente Circumpolar Antártica flui sem barreiras de terra?",
+      "answer_type": "single_entity",
+      "answer_categories": [
+        "channel",
+        "strait",
+        "sea"
+      ],
+      "correct_entity_ids": [
+        "channel:drake-passage"
+      ],
+      "map": null,
+      "explanation": "A Passagem de Drake é o ponto mais estreito do anel de água que circunda a Antártida e liga o Pacífico ao Mar de Scotia, no Atlântico Sul. Como a Corrente Circumpolar Antártica corre ali sem obstáculos, as ondas podem chegar a cerca de 12 m, o que faz dela uma das travessias mais temidas do mundo. Sua forma e profundidade influenciam a circulação oceânica global, porque a corrente conecta as bacias oceânicas do planeta.",
+      "context": "O nome homenageia o navegador inglês Francis Drake, mas o primeiro a cruzá-la de forma registrada foi Willem Schouten, em 1616. Ao norte, o Estreito de Magalhães oferece uma travessia abrigada entre os dois oceanos; Drake é a rota aberta, ao sul do Cabo Horn.",
+      "hints": [
+        "Fica ao sul do ponto mais meridional da América do Sul.",
+        "Leva o nome de um navegador inglês do século XVI."
+      ],
+      "primary_concept_id": "channel:drake-passage",
+      "secondary_concept_ids": [
+        "concept:circulacao-oceanica",
+        "concept:passagem-interoceanica"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "channel:drake-passage",
+        "strait:strait-of-magellan",
+        "archipelago:south-shetland-islands",
+        "country:CHL",
+        "country:ARG",
+        "sea:scotia-sea",
+        "peninsula:antarctic-peninsula",
+        "ocean:southern-ocean"
+      ],
+      "sources": [
+        {
+          "title": "Drake Passage",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/Drake_Passage",
+          "accessed": "2026-12-01",
+          "supports": "Entre o Cabo Horn e as Shetland do Sul; cerca de 800 km; travessia mais curta entre a Antártida e outra massa de terra; Corrente Circumpolar sem obstáculos; ondas de até 12 m; ligação Pacífico–Mar de Scotia; Schouten em 1616"
+        },
+        {
+          "title": "Tierra del Fuego and Cape Horn (Image of the Day)",
+          "organization": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/tierra-del-fuego-and-cape-horn-83713",
+          "published": "2014-05-26",
+          "accessed": "2026-12-01",
+          "supports": "Navios evitam os mares agitados do Cabo Horn usando o Estreito de Magalhães, abrigado"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Fatos da passagem conferidos no verbete da Wikipédia; a alternativa abrigada do Estreito de Magalhães, na NASA Earth Observatory. Geometria do Natural Earth disponível (channel:drake-passage)."
+    },
+    {
+      "id": "q-phys-0504",
+      "version": 1,
+      "mode": "physical_geography",
+      "format": "text",
+      "prompt": "Um navio sai de um porto do Texas rumo à costa do Pacífico pela rota mais curta. Ordene os corpos d'água que ele percorre, do primeiro ao último: Canal do Panamá, Canal de Iucatã, Golfo do México, Golfo do Panamá e Mar do Caribe.",
+      "answer_type": "ordered_sequence",
+      "answer_categories": [
+        "gulf",
+        "channel",
+        "sea",
+        "canal",
+        "river",
+        "strait",
+        "ocean"
+      ],
+      "correct_entity_ids": [
+        "gulf:gulf-of-mexico",
+        "channel:yucatan-channel",
+        "sea:caribbean-sea",
+        "river:panama-canal",
+        "gulf:gulf-of-panama"
+      ],
+      "map": null,
+      "explanation": "O Golfo do México se comunica com o Mar do Caribe pelo Canal de Iucatã, entre a península mexicana de Iucatã e o extremo oeste de Cuba; sua outra saída, o Estreito da Flórida, leva ao Atlântico e alongaria a viagem. Do Caribe, o navio entra no Canal do Panamá pelo lado de Colón, sobe pelas eclusas até o Lago Gatún e desce até a Baía do Panamá, no Golfo do Panamá, já no Oceano Pacífico. Os 82 km do canal evitam a volta pelo extremo sul da América do Sul.",
+      "context": "O trajeto combina uma passagem natural do Caribe com a principal via artificial das Américas, cuja capacidade depende da água do Lago Gatún.",
+      "hints": [
+        "O canal natural vem antes do canal artificial.",
+        "O último corpo d'água já pertence ao Oceano Pacífico."
+      ],
+      "primary_concept_id": "concept:passagem-interoceanica",
+      "secondary_concept_ids": [
+        "river:panama-canal",
+        "concept:gargalos-maritimos"
+      ],
+      "difficulty": 2,
+      "region_ids": [
+        "region:americas"
+      ],
+      "entity_ids": [
+        "gulf:gulf-of-mexico",
+        "channel:yucatan-channel",
+        "sea:caribbean-sea",
+        "river:panama-canal",
+        "gulf:gulf-of-panama",
+        "strait:florida-strait",
+        "reservoir:gatun",
+        "country:USA",
+        "country:MEX",
+        "country:CUB",
+        "country:PAN",
+        "peninsula:yucatan-peninsula"
+      ],
+      "sources": [
+        {
+          "title": "Gulf of Mexico",
+          "organization": "Encyclopedia.com (World of Earth Science)",
+          "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/gulf-mexico",
+          "accessed": "2026-12-01",
+          "supports": "Ligação ao Mar do Caribe pelo Canal de Iucatã e ao Atlântico pelo Estreito da Flórida"
+        },
+        {
+          "title": "Panama Canal",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/Panama_Canal",
+          "accessed": "2026-12-01",
+          "supports": "Canal de 82 km entre o Mar do Caribe e o Pacífico; Colón no lado caribenho e Balboa no Pacífico; Lago Gatún"
+        },
+        {
+          "title": "Gulf of Panama",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/Gulf_of_Panama",
+          "accessed": "2026-12-01",
+          "supports": "O Canal do Panamá liga o Golfo do Panamá ao Mar do Caribe; a Baía do Panamá fica dentro do golfo"
+        }
+      ],
+      "review_date": "2026-12-01",
+      "editorial_status": "published",
+      "volatility": "stable",
+      "verification_note": "Ligações conferidas na Encyclopedia.com e na Wikipédia e coerentes com o grafo marítimo do jogo (Golfo do México–Iucatã–Caribe–Canal do Panamá–Pacífico, com o Golfo do Panamá como detalhamento do Pacífico). A rota pela Flórida e pelo Atlântico até o Panamá é mais longa, por isso a sequência é única."
+    }
+  ]
+}

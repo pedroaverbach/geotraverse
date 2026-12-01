@@ -36,7 +36,7 @@ export interface CrossingDone {
   route: string[];
 }
 
-export function SeaGame({ resume, expedition }: { resume?: boolean; expedition?: { challenge: SeaChallenge; onDone: (r: CrossingDone) => void } }) {
+export function SeaGame({ resume, replay, expedition }: { resume?: boolean; replay?: SeaChallenge; expedition?: { challenge: SeaChallenge; onDone: (r: CrossingDone) => void } }) {
   const { data, settings, update, go, theme } = useApp();
   const g = data.sea;
   const [phase, setPhase] = useState<Phase>('loading');
@@ -90,8 +90,8 @@ export function SeaGame({ resume, expedition }: { resume?: boolean; expedition?:
 
   useEffect(() => {
     (async () => {
-      if (expedition) {
-        setCh(expedition.challenge);
+      if (expedition || replay) {
+        setCh(expedition ? expedition.challenge : { ...replay!, createdAt: new Date().toISOString() });
         setStartedAt(Date.now());
         setPhase('play');
         return;
@@ -238,7 +238,7 @@ export function SeaGame({ resume, expedition }: { resume?: boolean; expedition?:
       feedbackAssist,
       level: ch.level,
       region: ch.region,
-      review: false,
+      review: !!replay,
       durationMs: Date.now() - startedAt,
       details: { challenge: ch, route: fullSeq, cost: v.cost, issues: v.issues, tried, discarded, expedition: !!expedition },
       optimalish: v.valid && v.cost <= ch.d1 + 1,
@@ -298,7 +298,7 @@ export function SeaGame({ resume, expedition }: { resume?: boolean; expedition?:
   return (
     <div className="app app-game">
       <TopBar
-        title={<>{expedition ? 'Expedição · travessia marítima' : 'Travessia marítima'} · nível {ch.level}</>}
+        title={<>{expedition ? 'Expedição · travessia marítima' : 'Travessia marítima'} · nível {ch.level}{replay ? ' · revisão' : ''}</>}
         right={<span className="chip">{data.regions.label(ch.region)}</span>}
       />
       <div className="game">

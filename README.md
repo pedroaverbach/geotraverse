@@ -17,7 +17,8 @@ Especificação: `PRD_GeoTraverse_v2.md` (fora do repositório). Esta versão en
   ponderada por categoria.
 - **Rotas costeiras lineares** com validação por etapa e **faixa progressiva** sobre o litoral real
   (3 rotas validadas: costa atlântica da África, sul/leste do Mediterrâneo, Península Arábica).
-- **Perguntas** de geografia física, geopolítica e história: 72 publicadas, todas com fontes consultadas.
+- **Perguntas** de geografia física, geopolítica e história: 202 publicadas, todas com fontes consultadas, com foco
+  em contexto geopolítico atual (2022–2026) e nas raízes históricas dos conflitos.
 - **Globo interativo** (MapLibre) com alternância para mapa plano, três níveis de assistência visual,
   destaque progressivo das seleções, mapa de correção e solução ótima.
 - **Combobox** tolerante a grafia (aliases, nomes históricos com escopo, erros de digitação), sem autosseleção.

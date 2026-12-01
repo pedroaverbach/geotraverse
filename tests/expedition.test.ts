@@ -23,20 +23,20 @@ describe('expedição', () => {
   });
 
   it('perguntas escolhidas tocam o corredor, não repetem conceito e seguem a ordem terreno → passado → presente', () => {
-    const corridor = { countries: new Set(['TUR', 'ARM', 'AZE', 'GEO', 'IRN', 'RUS', 'UKR', 'EGY', 'YEM', 'SAU', 'IRQ', 'SYR']), waters: new Set(['sea:black-sea', 'strait:bosporus', 'sea:red-sea', 'strait:bab-el-mandeb', 'strait:strait-of-hormuz', 'gulf:persian-gulf']) };
+    const corridor = { countries: new Set(['TUR', 'ARM', 'AZE', 'GEO', 'IRN', 'RUS', 'UKR', 'EGY', 'YEM', 'SAU', 'IRQ', 'SYR']), waters: new Set(['sea:black-sea', 'strait:bosporus', 'sea:red-sea', 'strait:bab-el-mandeb', 'strait:strait-of-hormuz', 'gulf:persian-gulf']), regions: new Set(['region:oriente-medio', 'region:europa']) };
     const qs = pickExpeditionQuestions(questions, corridor, { now, rng: mulberry32(3), min: 4, max: 8, target: 6 });
     expect(qs).not.toBeNull();
     const list = qs!;
     expect(list.length).toBeGreaterThanOrEqual(4);
     expect(list.length).toBeLessThanOrEqual(8);
-    for (const q of list) expect(relevance(q, corridor)).toBeGreaterThan(0);
+    for (const q of list) expect(relevance(q, corridor)).toBeGreaterThanOrEqual(2);
     expect(new Set(list.map((q) => q.primary_concept_id)).size).toBe(list.length);
     const order = { physical_geography: 0, history: 1, geopolitics: 2 } as const;
     for (let i = 1; i < list.length; i++) expect(order[list[i].mode]).toBeGreaterThanOrEqual(order[list[i - 1].mode]);
   });
 
   it('corredor sem conteúdo não gera expedição (as regras não são relaxadas)', () => {
-    const empty = { countries: new Set(['XXX']), waters: new Set<string>() };
+    const empty = { countries: new Set(['XXX']), waters: new Set<string>(), regions: new Set<string>() };
     expect(pickExpeditionQuestions(questions, empty, { now, rng: mulberry32(1) })).toBeNull();
   });
 

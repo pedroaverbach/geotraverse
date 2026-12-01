@@ -1,0 +1,207 @@
+{
+  "entities": [
+    {
+      "id": "organization:brics",
+      "type": "organization",
+      "name": "BRICS",
+      "aliases": ["BRICS+", "BRICS ampliado", "Brasil, Rússia, Índia, China e África do Sul"],
+      "region_ids": ["region:mundo"],
+      "valid_from": "2009",
+      "description": "Agrupamento de grandes economias emergentes formado por Brasil, Rússia, Índia, China e África do Sul e ampliado em 2024 (Egito, Etiópia, Irã e Emirados Árabes Unidos) e em 2025 (Indonésia); a Arábia Saudita foi convidada, mas não formalizou a adesão.",
+      "sources": [
+        {
+          "title": "Brazil announces Indonesia's entry as full BRICS member",
+          "organization": "Agência Brasil (EBC)",
+          "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2025-01/brazil-announces-indonesias-entry-full-brics-member",
+          "published": "2025-01-07",
+          "accessed": "2026-12-01",
+          "supports": "Entrada da Indonésia como membro pleno (6/1/2025); membros de 2024; Arábia Saudita sem adesão oficial"
+        }
+      ]
+    },
+    {
+      "id": "organization:mercosul",
+      "type": "organization",
+      "name": "Mercado Comum do Sul (Mercosul)",
+      "aliases": ["Mercosul", "Mercosur", "Mercado Común del Sur"],
+      "region_ids": ["region:americas"],
+      "valid_from": "1991",
+      "description": "Bloco sul-americano formado por Argentina, Brasil, Paraguai e Uruguai, ao qual a Bolívia aderiu como membro mais recente; negociou com a União Europeia o acordo comercial assinado em janeiro de 2026.",
+      "sources": [
+        {
+          "title": "Paraguay becomes final South American country to approve Mercosur-European Union trade deal",
+          "organization": "Associated Press (via WTOP)",
+          "url": "https://wtop.com/europe/2026/03/paraguay-becomes-final-south-american-country-to-approve-mercosur-european-union-trade-deal/",
+          "published": "2026-03-17",
+          "accessed": "2026-12-01",
+          "supports": "Quatro membros fundadores aprovaram o acordo com a UE; a Bolívia, membro mais recente, não participou das negociações"
+        }
+      ]
+    },
+    {
+      "id": "organization:g20",
+      "type": "organization",
+      "name": "Grupo dos Vinte (G20)",
+      "aliases": ["G20", "G-20", "Group of Twenty"],
+      "region_ids": ["region:mundo"],
+      "valid_from": "1999",
+      "description": "Fórum das maiores economias do mundo; sua primeira cúpula de líderes na África ocorreu em Johannesburgo, em novembro de 2025, e os EUA presidem o grupo em 2026.",
+      "sources": [
+        {
+          "title": "G20 summit in South Africa ends with glaring U.S. absence after Trump's boycott",
+          "organization": "Associated Press (via PBS NewsHour)",
+          "url": "https://www.pbs.org/newshour/world/g20-summit-in-south-africa-ends-with-glaring-u-s-absence-after-trumps-boycott",
+          "published": "2025-11-23",
+          "accessed": "2026-12-01",
+          "supports": "Primeira cúpula do G20 na África; boicote dos EUA; presidência americana em 2026"
+        }
+      ]
+    },
+    {
+      "id": "organization:oea",
+      "type": "organization",
+      "name": "Organização dos Estados Americanos (OEA)",
+      "aliases": ["OEA", "OAS", "Organization of American States", "Organización de los Estados Americanos"],
+      "region_ids": ["region:americas"],
+      "valid_from": "1948",
+      "description": "Organização regional do continente americano, com sede em Washington; a Nicarágua deixou de ser membro em 19 de novembro de 2023.",
+      "sources": [
+        {
+          "title": "Nicaragua Leaves the OAS on November 19th: What Does It Mean?",
+          "organization": "Confidencial (Nicarágua)",
+          "url": "https://confidencial.digital/english/nicaragua-leaves-oas-on-november-19th-what-does-it-mean/",
+          "published": "2023-11-10",
+          "accessed": "2026-12-01",
+          "supports": "Denúncia da Carta da OEA pela Nicarágua (2021) e efeito em 19/11/2023, pelo artigo 143"
+        }
+      ]
+    },
+    {
+      "id": "organization:opep",
+      "type": "organization",
+      "name": "Organização dos Países Exportadores de Petróleo (OPEP)",
+      "aliases": ["OPEP", "OPEC", "Organization of the Petroleum Exporting Countries", "OPEP+"],
+      "region_ids": ["region:mundo", "region:oriente-medio"],
+      "valid_from": "1960",
+      "description": "Cartel de países exportadores de petróleo criado em 14 de setembro de 1960, do qual a Venezuela é membro fundador. Coordena com outros produtores, no formato ampliado OPEP+, metas de produção.",
+      "sources": [
+        {
+          "title": "Venezuela has the world's most oil: Why doesn't it earn more from exports?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/9/4/venezuela-has-the-worlds-most-oil-why-doesnt-it-earn-more-from-exports",
+          "published": "2025-09-04",
+          "accessed": "2026-12-01",
+          "supports": "Venezuela membro fundador da OPEP, criada em 14/9/1960"
+        }
+      ]
+    },
+    {
+      "id": "organization:conselho-do-artico",
+      "type": "organization",
+      "name": "Conselho do Ártico",
+      "aliases": ["Arctic Council", "Conselho Ártico"],
+      "region_ids": ["region:europa", "region:americas", "region:asia"],
+      "valid_from": "1996",
+      "description": "Fórum intergovernamental dos oito Estados árticos (Canadá, Dinamarca, Finlândia, Islândia, Noruega, Rússia, Suécia e EUA); os sete membros ocidentais suspenderam a cooperação com a Rússia em março de 2022.",
+      "sources": [
+        {
+          "title": "Arctic States",
+          "organization": "Conselho do Ártico (arctic-council.org)",
+          "url": "https://arctic-council.org/about/states/",
+          "accessed": "2026-12-01",
+          "supports": "Lista dos oito Estados árticos; presidência dinamarquesa 2025–2027"
+        }
+      ]
+    },
+    {
+      "id": "treaty:cnudm",
+      "type": "treaty",
+      "name": "Convenção das Nações Unidas sobre o Direito do Mar (1982)",
+      "aliases": ["CNUDM", "UNCLOS", "Convenção de Montego Bay", "Convenção do Direito do Mar", "United Nations Convention on the Law of the Sea"],
+      "region_ids": ["region:mundo"],
+      "valid_from": "1982",
+      "description": "Convenção adotada em Montego Bay em 1982 e em vigor desde 1994 que define mar territorial (12 milhas náuticas), zona econômica exclusiva (200 milhas), plataforma continental e regime dos estreitos; os EUA não a ratificaram.",
+      "sources": [
+        {
+          "title": "United Nations Convention on the Law of the Sea",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/United_Nations_Convention_on_the_Law_of_the_Sea",
+          "accessed": "2026-12-01",
+          "supports": "Adoção em 10/12/1982, vigência em 16/11/1994, mar territorial de 12 mn, ZEE de 200 mn, EUA não ratificaram, acordos de implementação"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-bbnj",
+      "type": "treaty",
+      "name": "Acordo BBNJ — Tratado do Alto-Mar (2023)",
+      "aliases": ["BBNJ", "Tratado do Alto-Mar", "Acordo sobre a Biodiversidade Marinha em Áreas além da Jurisdição Nacional", "High Seas Treaty"],
+      "region_ids": ["region:mundo"],
+      "valid_from": "2023",
+      "description": "Acordo concluído no âmbito da CNUDM, adotado em 19 de junho de 2023 e em vigor desde 17 de janeiro de 2026, sobre conservação e uso sustentável da biodiversidade marinha fora das jurisdições nacionais.",
+      "sources": [
+        {
+          "title": "Agreement under the United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction — status",
+          "organization": "United Nations Treaty Collection",
+          "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXI-10&chapter=21&clang=_en",
+          "accessed": "2026-12-01",
+          "supports": "Título oficial, adoção em 19/6/2023, vigência em 17/1/2026, ratificação do Brasil em 16/12/2025"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-estoques-pesqueiros-1995",
+      "type": "treaty",
+      "name": "Acordo da ONU sobre Estoques de Peixes (1995)",
+      "aliases": ["UNFSA", "UN Fish Stocks Agreement", "Acordo sobre Populações de Peixes Transzonais e Altamente Migratórios"],
+      "region_ids": ["region:mundo"],
+      "valid_from": "1995",
+      "description": "Acordo de implementação da CNUDM, adotado em 1995 e em vigor desde 2001, sobre a conservação de estoques de peixes transzonais e altamente migratórios, como atuns.",
+      "sources": [
+        {
+          "title": "United Nations Fish Stocks Agreement",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/United_Nations_Fish_Stocks_Agreement",
+          "accessed": "2026-12-01",
+          "supports": "Adoção em 1995, vigência em 11/12/2001, relação com a CNUDM e escopo"
+        }
+      ]
+    },
+    {
+      "id": "treaty:tratado-da-antartida",
+      "type": "treaty",
+      "name": "Tratado da Antártida (1959)",
+      "aliases": ["Antarctic Treaty", "Tratado Antártico"],
+      "region_ids": ["region:mundo"],
+      "valid_from": "1959",
+      "description": "Tratado assinado em Washington em 1º de dezembro de 1959 e em vigor desde 1961 que reserva a Antártida a fins pacíficos e à pesquisa científica e proíbe novas reivindicações territoriais; o Brasil aderiu em 1975.",
+      "sources": [
+        {
+          "title": "Antarctic Treaty System",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/Antarctic_Treaty_System",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura em 1/12/1959, vigência em 23/6/1961, disposições centrais e adesão do Brasil em 16/5/1975"
+        }
+      ]
+    },
+    {
+      "id": "treaty:convencao-marpol",
+      "type": "treaty",
+      "name": "Convenção MARPOL (1973/1978)",
+      "aliases": ["MARPOL 73/78", "Convenção Internacional para a Prevenção da Poluição por Navios"],
+      "region_ids": ["region:mundo"],
+      "valid_from": "1973",
+      "description": "Convenção da Organização Marítima Internacional (OMI) sobre a prevenção da poluição causada por navios, de 1973, modificada pelo Protocolo de 1978 e em vigor desde 1983.",
+      "sources": [
+        {
+          "title": "MARPOL 73/78",
+          "organization": "Wikipedia (en)",
+          "url": "https://en.wikipedia.org/wiki/MARPOL_73/78",
+          "accessed": "2026-12-01",
+          "supports": "Nome completo, datas de 1973 e 1978, vigência em 2/10/1983 e administração pela OMI"
+        }
+      ]
+    }
+  ]
+}

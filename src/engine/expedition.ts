@@ -2,6 +2,7 @@
 // O corredor é o conjunto de países e corpos d'água da rota (origem, destino, solução ótima e restrições),
 // não só o caminho que o jogador escolher — assim as perguntas ficam garantidas antes de começar.
 import type { LandGraph } from './landGraph';
+import type { Regions } from './regions';
 import { isPlayable } from './questions';
 import type { SeaChallenge } from './seaGame';
 import type { SeaGraph } from './seaGraph';
@@ -12,42 +13,62 @@ export interface Corridor {
   countries: Set<string>;
   /** corpos d'água e passagens (IDs de entidade, incluindo detalhes) */
   waters: Set<string>;
+  /** macrorregiões do jogo atravessadas (region:europa, region:oriente-medio…) */
+  regions: Set<string>;
 }
 
-export function landCorridor(g: LandGraph, ch: LandChallenge): Corridor {
+export function landCorridor(g: LandGraph, ch: LandChallenge, regions?: Regions): Corridor {
   const countries = new Set<string>([ch.origin.jur, ch.destination.jur]);
+  // só o território principal conta: passar pela Guiana Francesa não traz a França inteira para o corredor
   for (const c of ch.optimalPath) {
-    const j = g.clusters.get(c)?.jur;
-    if (j) countries.add(j);
+    const cl = g.clusters.get(c);
+    if (cl?.main) countries.add(cl.jur);
   }
   for (const c of ch.constraints) {
     if (c.type === 'forbid' || c.type === 'require') c.jurisdictions.forEach((j) => countries.add(j));
   }
-  return { countries, waters: new Set() };
+  // a região da expedição é a da origem e a do destino
+  const reg = new Set<string>();
+  if (regions) for (const m of regions.macro) if ([ch.origin.jur, ch.destination.jur].some((j) => regions.inRegion(j, m.id))) reg.add(m.id);
+  return { countries, waters: new Set(), regions: reg };
 }
 
 export function seaCorridor(g: SeaGraph, ch: SeaChallenge): Corridor {
   const nodes = new Set<string>([ch.origin, ch.destination, ...ch.optimalPath, ...ch.constraints.flatMap((c) => c.nodes)]);
   const countries = new Set<string>();
   const waters = new Set<string>();
+  const regions = new Set<string>([ch.origin, ch.destination].flatMap((id) => (g.node(id).regions ?? []).map((r) => `region:${r}`)));
   for (const id of nodes) {
     const n = g.node(id);
     waters.add(id);
     (n.details ?? []).forEach((d) => waters.add(d));
     (n.coast ?? []).forEach((c) => countries.add(c));
   }
-  return { countries, waters };
+  return { countries, waters, regions };
 }
 
-/** Quanto a pergunta toca o corredor: entidades associadas dentro dele (respostas contam em dobro). */
+/**
+ * Quanto a pergunta toca o corredor: mares e passagens da rota pesam 3; países, 1 (respostas contam em dobro).
+ * Ligação só por país exige que a pergunta seja da mesma macrorregião — evita, por exemplo, que a França
+ * (pela Nova Caledônia) traga uma pergunta sobre o Sahel para uma expedição no Mar de Coral.
+ */
 export function relevance(q: Question, c: Corridor): number {
-  const hit = (id: string) => (id.startsWith('country:') ? c.countries.has(id.slice(8)) : c.waters.has(id));
-  const assoc = new Set([...(q.entity_ids ?? []), ...(q.map?.highlight_entity_ids ?? [])]);
-  let r = 0;
-  for (const id of assoc) if (hit(id)) r += 1;
-  for (const id of q.correct_entity_ids ?? []) if (hit(id)) r += 1;
-  return r;
+  const ids = new Set([...(q.entity_ids ?? []), ...(q.map?.highlight_entity_ids ?? []), ...(q.correct_entity_ids ?? [])]);
+  const answers = new Set(q.correct_entity_ids ?? []);
+  let water = 0;
+  let land = 0;
+  for (const id of ids) {
+    const w = answers.has(id) ? 2 : 1;
+    if (id.startsWith('country:')) { if (c.countries.has(id.slice(8))) land += w; }
+    else if (c.waters.has(id)) water += 3 * w;
+  }
+  if (water > 0) return water + land;
+  const sameRegion = !c.regions?.size || q.region_ids.some((r) => c.regions.has(r));
+  return sameRegion ? land : 0;
 }
+
+/** Ligação mínima com a rota: um mar da rota, ou um país como resposta, ou dois países citados. */
+export const MIN_RELEVANCE = 2;
 
 const MODE_ORDER: QuestionMode[] = ['physical_geography', 'history', 'geopolitics'];
 
@@ -66,7 +87,7 @@ export function pickExpeditionQuestions(
   const scored = questions
     .filter((q) => isPlayable(q, opts.now))
     .map((q) => ({ q, r: relevance(q, corridor), fresh: opts.seen?.has(q.id) ? 0 : 1, tie: opts.rng() }))
-    .filter((x) => x.r > 0)
+    .filter((x) => x.r >= MIN_RELEVANCE)
     .sort((a, b) => b.fresh - a.fresh || b.r - a.r || a.tie - b.tie);
   if (scored.length < min) return null;
   const chosen: Question[] = [];

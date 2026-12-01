@@ -1,0 +1,516 @@
+{
+  "entities": [
+    {
+      "id": "city:el-fasher",
+      "type": "city",
+      "name": "El Fasher",
+      "aliases": ["Al-Fashir", "El Fashir", "Al Fasher", "Fasher"],
+      "region_ids": ["region:africa"],
+      "description": "Capital do estado de Darfur do Norte (Sudão); último grande reduto do exército sudanês em Darfur, tomado pelas Forças de Apoio Rápido (RSF) em outubro de 2025.",
+      "geometry_ref": { "layer": "point", "coordinates": [25.35, 13.63], "precision": "ponto aproximado (cidade)" },
+      "sources": [
+        {
+          "title": "‘Blood on the sand. Blood on the hands’: UN decries world’s failure as Sudan’s El Fasher falls",
+          "organization": "UN News",
+          "url": "https://news.un.org/en/story/2025/10/1166224",
+          "published": "2025-10-30",
+          "accessed": "2026-12-01",
+          "supports": "El Fasher como principal cidade e sede administrativa do Darfur do Norte; queda para as RSF após cerca de 500 dias de cerco"
+        }
+      ]
+    },
+    {
+      "id": "city:nyala",
+      "type": "city",
+      "name": "Nyala",
+      "aliases": ["Niyala"],
+      "region_ids": ["region:africa"],
+      "description": "Capital do estado de Darfur do Sul (Sudão); escolhida em 2025 como sede do governo paralelo da aliança Tasis, liderada pelas RSF.",
+      "geometry_ref": { "layer": "point", "coordinates": [24.88, 12.05], "precision": "ponto aproximado (cidade)" },
+      "sources": [
+        {
+          "title": "Researcher: Competing claims to government deepen Sudan's crisis",
+          "organization": "The Nordic Africa Institute (NAI)",
+          "url": "https://nai.uu.se/stories-and-events/news/2025-09-03-researcher-competing-claims-to-government-deepen-sudans-crisis.html",
+          "published": "2025-09-03",
+          "accessed": "2026-12-01",
+          "supports": "Nyala, capital do Darfur do Sul, escolhida como base da aliança Tasis"
+        }
+      ]
+    },
+    {
+      "id": "city:porto-sudao",
+      "type": "city",
+      "name": "Porto Sudão",
+      "aliases": ["Port Sudan", "Bur Sudan", "Port-Soudan"],
+      "region_ids": ["region:africa"],
+      "description": "Principal porto do Sudão, no Mar Vermelho; capital de guerra do governo ligado ao exército desde 2023 e terminal de exportação do petróleo do Sudão do Sul.",
+      "geometry_ref": { "layer": "point", "coordinates": [37.22, 19.62], "precision": "ponto aproximado (cidade)" },
+      "sources": [
+        {
+          "title": "South Sudan on edge as Sudan’s war threatens vital oil industry",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/5/21/south-sudan-on-edge-as-sudans-army-threatens-to-halt-oil-exports",
+          "published": "2025-05-21",
+          "accessed": "2026-12-01",
+          "supports": "O Sudão do Sul exporta seu petróleo por Porto Sudão, no Mar Vermelho"
+        },
+        {
+          "title": "Researcher: Competing claims to government deepen Sudan's crisis",
+          "organization": "The Nordic Africa Institute (NAI)",
+          "url": "https://nai.uu.se/stories-and-events/news/2025-09-03-researcher-competing-claims-to-government-deepen-sudans-crisis.html",
+          "published": "2025-09-03",
+          "accessed": "2026-12-01",
+          "supports": "Porto Sudão como capital de guerra do governo ligado ao exército"
+        }
+      ]
+    },
+    {
+      "id": "city:cartum",
+      "type": "city",
+      "name": "Cartum",
+      "aliases": ["Khartoum", "Al-Khartum", "Khartum"],
+      "region_ids": ["region:africa"],
+      "description": "Capital do Sudão, na confluência dos Nilos Azul e Branco; retomada pelo exército sudanês em março de 2025.",
+      "geometry_ref": { "layer": "point", "coordinates": [32.53, 15.59], "precision": "ponto aproximado (cidade)" },
+      "sources": [
+        {
+          "title": "The GERD Dispute: Lessons for Water Governance and the Future of the Nile Basin",
+          "organization": "Foreign Policy Research Institute (FPRI)",
+          "url": "https://www.fpri.org/article/2025/10/the-gerd-dispute-lessons-for-water-governance-and-the-future-of-the-nile-basin/",
+          "published": "2025-10",
+          "accessed": "2026-12-01",
+          "supports": "Os Nilos Azul e Branco se encontram em Cartum"
+        },
+        {
+          "title": "Researcher: Competing claims to government deepen Sudan's crisis",
+          "organization": "The Nordic Africa Institute (NAI)",
+          "url": "https://nai.uu.se/stories-and-events/news/2025-09-03-researcher-competing-claims-to-government-deepen-sudans-crisis.html",
+          "published": "2025-09-03",
+          "accessed": "2026-12-01",
+          "supports": "O exército retomou Cartum em março de 2025"
+        }
+      ]
+    },
+    {
+      "id": "city:goma",
+      "type": "city",
+      "name": "Goma",
+      "aliases": [],
+      "region_ids": ["region:africa"],
+      "description": "Capital da província do Kivu do Norte (RD Congo), às margens do Lago Kivu e junto à fronteira com Ruanda; tomada pelo M23 em 2012 e de novo em 2025.",
+      "geometry_ref": { "layer": "point", "coordinates": [29.23, -1.68], "precision": "ponto aproximado (cidade)" },
+      "sources": [
+        {
+          "title": "Rwanda-DRC tension: Have rebels taken control of Congolese city? What next?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/1/27/rwanda-drc-tension-have-rebels-taken-control-of-congolese-city-what-next",
+          "published": "2025-01-27",
+          "accessed": "2026-12-01",
+          "supports": "Goma como capital do Kivu do Norte, perto da fronteira ruandesa; tomada pelo M23 em 2012 e em janeiro de 2025"
+        }
+      ]
+    },
+    {
+      "id": "city:bukavu",
+      "type": "city",
+      "name": "Bukavu",
+      "aliases": [],
+      "region_ids": ["region:africa"],
+      "description": "Capital da província do Kivu do Sul (RD Congo), no extremo sul do Lago Kivu; tomada pelo M23 em fevereiro de 2025.",
+      "geometry_ref": { "layer": "point", "coordinates": [28.86, -2.51], "precision": "ponto aproximado (cidade)" },
+      "sources": [
+        {
+          "title": "DR Congo-Rwanda peace deal ‘a significant step towards de-escalation’: Guterres",
+          "organization": "UN News",
+          "url": "https://news.un.org/en/story/2025/06/1165071",
+          "published": "2025-06-27",
+          "accessed": "2026-12-01",
+          "supports": "Ofensiva do M23 em 2025 nos Kivus, com captura de Goma e Bukavu"
+        }
+      ]
+    },
+    {
+      "id": "organization:minurso",
+      "type": "organization",
+      "name": "Missão das Nações Unidas para o Referendo no Saara Ocidental (MINURSO)",
+      "aliases": ["MINURSO", "United Nations Mission for the Referendum in Western Sahara"],
+      "region_ids": ["region:africa"],
+      "valid_from": "1991",
+      "valid_to": "2026",
+      "description": "Missão de paz criada em 1991 para monitorar o cessar-fogo entre Marrocos e a Frente Polisário e preparar um referendo que nunca ocorreu; seu mandato expirou em 31 de outubro de 2026.",
+      "sources": [
+        {
+          "title": "Rival US and Russian resolutions on Western Sahara fail at UN",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2026/10/31/rival-us-and-russian-resolutions-on-western-sahara-fail-at-un",
+          "published": "2026-10-31",
+          "accessed": "2026-12-01",
+          "supports": "Criação em 1991; referendo nunca realizado; mandato não renovado em outubro de 2026"
+        },
+        {
+          "title": "UN begins shutting down Western Sahara peacekeeping mission after 35 years",
+          "organization": "The National",
+          "url": "https://www.thenationalnews.com/news/us/2026/11/02/un-begins-shutting-down-western-sahara-peacekeeping-mission-after-35-years/",
+          "published": "2026-11-02",
+          "accessed": "2026-12-01",
+          "supports": "Início da liquidação da missão em 1º de novembro de 2026"
+        }
+      ]
+    },
+    {
+      "id": "organization:minusma",
+      "type": "organization",
+      "name": "Missão Multidimensional Integrada das Nações Unidas para a Estabilização no Mali (MINUSMA)",
+      "aliases": ["MINUSMA", "United Nations Multidimensional Integrated Stabilization Mission in Mali"],
+      "region_ids": ["region:africa"],
+      "valid_from": "2013",
+      "valid_to": "2023",
+      "description": "Missão de paz da ONU no Mali (2013–2023), encerrada a pedido da junta militar; foi a missão com mais mortes por atos hostis na história da ONU.",
+      "sources": [
+        {
+          "title": "S/RES/2690 (2023)",
+          "organization": "Security Council Report",
+          "url": "https://www.securitycouncilreport.org/un-documents/document/s-res-2690.php",
+          "published": "2023-06-30",
+          "accessed": "2026-12-01",
+          "supports": "Encerramento do mandato da MINUSMA e retirada até 31 de dezembro"
+        },
+        {
+          "title": "United Nations Multidimensional Integrated Stabilization Mission in Mali",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/United_Nations_Multidimensional_Integrated_Stabilization_Mission_in_Mali",
+          "accessed": "2026-12-01",
+          "supports": "Criação em 2013 (Resolução 2100); pedido de retirada do Mali em 16/06/2023; missão mais letal por atos hostis"
+        }
+      ]
+    },
+    {
+      "id": "organization:monusco",
+      "type": "organization",
+      "name": "Missão de Estabilização das Nações Unidas na RD Congo (MONUSCO)",
+      "aliases": ["MONUSCO", "United Nations Organization Stabilization Mission in the Democratic Republic of the Congo"],
+      "region_ids": ["region:africa"],
+      "description": "Missão de paz da ONU na República Democrática do Congo, envolvida na resposta à ofensiva do M23 no leste do país.",
+      "sources": [
+        {
+          "title": "DR Congo-Rwanda peace deal ‘a significant step towards de-escalation’: Guterres",
+          "organization": "UN News",
+          "url": "https://news.un.org/en/story/2025/06/1165071",
+          "published": "2025-06-27",
+          "accessed": "2026-12-01",
+          "supports": "A ONU, inclusive a missão MONUSCO, comprometeu-se a apoiar a implementação do acordo RD Congo–Ruanda"
+        }
+      ]
+    },
+    {
+      "id": "organization:unisfa",
+      "type": "organization",
+      "name": "Força Interina de Segurança das Nações Unidas para Abyei (UNISFA)",
+      "aliases": ["UNISFA", "United Nations Interim Security Force for Abyei"],
+      "region_ids": ["region:africa"],
+      "valid_from": "2011",
+      "description": "Força de paz da ONU, com cerca de 4 mil militares e policiais, que protege civis na área disputada de Abyei, entre Sudão e Sudão do Sul.",
+      "sources": [
+        {
+          "title": "UN extends peacekeeping mission in disputed Abyei region for another year",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/11/15/un-extends-peacekeeping-mission-in-disputed-abyei-region-for-another-year",
+          "published": "2025-11-15",
+          "accessed": "2026-12-01",
+          "supports": "Renovação do mandato em novembro de 2025; cerca de 4 mil policiais e soldados"
+        },
+        {
+          "title": "ONU prorroga missão em Abyei até novembro de 2027",
+          "organization": "Notícias ao Minuto / Lusa",
+          "url": "https://www.noticiasaominuto.com/mundo/3084033/onu-prorroga-missao-em-abyei-ate-novembro-de-2027",
+          "published": "2026-11-14",
+          "accessed": "2026-12-01",
+          "supports": "Prorrogação do mandato até novembro de 2027"
+        }
+      ]
+    },
+    {
+      "id": "organization:mnjtf",
+      "type": "organization",
+      "name": "Força-Tarefa Conjunta Multinacional (FTCM)",
+      "aliases": ["MNJTF", "Multinational Joint Task Force", "Força Multinacional Mista", "Force multinationale mixte"],
+      "region_ids": ["region:africa"],
+      "valid_from": "2015",
+      "description": "Força regional ativa desde 2015 contra o Boko Haram e outros grupos jihadistas na bacia do Lago Chade; o Níger anunciou sua saída em março de 2025.",
+      "sources": [
+        {
+          "title": "Niger withdraws from Lake Chad military force fighting terrorist groups",
+          "organization": "Arab News Pakistan / AFP",
+          "url": "https://www.arabnews.pk/node/2595390/world",
+          "published": "2025-03-30",
+          "accessed": "2026-12-01",
+          "supports": "Força ativa desde 2015 contra o Boko Haram; saída do Níger em março de 2025"
+        }
+      ]
+    },
+    {
+      "id": "organization:samim",
+      "type": "organization",
+      "name": "Missão da SADC em Moçambique (SAMIM)",
+      "aliases": ["SAMIM", "SADC Mission in Mozambique"],
+      "region_ids": ["region:africa"],
+      "valid_from": "2021",
+      "valid_to": "2024",
+      "description": "Força da Comunidade de Desenvolvimento da África Austral enviada em 2021 contra a insurgência em Cabo Delgado, cujo mandato terminou em meados de 2024.",
+      "sources": [
+        {
+          "title": "Rwanda deploys 1,000 soldiers to Mozambique’s Cabo Delgado",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2021/7/10/rwanda-deploys-1000-soldiers-to-mozambique-cabo-delgado",
+          "published": "2021-07-10",
+          "accessed": "2026-12-01",
+          "supports": "A SADC aprovou uma força conjunta para Moçambique em junho de 2021"
+        },
+        {
+          "title": "Are Rwandan troops becoming Cabo Delgado's main security provider?",
+          "organization": "Institute for Security Studies (ISS)",
+          "url": "https://issafrica.org/iss-today/are-rwandan-troops-becoming-cabo-delgado-s-main-security-provider",
+          "published": "2024-09-26",
+          "accessed": "2026-12-01",
+          "supports": "O mandato da SAMIM em Cabo Delgado terminou em meados de 2024"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-pretoria",
+      "type": "treaty",
+      "name": "Acordo de Pretória (2022)",
+      "aliases": ["Pretoria Agreement", "Acordo de Cessação de Hostilidades", "Acordo de paz Etiópia–TPLF"],
+      "region_ids": ["region:africa"],
+      "valid_from": "2022",
+      "description": "Acordo de cessação permanente das hostilidades entre o governo da Etiópia e a TPLF, assinado em Pretória em 2 de novembro de 2022 com mediação da União Africana.",
+      "sources": [
+        {
+          "title": "Ethiopia’s Tigray Conflict Peace Deal Showcased the African Union’s Peace Diplomacy, but Several Sticking Points Remain",
+          "organization": "Wilson Center",
+          "url": "https://www.wilsoncenter.org/blog-post/ethiopias-tigray-conflict-peace-deal-african-union",
+          "accessed": "2026-12-01",
+          "supports": "Data, local, partes e mediadores da UA"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordo-de-washington-rdc-ruanda",
+      "type": "treaty",
+      "name": "Acordo de Paz de Washington entre RD Congo e Ruanda (2025)",
+      "aliases": ["Washington Peace Agreement", "Acordos de Washington para a Paz e a Prosperidade", "Washington Accords for Peace and Prosperity"],
+      "region_ids": ["region:africa"],
+      "valid_from": "2025",
+      "description": "Acordo de paz assinado pelos chanceleres da RD Congo e de Ruanda em Washington em 27 de junho de 2025 e reafirmado pelos presidentes Tshisekedi e Kagame em 4 de dezembro de 2025.",
+      "sources": [
+        {
+          "title": "DR Congo, Rwanda sign peace deal in ‘turning point’ after years of conflict",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/6/27/dr-congo-and-rwanda-sign-peace-deal-in-turning-point-after-years-of-war",
+          "published": "2025-06-27",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura pelos chanceleres em 27/06/2025, mediação de EUA e Catar"
+        },
+        {
+          "title": "Washington Accords for Peace and Prosperity",
+          "organization": "United States Institute of Peace (USIP)",
+          "url": "https://www.usip.org/drc-rwanda/",
+          "accessed": "2026-12-01",
+          "supports": "Assinatura pelos presidentes Tshisekedi e Kagame em 04/12/2025, reafirmando o acordo de 27/06/2025"
+        }
+      ]
+    },
+    {
+      "id": "treaty:acordos-de-madri",
+      "type": "treaty",
+      "name": "Acordos de Madri (1975)",
+      "aliases": ["Madrid Accords", "Acordo Tripartite de Madri", "Declaração de Princípios sobre o Saara Ocidental"],
+      "region_ids": ["region:africa", "region:europa"],
+      "valid_from": "1975",
+      "description": "Acordo de 14 de novembro de 1975 pelo qual a Espanha transferiu a administração do Saara Ocidental a Marrocos e à Mauritânia.",
+      "sources": [
+        {
+          "title": "Madrid Accords",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Madrid_Accords",
+          "accessed": "2026-12-01",
+          "supports": "Data, partes, transferência da administração e partilha do território"
+        }
+      ]
+    },
+    {
+      "id": "disputed_territory:abyei",
+      "type": "disputed_territory",
+      "name": "Área de Abyei",
+      "aliases": ["Abyei", "Abyei Area"],
+      "region_ids": ["region:africa"],
+      "description": "Área rica em petróleo na fronteira entre Sudão e Sudão do Sul, reivindicada pelos dois países; o referendo previsto para 2011 nunca ocorreu.",
+      "geometry_ref": { "layer": "point", "coordinates": [28.41, 9.77], "precision": "ponto representativo (mesmo da política cartográfica)" },
+      "sources": [
+        {
+          "title": "The roots of Abyei's dangerous impasse",
+          "organization": "Africa Renewal (ONU) / IRIN",
+          "url": "https://africarenewal.un.org/en/magazine/roots-abyeis-dangerous-impasse",
+          "published": "2013-10-10",
+          "accessed": "2026-12-01",
+          "supports": "Referendo previsto para 2011 pelo Acordo Abrangente de Paz, não realizado por disputa sobre quem vota"
+        }
+      ]
+    },
+    {
+      "id": "disputed_territory:triangulo-de-halaib",
+      "type": "disputed_territory",
+      "name": "Triângulo de Hala'ib",
+      "aliases": ["Halaib", "Hala'ib Triangle", "Triângulo de Halaib"],
+      "region_ids": ["region:africa"],
+      "description": "Área no litoral do Mar Vermelho reivindicada por Egito e Sudão e administrada de fato pelo Egito.",
+      "geometry_ref": { "layer": "point", "coordinates": [35.52, 22.47], "precision": "ponto representativo" },
+      "sources": [
+        {
+          "title": "Hala'ib Triangle",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hala%27ib_Triangle",
+          "accessed": "2026-12-01",
+          "supports": "Localização, reivindicações de Egito e Sudão, administração egípcia de fato"
+        }
+      ]
+    },
+    {
+      "id": "disputed_territory:triangulo-de-ilemi",
+      "type": "disputed_territory",
+      "name": "Triângulo de Ilemi",
+      "aliases": ["Ilemi", "Ilemi Triangle"],
+      "region_ids": ["region:africa"],
+      "description": "Área a noroeste do Lago Turkana reivindicada por Quênia e Sudão do Sul e administrada de fato pelo Quênia.",
+      "geometry_ref": { "layer": "point", "coordinates": [35.33, 4.99], "precision": "ponto representativo" },
+      "sources": [
+        {
+          "title": "Ilemi Triangle",
+          "organization": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ilemi_Triangle",
+          "accessed": "2026-12-01",
+          "supports": "Localização, reivindicações de Quênia e Sudão do Sul, administração queniana"
+        }
+      ]
+    },
+    {
+      "id": "conflict:guerra-no-sudao-2023",
+      "type": "conflict",
+      "name": "Guerra no Sudão (2023–)",
+      "aliases": ["Guerra civil sudanesa", "Conflito SAF–RSF", "Sudan war"],
+      "region_ids": ["region:africa"],
+      "valid_from": "2023",
+      "description": "Guerra entre as Forças Armadas Sudanesas (SAF) e as Forças de Apoio Rápido (RSF), iniciada em abril de 2023.",
+      "geometry_ref": { "layer": "point", "coordinates": [32.53, 15.59], "precision": "ponto representativo (Cartum)" },
+      "sources": [
+        {
+          "title": "Battle for Sudan’s el-Fasher intensifies as RSF claims seizing army HQ",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/10/26/battle-for-sudans-el-fasher-intensifies-as-rsf-claims-seizing-army-hq",
+          "published": "2025-10-26",
+          "accessed": "2026-12-01",
+          "supports": "O conflito entre SAF e RSF começou em abril de 2023"
+        }
+      ]
+    },
+    {
+      "id": "conflict:guerra-do-tigre",
+      "type": "conflict",
+      "name": "Guerra do Tigré (2020–2022)",
+      "aliases": ["Tigray War", "Guerra no Tigré"],
+      "region_ids": ["region:africa"],
+      "valid_from": "2020",
+      "valid_to": "2022",
+      "description": "Guerra entre o governo federal etíope, apoiado pela Eritreia, e a Frente de Libertação do Povo Tigré (TPLF), encerrada pelo Acordo de Pretória.",
+      "geometry_ref": { "layer": "point", "coordinates": [39.2, 13.8], "precision": "ponto representativo (região do Tigré)" },
+      "sources": [
+        {
+          "title": "Ethiopia: Government, Tigrayan forces agree to end two-year war",
+          "organization": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2022/11/2/ethiopias-warring-sides-agree-cessation-of-hostilities-au",
+          "published": "2022-11-02",
+          "accessed": "2026-12-01",
+          "supports": "Guerra iniciada em novembro de 2020; forças eritreias lutaram ao lado do exército federal"
+        }
+      ]
+    },
+    {
+      "id": "conflict:conflito-do-saara-ocidental",
+      "type": "conflict",
+      "name": "Conflito do Saara Ocidental",
+      "aliases": ["Western Sahara conflict", "Questão do Saara Ocidental"],
+      "region_ids": ["region:africa"],
+      "valid_from": "1975",
+      "description": "Disputa entre Marrocos e a Frente Polisário, apoiada pela Argélia, sobre o status do Saara Ocidental desde a saída espanhola em 1975.",
+      "geometry_ref": { "layer": "point", "coordinates": [-12.9, 24.2], "precision": "ponto representativo" },
+      "sources": [
+        {
+          "title": "Why is Morocco celebrating the defeat of a UN resolution on Western Sahara?",
+          "organization": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/11/1/why-is-morocco-celebrating-the-defeat-of-a-un-resolution-on-western-sahara",
+          "published": "2026-11-01",
+          "accessed": "2026-12-01",
+          "supports": "Saída espanhola em 1975, RASD em 1976, cessar-fogo de 1991, retomada da luta armada em 2020"
+        }
+      ]
+    },
+    {
+      "id": "conflict:insurgencia-em-cabo-delgado",
+      "type": "conflict",
+      "name": "Insurgência em Cabo Delgado (2017–)",
+      "aliases": ["Cabo Delgado insurgency", "Insurgência no norte de Moçambique"],
+      "region_ids": ["region:africa"],
+      "valid_from": "2017",
+      "description": "Insurgência de um grupo armado ligado ao Estado Islâmico na província moçambicana de Cabo Delgado, iniciada em outubro de 2017.",
+      "geometry_ref": { "layer": "point", "coordinates": [40.35, -11.35], "precision": "ponto representativo (Mocímboa da Praia)" },
+      "sources": [
+        {
+          "title": "Rwanda deploys 1,000 soldiers to Mozambique’s Cabo Delgado",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2021/7/10/rwanda-deploys-1000-soldiers-to-mozambique-cabo-delgado",
+          "published": "2021-07-10",
+          "accessed": "2026-12-01",
+          "supports": "Ataques desde outubro de 2017; vínculo com o Estado Islâmico"
+        }
+      ]
+    },
+    {
+      "id": "conflict:crise-do-m23",
+      "type": "conflict",
+      "name": "Conflito do M23 no leste da RD Congo",
+      "aliases": ["Rebelião do M23", "Movimento 23 de Março", "M23"],
+      "region_ids": ["region:africa"],
+      "valid_from": "2012",
+      "description": "Conflito entre o governo da RD Congo e o grupo armado M23, que a ONU e Kinshasa dizem ser apoiado por Ruanda (o que Kigali nega), nas províncias do Kivu.",
+      "geometry_ref": { "layer": "point", "coordinates": [29.23, -1.68], "precision": "ponto representativo (Goma)" },
+      "sources": [
+        {
+          "title": "Rwanda-DRC tension: Have rebels taken control of Congolese city? What next?",
+          "organization": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2025/1/27/rwanda-drc-tension-have-rebels-taken-control-of-congolese-city-what-next",
+          "published": "2025-01-27",
+          "accessed": "2026-12-01",
+          "supports": "Origem do M23 em 2012, acusações de apoio ruandês e negativa de Kigali"
+        }
+      ]
+    },
+    {
+      "id": "resource:cobalto",
+      "type": "resource",
+      "name": "Cobalto",
+      "aliases": ["Cobalt", "Co"],
+      "region_ids": ["region:mundo", "region:africa"],
+      "description": "Metal crítico; cerca de três quartos da produção mundial de mina vêm da RD Congo.",
+      "sources": [
+        {
+          "title": "Congo (Kinshasa) — National Minerals Information Center",
+          "organization": "U.S. Geological Survey (USGS)",
+          "url": "https://www.usgs.gov/centers/national-minerals-information-center/congo-kinshasa",
+          "accessed": "2026-12-01",
+          "supports": "RD Congo com cerca de 75% da produção mundial de cobalto em 2024"
+        }
+      ]
+    }
+  ]
+}
