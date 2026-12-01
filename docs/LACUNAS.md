@@ -1,6 +1,6 @@
 # Lacunas, pendências e próximos passos
 
-Situação em 2026-11-30. Fases do PRD §10.
+Situação em 2026-12-01. Fases do PRD §10.
 
 ## Fase 1 — núcleo (entregue)
 
@@ -25,15 +25,24 @@ Pendências menores:
 - Sites bloqueados para verificação automática (Britannica, UNESCO, Crisis Group, Itamaraty): várias perguntas
   usam fontes institucionais alternativas.
 
-## Fase 3 — marítimo e integração (não iniciada)
+## Fase 3 — marítimo e integração (iniciada em 2026-12-01)
 
-- **Travessia marítima**: precisa de grafo marítimo curado (IHO S-23 / Marine Regions), com estreitos e canais
-  como nós ou arestas rotuladas, e testes de atalhos hierárquicos (A11).
-- **Expedição integrada**: travessia + 4–8 perguntas do mesmo corredor; depende de mais perguntas por região.
+Entregue:
+- **Travessia marítima** com grafo curado (`data/policy/sea-graph.json`), restrições (proibir/exigir estreito,
+  canal ou mar), validação sem atalhos hierárquicos (A11), dicas, mapa de correção e testes com seeds fixas.
+- **Expedição integrada**: travessia terrestre ou marítima + 4–8 perguntas do corredor, com composição de pesos
+  exibida antes do início.
+
+Pendente:
+- Expedição sem retomada: sair no meio perde a expedição (a travessia e as respostas ficam registradas).
+- Revisão de travessias marítimas erradas (a tela Revisão refaz só as terrestres).
 - Mais rotas lineares: costas (Golfo da Guiné detalhado, Pacífico sul-americano, Mar Negro), **rios**
-  (Danúbio, Mekong, Níger — exigem regra explícita para rios fronteiriços) e corredores físicos.
-- Rota que cruze o antimeridiano: a divisão de linhas já existe (`splitAntimeridian`), mas não há rota real
+  (Danúbio, Mekong, Níger — exigem regra explícita para rios fronteiriços), corredores físicos e o **corredor
+  marítimo linear** (sequência fixa de mares com faixa sobre eixo navegável).
+- Rota que cruze o antimeridiano: a divisão de linhas já existe (`splitAntimeridian`), mas não há rota linear
   publicada que a exercite (A34 coberto só por código, não por conteúdo).
+- Pontos de divisa do grafo marítimo são aproximados (servem só ao filtro de plausibilidade); refinar com
+  Marine Regions se o filtro rejeitar desafios bons.
 
 ## Técnicas
 

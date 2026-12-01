@@ -1,9 +1,23 @@
 {
-  "_doc": "Correções de nome (pt-BR) e aliases para entidades físicas do Natural Earth. Não muda IDs.",
+  "_doc": "Correções de nome (pt-BR), aliases e tipo para entidades físicas do Natural Earth. Não muda IDs.",
   "entities": {
     "mountain_range:great-dividing-range": { "name": "Grande Cordilheira Divisória", "aliases": ["Cordilheira australiana", "Great Dividing Range", "Grande Divisória"] },
     "ocean:atlantic-ocean": { "name": "Oceano Atlântico Norte", "aliases": ["Oceano Atlântico", "Atlântico Norte", "North Atlantic Ocean"] },
     "ocean:atlantic-ocean-1159115149": { "name": "Oceano Atlântico Sul", "aliases": ["Oceano Atlântico", "Atlântico Sul", "South Atlantic Ocean"] },
+    "ocean:pacific-ocean": { "name": "Oceano Pacífico Norte", "aliases": ["Oceano Pacífico", "Pacífico Norte", "North Pacific Ocean"] },
+    "ocean:pacific-ocean-1159115099": { "name": "Oceano Pacífico Sul", "aliases": ["Oceano Pacífico", "Pacífico Sul", "South Pacific Ocean"] },
+    "ocean:southern-ocean": { "aliases": ["Oceano Austral", "Southern Ocean"] },
+    "sea:caribbean-sea": { "name": "Mar do Caribe", "aliases": ["Mar das Caraíbas", "Mar das Antilhas", "Caribe"] },
+    "sea:arabian-sea": { "name": "Mar da Arábia", "aliases": ["Mar Arábico", "Mar Arábigo", "Mar de Omã (sentido amplo)"] },
+    "sea:greenland-sea": { "name": "Mar da Groenlândia", "aliases": ["Mar da Gronelândia"] },
+    "sea:kattegat": { "aliases": ["Categate"] },
+    "fjord:skagerrak": { "aliases": ["Escagerraque", "Skagerak"] },
+    "sound:resund": { "aliases": ["Sund", "Estreito de Öresund", "Estreito do Sund"] },
+    "bay:bay-of-bengal": { "aliases": ["Baía de Bengala"] },
+    "river:suez-canal": { "type": "canal", "aliases": ["Suez"] },
+    "river:panama-canal": { "type": "canal", "aliases": ["Panamá (canal)"] },
+    "channel:kennedy-channel": { "name": "Canal Kennedy" },
+    "gulf:gulf-of-honduras": { "name": "Golfo de Honduras", "aliases": ["Golfo das Honduras"] },
     "gulf:rio-de-la-plata": { "aliases": ["Estuário do Prata", "Río de la Plata", "River Plate"] }
   }
 }

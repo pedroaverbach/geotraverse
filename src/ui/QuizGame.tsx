@@ -16,7 +16,16 @@ import { addToLayers, boxesOf, emptyLayers, geometryBox, hasAnswerMap, looseUnio
 import { MODE_LABEL, useApp } from './context';
 import { MapPanel } from './MapPanel';
 
-export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
+export interface QueueResult {
+  q: Question;
+  grade: Grade;
+  hints: number;
+}
+
+/**
+ * `queue`: lista fixa de perguntas (expedição). Sem ela, a pergunta seguinte vem da seleção adaptativa.
+ */
+export function QuizGame({ mode, queue, onQueueDone, heading }: { mode: QuestionMode | 'review'; queue?: Question[]; onQueueDone?: (r: QueueResult[]) => void; heading?: string }) {
   const { data, settings, update, go, theme } = useApp();
   const [q, setQ] = useState<Question | null>(null);
   const [kind, setKind] = useState<string>('new');
@@ -36,9 +45,28 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
   const mapRef = useRef<GameMap | null>(null);
   const [mapReady, setMapReady] = useState(false);
   const rng = useMemo(() => mulberry32(newSeed()), []);
-  const title = mode === 'review' ? 'Revisão de erros' : MODE_LABEL[mode];
+  const [results, setResults] = useState<QueueResult[]>([]);
+  const title = heading ?? (mode === 'review' ? 'Revisão de erros' : MODE_LABEL[mode]);
+  const roundSize = queue ? queue.length : settings.questionsPerRound;
+
+  const show = (question: Question, k: string) => {
+    setEmpty(false);
+    setQ(question);
+    setKind(k);
+    setIds([]);
+    setTried([]);
+    setNum('');
+    setHints(0);
+    setGrade(null);
+    setStartedAt(Date.now());
+  };
 
   const next = async (exclude = seen) => {
+    if (queue) {
+      const nq = queue.find((x) => !exclude.has(x.id));
+      if (nq) show(nq, 'expedition');
+      return;
+    }
     const region = settings.region;
     const level = await levelFor(mode === 'review' ? 'physical_geography' : mode, region, settings);
     const p = pickQuestion({
@@ -59,15 +87,7 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
       return;
     }
     if (p.kind === 'cycle') setCycleNotice(true);
-    setEmpty(false);
-    setQ(p.question);
-    setKind(p.kind);
-    setIds([]);
-    setTried([]);
-    setNum('');
-    setHints(0);
-    setGrade(null);
-    setStartedAt(Date.now());
+    show(p.question, p.kind);
   };
 
   useEffect(() => {
@@ -176,6 +196,7 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
     const g = gradeQuestion(q, skipped ? { skipped: true } : q.answer_type === 'year' ? { number: Number(num) } : { ids }, hints, discarded);
     setGrade(g);
     setRound((r) => [...r, g.score]);
+    setResults((r) => [...r, { q, grade: g, hints }]);
     setSeen((s) => new Set(s).add(q.id));
     await recordQuestion(q, g, { hints, assistVisual: settings.assistance, review: mode === 'review' || kind === 'review', durationMs: Date.now() - startedAt, answer: q.answer_type === 'year' ? Number(num) : ids });
   };
@@ -200,7 +221,7 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
     setIds(n);
   };
 
-  const roundDone = round.length >= settings.questionsPerRound && !!grade;
+  const roundDone = round.length >= roundSize && !!grade;
 
   if (empty && !q) {
     return (
@@ -230,7 +251,7 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
   return (
     <div className={hasMap ? 'app app-game' : 'app'}>
       <TopBar
-        title={<>{title} · {round.length + (grade ? 0 : 1)}/{settings.questionsPerRound}</>}
+        title={<>{title} · {round.length + (grade ? 0 : 1)}/{roundSize}</>}
         right={<span className="chip">{kind === 'review' ? 'revisão' : kind === 'cycle' ? 'novo ciclo' : `nível ${q.difficulty}`}</span>}
       />
       <div className={hasMap ? 'game quiz' : 'quiz textual'}>
@@ -327,7 +348,9 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
                 {q.reference_date && q.volatility !== 'stable' && <p className="small muted">Situação de referência: {q.reference_date}.</p>}
                 <Sources sources={q.sources} />
                 <div className="row">
-                  {!roundDone ? (
+                  {queue && roundDone ? (
+                    <button type="button" className="btn btn-primary" onClick={() => onQueueDone?.(results)}>Ver resultado da expedição</button>
+                  ) : !roundDone ? (
                     <button type="button" className="btn btn-primary" onClick={() => void next()}>Próxima pergunta</button>
                   ) : (
                     <>
@@ -335,7 +358,7 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
                       <button type="button" className="btn btn-primary" onClick={() => { setRound([]); void next(); }}>Nova rodada</button>
                     </>
                   )}
-                  <button type="button" className="btn" onClick={() => go({ name: 'review' })}>Revisão</button>
+                  {!queue && <button type="button" className="btn" onClick={() => go({ name: 'review' })}>Revisão</button>}
                   <button type="button" className="btn btn-ghost" onClick={() => go({ name: 'home' })}>Menu</button>
                 </div>
               </div>

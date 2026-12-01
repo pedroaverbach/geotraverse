@@ -15,6 +15,7 @@ import { useApp } from './context';
 import { Itinerary } from './Itinerary';
 import { MapPanel } from './MapPanel';
 import { WORLD } from '../engine/regions';
+import type { CrossingDone } from './SeaGame';
 
 const LAND_TYPES = ['country', 'territory', 'territorial_component', 'dependency'];
 const ASSIST_ORDER: Record<Assistance, number> = { hard: 0, semi: 1, assisted: 2 };
@@ -32,7 +33,7 @@ interface Saved {
 
 type Phase = 'loading' | 'play' | 'result' | 'error';
 
-export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandChallenge }) {
+export function LandGame({ resume, replay, expedition }: { resume?: boolean; replay?: LandChallenge; expedition?: { challenge: LandChallenge; onDone: (r: CrossingDone) => void } }) {
   const { data, settings, update, go, theme } = useApp();
   const g = data.graph;
   const [phase, setPhase] = useState<Phase>('loading');
@@ -90,6 +91,12 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
 
   useEffect(() => {
     (async () => {
+      if (expedition) {
+        setCh(expedition.challenge);
+        setStartedAt(Date.now());
+        setPhase('play');
+        return;
+      }
       if (replay) {
         setCh({ ...replay, createdAt: new Date().toISOString() });
         setPhase('play');
@@ -116,8 +123,8 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
 
   // salvar partida em andamento (retomada)
   useEffect(() => {
-    if (phase === 'play' && ch) void kvSet('game:land', { challenge: ch, steps, hints, assistMax, feedbackAssist, startedAt, tried } satisfies Saved);
-  }, [phase, ch, steps, hints, assistMax, feedbackAssist, startedAt, tried]);
+    if (phase === 'play' && ch && !expedition) void kvSet('game:land', { challenge: ch, steps, hints, assistMax, feedbackAssist, startedAt, tried } satisfies Saved);
+  }, [phase, ch, steps, hints, assistMax, feedbackAssist, startedAt, tried, expedition]);
 
   // registrar a assistência visual máxima empregada
   useEffect(() => {
@@ -248,7 +255,7 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
     setResult({ v, score, abandoned, discarded: discarded.length });
     setPhase('result');
     setView(abandoned || !v.valid ? 'optimal' : 'player');
-    await kvDel('game:land');
+    if (!expedition) await kvDel('game:land');
     await recordCrossing({
       mode: 'land',
       itemId: ch.signature,
@@ -262,7 +269,7 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
       region: ch.region,
       review: !!replay,
       durationMs: Date.now() - startedAt,
-      details: { challenge: ch, route: fullSeq.map((s) => s.cluster ?? s.jur), cost: v.cost, issues: v.issues, tried, discarded },
+      details: { challenge: ch, route: fullSeq.map((s) => s.cluster ?? s.jur), cost: v.cost, issues: v.issues, tried, discarded, expedition: !!expedition },
       optimalish: v.valid && v.cost <= ch.d1 + 1,
     });
   };
@@ -310,7 +317,7 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
   return (
     <div className="app app-game">
       <TopBar
-        title={<>Travessia terrestre · nível {ch.level}{replay ? ' · revisão' : ''}</>}
+        title={<>{expedition ? 'Expedição · travessia terrestre' : 'Travessia terrestre'} · nível {ch.level}{replay ? ' · revisão' : ''}</>}
         right={<span className="chip">{data.regions.label(ch.region)}</span>}
       />
       <div className="game">
@@ -420,9 +427,21 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
                   <p className="muted">Qualquer outro percurso com {ch.d1} fronteiras que respeite as regras teria a mesma pontuação.</p>
                 </div>
                 <div className="row">
-                  <button type="button" className="btn btn-primary" onClick={() => void start()}>Novo desafio</button>
-                  <button type="button" className="btn" onClick={() => go({ name: 'review' })}>Revisão</button>
-                  <button type="button" className="btn btn-ghost" onClick={() => go({ name: 'home' })}>Menu</button>
+                  {expedition ? (
+                    <button
+                      type="button"
+                      className="btn btn-primary"
+                      onClick={() => expedition.onDone({ score: result.score, outcome: result.abandoned ? 'abandoned' : !result.v.valid ? 'wrong' : result.v.cost === ch.d1 ? 'correct' : 'partial', route: fullSeq.map((s) => s.jur) })}
+                    >
+                      Seguir para as perguntas
+                    </button>
+                  ) : (
+                    <>
+                      <button type="button" className="btn btn-primary" onClick={() => void start()}>Novo desafio</button>
+                      <button type="button" className="btn" onClick={() => go({ name: 'review' })}>Revisão</button>
+                      <button type="button" className="btn btn-ghost" onClick={() => go({ name: 'home' })}>Menu</button>
+                    </>
+                  )}
                 </div>
               </div>
             )}

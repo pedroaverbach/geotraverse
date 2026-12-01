@@ -258,6 +258,7 @@ export function buildCatalog(graph) {
   for (const e of entities) {
     const o = ov[e.id];
     if (!o) continue;
+    if (o.type) e.type = o.type; // ex.: canais que o Natural Earth classifica como rio (o ID não muda)
     if (o.name) { e.aliases = uniqAliases(o.name, [e.name, ...e.aliases, ...(o.aliases || [])]); e.name = o.name; }
     else e.aliases = uniqAliases(e.name, [...e.aliases, ...(o.aliases || [])]);
   }

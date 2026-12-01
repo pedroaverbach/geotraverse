@@ -17,7 +17,7 @@ const sizes = (process.argv[4] ? process.argv[4].split(',') : DEFAULT).map((s) =
   const [w, h] = dims.split('x').map(Number);
   return { name, w, h };
 });
-const screensArg = process.env.SCREENS ? process.env.SCREENS.split(',') : ['home', 'land', 'linear', 'quiz', 'progress', 'settings', 'about', 'review'];
+const screensArg = process.env.SCREENS ? process.env.SCREENS.split(',') : ['home', 'land', 'sea', 'expedition', 'linear', 'quiz', 'progress', 'settings', 'about', 'review'];
 fs.mkdirSync(out, { recursive: true });
 
 const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'geo-resp-'));
@@ -71,6 +71,8 @@ async function clickText(page, sel, text) {
 const SCREENS = {
   home: async () => {},
   land: async (p) => { await clickText(p, 'button.mode', 'Travessia terrestre'); await sleep(2600); },
+  sea: async (p) => { await clickText(p, 'button.mode', 'Travessia marítima'); await sleep(2800); },
+  expedition: async (p) => { await clickText(p, 'button.mode', 'Expedição integrada'); await sleep(3500); },
   linear: async (p) => { await clickText(p, 'button.mode', 'Rota costeira'); await sleep(2600); },
   quiz: async (p) => { await clickText(p, 'button.mode', 'Geografia física'); await sleep(2600); },
   progress: async (p) => { await clickText(p, 'button', 'Progresso'); await sleep(500); },

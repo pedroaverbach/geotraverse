@@ -11,6 +11,8 @@ import { Progress } from './ui/Progress';
 import { QuizGame } from './ui/QuizGame';
 import { Review } from './ui/Review';
 import { SettingsScreen } from './ui/Settings';
+import { SeaGame } from './ui/SeaGame';
+import { ExpeditionGame } from './ui/ExpeditionGame';
 
 export default function App() {
   const [data, setData] = useState<GameData | null>(null);
@@ -44,6 +46,8 @@ export default function App() {
     <Ctx.Provider value={{ data, settings, update, go, theme }}>
       {screen.name === 'home' && <Home />}
       {screen.name === 'land' && <LandGame key={nonce} resume={screen.resume} replay={replay ?? undefined} />}
+      {screen.name === 'sea' && <SeaGame key={nonce} resume={screen.resume} />}
+      {screen.name === 'expedition' && <ExpeditionGame key={nonce} />}
       {screen.name === 'linear' && <LinearGame key={nonce} routeId={screen.routeId} resume={screen.resume} />}
       {screen.name === 'quiz' && <QuizGame key={nonce} mode={screen.mode} />}
       {screen.name === 'review' && <Review onReplay={(c) => { setReplay(c); setScreen({ name: 'land' }); setNonce((n) => n + 1); }} />}

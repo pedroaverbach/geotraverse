@@ -18,10 +18,10 @@ export function Progress() {
       setTracks([...(await getTracks()).values()]);
     })();
   }, []);
-  const modes: ModeKey[] = ['land', 'linear', 'physical_geography', 'geopolitics', 'history'];
+  const modes: ModeKey[] = ['land', 'sea', 'linear', 'physical_geography', 'geopolitics', 'history', 'expedition'];
   const regions = [WORLD, ...data.regions.macro.map((m) => m.id)];
   const now = new Date();
-  const crossings = at.filter((a) => a.mode === 'land');
+  const crossings = at.filter((a) => a.mode === 'land' || a.mode === 'sea');
   const optimal = crossings.filter((a) => a.outcome === 'correct').length;
   const qa = at.filter((a) => ['physical_geography', 'geopolitics', 'history'].includes(a.mode));
   const indep = qa.filter((a) => a.outcome === 'correct' && a.hints === 0).length;
@@ -32,7 +32,7 @@ export function Progress() {
   const cell = (m: ModeKey, r: string) => {
     const list = at.filter((a) => a.mode === m && a.region === r && a.firstExposure && a.outcome !== 'abandoned');
     if (!list.length) return null;
-    const ok = list.filter((a) => a.hints === 0 && (a.outcome === 'correct' || (m === 'land' && a.outcome === 'partial' && (a.details?.cost as number) <= ((a.details?.challenge as { d1: number })?.d1 ?? 0) + 1))).length;
+    const ok = list.filter((a) => a.hints === 0 && (a.outcome === 'correct' || ((m === 'land' || m === 'sea') && a.outcome === 'partial' && (a.details?.cost as number) <= ((a.details?.challenge as { d1: number })?.d1 ?? 0) + 1))).length;
     return { n: list.length, rate: ok / list.length };
   };
   const withData = regions.filter((r) => modes.some((m) => cell(m, r)));

@@ -214,6 +214,8 @@ select, input[type='number'], input[type='text'], input[type='search'] {
 .side { display: contents; }
 .brief { padding: 0.75rem 1rem 0.6rem; border-bottom: 1px solid var(--rule); background: var(--paper); min-width: 0; }
 .brief .route-title { font-size: clamp(1rem, 4.2vw, 1.35rem); line-height: 1.2; display: flex; flex-wrap: wrap; gap: 0.35rem 0.6rem; align-items: baseline; }
+/* título de rota fora do jogo (expedição): mesmo desenho, um pouco maior, sem partir palavras */
+.page .route-title { font-size: clamp(1.1rem, 5vw, 1.7rem); line-height: 1.2; display: flex; flex-wrap: wrap; gap: 0.35rem 0.6rem; align-items: baseline; margin: 0.2rem 0 0; overflow-wrap: normal; }
 .brief .arrow { color: var(--route); font-family: var(--font-ui); letter-spacing: 0; }
 .rules { list-style: none; padding: 0; margin: 0.35rem 0 0; display: grid; gap: 0.15rem; font-size: 0.92rem; }
 .rules li::before { content: '— '; color: var(--route); }

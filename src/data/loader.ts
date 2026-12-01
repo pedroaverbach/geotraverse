@@ -5,8 +5,10 @@ import type { Topology, GeometryCollection } from 'topojson-specification';
 import { LandGraph } from '../engine/landGraph';
 import { Regions, type RegionsData } from '../engine/regions';
 import { EntityIndex } from '../engine/search';
+import { SeaGraph, type SeaGraphData } from '../engine/seaGraph';
 import type { Entity, LandGraphData, LinearRoute, MembershipSet, Question } from '../engine/types';
 import regionsData from '../../data/policy/regions.json';
+import seaGraphData from '../../data/policy/sea-graph.json';
 
 export type FC = FeatureCollection<Geometry, Record<string, unknown>>;
 
@@ -18,6 +20,9 @@ export interface BaseGeo {
 
 export interface GameData {
   graph: LandGraph;
+  /** grafo marítimo curado e a busca restrita aos corpos d'água dele (combobox da travessia marítima) */
+  sea: SeaGraph;
+  seaIndex: EntityIndex;
   regions: Regions;
   entities: Entity[];
   entityById: Map<string, Entity>;
@@ -56,8 +61,12 @@ export async function loadGameData(): Promise<GameData> {
   const entities = catalog.entities;
   const entityById = new Map(entities.map((e) => [e.id, e]));
   addDisambiguation(entities, graph);
+  const sea = new SeaGraph(seaGraphData as unknown as SeaGraphData);
+  const seaIds = new Set(sea.allEntityIds());
   return {
     graph,
+    sea,
+    seaIndex: new EntityIndex(entities.filter((e) => seaIds.has(e.id))),
     regions,
     entities,
     entityById,

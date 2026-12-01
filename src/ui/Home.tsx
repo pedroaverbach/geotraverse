@@ -9,6 +9,7 @@ import { useApp } from './context';
 
 interface SavedLand { challenge: { origin: { jur: string }; destination: { jur: string } } }
 interface SavedLinear { routeId: string }
+interface SavedSea { challenge: { origin: string; destination: string } }
 
 export function Home() {
   const { data, settings, update, go } = useApp();
@@ -16,6 +17,7 @@ export function Home() {
   const [stats, setStats] = useState({ games: 0, crossings: 0, due: 0, wrongs: 0 });
   const [savedLand, setSavedLand] = useState<SavedLand | null>(null);
   const [savedLinear, setSavedLinear] = useState<SavedLinear | null>(null);
+  const [savedSea, setSavedSea] = useState<SavedSea | null>(null);
 
   useEffect(() => {
     (async () => {
@@ -24,12 +26,13 @@ export function Home() {
       const now = new Date();
       setStats({
         games: at.length,
-        crossings: at.filter((a) => a.mode === 'land').length,
+        crossings: at.filter((a) => a.mode === 'land' || a.mode === 'sea').length,
         due: [...cs.values()].filter((c) => isDue(c, now)).length,
         wrongs: [...cs.values()].filter((c) => c.lastOutcome === 'wrong' || c.lastOutcome === 'skipped').length,
       });
       setSavedLand((await kvGet<SavedLand>('game:land')) ?? null);
       setSavedLinear((await kvGet<SavedLinear>('game:linear')) ?? null);
+      setSavedSea((await kvGet<SavedSea>('game:sea')) ?? null);
     })();
   }, []);
 
@@ -40,7 +43,7 @@ export function Home() {
   })();
   const setLevelAll = (v: string) => {
     const lv = v === 'auto' ? null : (Number(v) as Level);
-    const modes: ModeKey[] = ['land', 'linear', 'physical_geography', 'geopolitics', 'history'];
+    const modes: ModeKey[] = ['land', 'sea', 'linear', 'physical_geography', 'geopolitics', 'history', 'expedition'];
     update({ levelOverride: Object.fromEntries(modes.map((m) => [m, lv])) });
   };
 
@@ -69,12 +72,17 @@ export function Home() {
           </div>
         </header>
 
-        {(savedLand || savedLinear) && (
+        {(savedLand || savedLinear || savedSea) && (
           <div className="card row" style={{ padding: '0.8rem 1rem', marginBottom: '0.75rem' }}>
             <span className="eyebrow">Continuar</span>
             {savedLand && (
               <button type="button" className="btn btn-small btn-wrap" onClick={() => go({ name: 'land', resume: true })}>
                 <span className="place" style={{ fontSize: '0.72rem' }}>{g.jurName(savedLand.challenge.origin.jur)} → {g.jurName(savedLand.challenge.destination.jur)}</span>
+              </button>
+            )}
+            {savedSea && (
+              <button type="button" className="btn btn-small btn-wrap" onClick={() => go({ name: 'sea', resume: true })}>
+                <span className="place" style={{ fontSize: '0.72rem' }}>{data.entityById.get(savedSea.challenge.origin)?.name} → {data.entityById.get(savedSea.challenge.destination)?.name}</span>
               </button>
             )}
             {savedLinear && (
@@ -120,17 +128,17 @@ export function Home() {
           {quizCard('physical_geography', 'mountain', 'Rios, cordilheiras, estreitos, desertos e bacias, no mapa ou por descrição.')}
           {quizCard('geopolitics', 'flag', 'Disputas, corredores, alianças e gargalos estratégicos.')}
           {quizCard('history', 'clock', 'Guerras, tratados, independências e dissoluções que desenharam as fronteiras atuais.')}
-          <button type="button" className="mode" disabled>
+          <button type="button" className="mode" onClick={() => go({ name: 'sea' })}>
             <span className="mode-glyph"><Glyph kind="sea" /></span>
             <h3>Travessia marítima</h3>
-            <span className="small muted">Mares, estreitos e canais sob restrições. Grafo marítimo curado em construção (fase 3).</span>
-            <span className="chip badge">em preparação</span>
+            <span className="small muted">Mares, estreitos e canais entre dois pontos, sem um gargalo ou passando por outro.</span>
+            <span className="chip badge">{data.sea.nodes.length} mares e passagens</span>
           </button>
-          <button type="button" className="mode" disabled>
+          <button type="button" className="mode" onClick={() => go({ name: 'expedition' })}>
             <span className="mode-glyph"><Glyph kind="compass" /></span>
             <h3>Expedição integrada</h3>
-            <span className="small muted">Uma travessia e 4–8 perguntas ligadas ao mesmo corredor. Depende do banco de perguntas (fase 3).</span>
-            <span className="chip badge">em preparação</span>
+            <span className="small muted">Uma travessia e de 4 a 8 perguntas sobre o mesmo corredor: relevo, história e o conflito de hoje.</span>
+            <span className="chip badge">travessia + perguntas</span>
           </button>
           <button type="button" className="mode" onClick={() => go({ name: 'review' })}>
             <h3>Revisão de erros</h3>

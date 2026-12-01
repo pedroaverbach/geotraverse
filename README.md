@@ -3,14 +3,18 @@
 Jogo pessoal de geografia avançada, geopolítica e história contemporânea, em português do Brasil.
 PWA (instalável no celular), sem contas, sem backend e sem LLM durante o jogo. O progresso fica no aparelho.
 
-Especificação: `PRD_GeoTraverse_v2.md` (fora do repositório). Esta versão entrega a **Fase 1 completa** e o
-**início da Fase 2** (ver `docs/LACUNAS.md`).
+Especificação: `PRD_GeoTraverse_v2.md` (fora do repositório). Esta versão entrega as **Fases 1 e 2** e o
+**núcleo da Fase 3** (travessia marítima e expedição integrada; ver `docs/LACUNAS.md`).
 
 ## O que já funciona
 
 - **Travessia terrestre** procedural com restrições efetivas e validadas (proibições, passagens obrigatórias
   ordenadas ou não, pertencimento a organizações, sub-regiões M49). O caminho mínimo é calculado sobre um grafo
   de **componentes territoriais** (exclaves e enclaves não se teletransportam).
+- **Travessia marítima** sobre um grafo curado de oceanos, mares, golfos, estreitos e canais (IHO S-23), com
+  restrições efetivas (sem Suez, passando por Malaca…) e filtro de plausibilidade geográfica.
+- **Expedição integrada**: uma travessia (terrestre ou marítima) e 4–8 perguntas do mesmo corredor, com nota
+  ponderada por categoria.
 - **Rotas costeiras lineares** com validação por etapa e **faixa progressiva** sobre o litoral real
   (3 rotas validadas: costa atlântica da África, sul/leste do Mediterrâneo, Península Arábica).
 - **Perguntas** de geografia física, geopolítica e história: 72 publicadas, todas com fontes consultadas.
@@ -43,6 +47,7 @@ nada é publicado e o site anterior continua no ar. Acompanhe com `gh run watch`
 
 ```
 data/policy/        política cartográfica, nomes pt-BR, macrorregiões, correções de nomes
+data/policy/sea-graph.json  grafo marítimo curado (zonas, passagens, ligações)
 data/routes/        definições das rotas lineares
 data/content/       perguntas, entidades curadas e conjuntos (fonte editorial)
 scripts/            montador de dados (grafo, rotas, catálogo), validador, empacotador

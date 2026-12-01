@@ -1,0 +1,75 @@
+{
+  "_doc": "Passagens marítimas ausentes do Natural Earth 1:10m, usadas pelo grafo marítimo (data/policy/sea-graph.json). Coordenadas = ponto aproximado da passagem.",
+  "entities": [
+    {
+      "id": "strait:kerch-strait",
+      "type": "strait",
+      "name": "Estreito de Kerch",
+      "aliases": ["Kerch", "Estreito de Querche", "Kerch Strait", "Estreito Cimério"],
+      "region_ids": ["region:europa"],
+      "description": "Liga o Mar Negro ao Mar de Azov, entre a península da Crimeia e a península de Taman (Rússia).",
+      "geometry_ref": { "layer": "point", "coordinates": [36.5, 45.25], "precision": "ponto aproximado" },
+      "sources": [{ "title": "Kerch Strait", "organization": "Wikipédia (en)", "url": "https://en.wikipedia.org/wiki/Kerch_Strait", "accessed": "2026-12-01", "supports": "Localização e ligação Mar Negro–Mar de Azov" }]
+    },
+    {
+      "id": "strait:sunda-strait",
+      "type": "strait",
+      "name": "Estreito de Sunda",
+      "aliases": ["Estreito da Sonda", "Sunda Strait", "Selat Sunda"],
+      "region_ids": ["region:asia"],
+      "description": "Separa Java de Sumatra e liga o Mar de Java ao Oceano Índico.",
+      "geometry_ref": { "layer": "point", "coordinates": [105.88, -5.92], "precision": "ponto aproximado" },
+      "sources": [{ "title": "Sunda Strait", "organization": "Wikipédia (en)", "url": "https://en.wikipedia.org/wiki/Sunda_Strait", "accessed": "2026-12-01", "supports": "Localização e ligação Mar de Java–Oceano Índico" }]
+    },
+    {
+      "id": "strait:lombok-strait",
+      "type": "strait",
+      "name": "Estreito de Lombok",
+      "aliases": ["Lombok Strait", "Selat Lombok"],
+      "region_ids": ["region:asia"],
+      "description": "Separa as ilhas de Bali e Lombok e liga o Mar de Bali (Mar das Flores) ao Oceano Índico; alternativa profunda a Malaca.",
+      "geometry_ref": { "layer": "point", "coordinates": [115.73, -8.77], "precision": "ponto aproximado" },
+      "sources": [{ "title": "Lombok Strait", "organization": "Wikipédia (en)", "url": "https://en.wikipedia.org/wiki/Lombok_Strait", "accessed": "2026-12-01", "supports": "Localização e ligação Mar de Bali–Oceano Índico" }]
+    },
+    {
+      "id": "strait:bering-strait",
+      "type": "strait",
+      "name": "Estreito de Bering",
+      "aliases": ["Bering Strait", "Estreito de Behring"],
+      "region_ids": ["region:americas", "region:asia"],
+      "description": "Separa a Rússia (Chukotka) dos EUA (Alasca) e liga o Mar de Bering ao Mar de Chukchi.",
+      "geometry_ref": { "layer": "point", "coordinates": [-168.98, 65.75], "precision": "ponto aproximado" },
+      "sources": [{ "title": "Bering Strait", "organization": "Wikipédia (en)", "url": "https://en.wikipedia.org/wiki/Bering_Strait", "accessed": "2026-12-01", "supports": "Localização e ligação Mar de Bering–Mar de Chukchi" }]
+    },
+    {
+      "id": "strait:great-belt",
+      "type": "strait",
+      "name": "Grande Belt",
+      "aliases": ["Storebælt", "Great Belt", "Grande Cinturão"],
+      "region_ids": ["region:europa"],
+      "description": "Estreito dinamarquês entre as ilhas de Zelândia e Fiônia; liga o Kattegat ao Mar Báltico.",
+      "geometry_ref": { "layer": "point", "coordinates": [11.0, 55.33], "precision": "ponto aproximado" },
+      "sources": [{ "title": "Great Belt", "organization": "Wikipédia (en)", "url": "https://en.wikipedia.org/wiki/Great_Belt", "accessed": "2026-12-01", "supports": "Localização e ligação Kattegat–Báltico" }]
+    },
+    {
+      "id": "strait:nares-strait",
+      "type": "strait",
+      "name": "Estreito de Nares",
+      "aliases": ["Nares Strait"],
+      "region_ids": ["region:americas"],
+      "description": "Passagem entre a Groenlândia e a Ilha Ellesmere (Canadá); liga a Baía de Baffin ao Oceano Ártico.",
+      "geometry_ref": { "layer": "point", "coordinates": [-70.0, 80.0], "precision": "ponto aproximado" },
+      "sources": [{ "title": "Nares Strait", "organization": "Wikipédia (en)", "url": "https://en.wikipedia.org/wiki/Nares_Strait", "accessed": "2026-12-01", "supports": "Localização e ligação Baía de Baffin–Oceano Ártico" }]
+    },
+    {
+      "id": "canal:kiel-canal",
+      "type": "canal",
+      "name": "Canal de Kiel",
+      "aliases": ["Nord-Ostsee-Kanal", "Kiel Canal", "Canal do Mar do Norte ao Báltico"],
+      "region_ids": ["region:europa"],
+      "description": "Canal artificial no norte da Alemanha, de Brunsbüttel (estuário do Elba, Mar do Norte) a Kiel (Mar Báltico).",
+      "geometry_ref": { "layer": "point", "coordinates": [9.6, 54.15], "precision": "ponto aproximado (meio do canal)" },
+      "sources": [{ "title": "Kiel Canal", "organization": "Wikipédia (en)", "url": "https://en.wikipedia.org/wiki/Kiel_Canal", "accessed": "2026-12-01", "supports": "Traçado Brunsbüttel–Kiel ligando Mar do Norte e Báltico" }]
+    }
+  ]
+}

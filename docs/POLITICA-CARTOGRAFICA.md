@@ -59,3 +59,33 @@ Sebatik, ilhas Likoma e Chizumulu, Ormídia e Xylotymbou, Laguna Harbor Head.
 Somente litoral continental; ilhas não contam. Fozes e bocas de laguna de até 6 km são fechadas por linha
 reta (como as linhas de fecho do direito do mar). Etapas consecutivas da mesma jurisdição se fundem. Uma
 jurisdição que reaparece depois de outra conta de novo (Senegal–Gâmbia–Senegal; Angola–RD Congo–Angola).
+
+## Travessia marítima (grafo `mar-1.0.0`, 2026-12-01)
+
+Fonte executável: `data/policy/sea-graph.json`. Grafo separado do terrestre (PRD §3.3).
+
+- **Taxonomia fixa**: zonas = oceanos por bacia (Atlântico Norte e Sul, Pacífico Norte e Sul, com divisa no
+  equador; Índico; Ártico), mares e golfos; conectores = estreitos e canais. Limites conceituais da IHO S-23
+  (1953), em que Atlântico, Índico e Pacífico chegam à Antártida — o **Oceano Austral fica fora** do grafo.
+  Geometria e nomes: Natural Earth 1:10m (áreas marinhas), com nomes corrigidos para o pt-BR (Mar do Caribe,
+  Mar da Arábia, Pacífico Norte/Sul).
+- **Estreitos e canais são etapas obrigatórias** quando atravessados (Gibraltar, Suez, Bósforo, Dardanelos, Kerch,
+  Bab-el-Mandeb, Tiran, Ormuz, Malaca, Sunda, Lombok, Macáçar, Taiwan, Luzon, Coreia, Tsugaru, La Pérouse,
+  Bering, Torres, Bass, Cook, Drake, Magalhães, Mancha, Kiel, Öresund, Grande Belt, Flórida, Iucatã, Belle Isle,
+  Hudson, Davis, Dinamarca, Nares, Passagem do Noroeste, Kara, Vilkitsky, Dmitry Laptev).
+- **Mares menores dentro de uma zona** (Mar Jônico, Tirreno, Alborão no Mediterrâneo; Mar de Creta no Egeu;
+  Canal de Moçambique no Índico; Golfo de Suez no Mar Vermelho etc.) são **detalhamento opcional**: aceitos e
+  contados como a zona-mãe, sem custo.
+- **Sem atalhos hierárquicos** (A11): duas zonas só se ligam se a fronteira entre elas é navegável na
+  taxonomia. Ex.: o Golfo de Áden toca o Mar da Arábia, não o Índico; o Mar de Andamão toca o Golfo de Bengala e
+  Malaca, não o Índico.
+- **Fora do grafo**: passagens com barreira física permanente de poucos metros de profundidade (Estreito de Palk,
+  com a Ponte de Adão; Nevelskoy/Estreito da Tartária entre Sacalina e o continente); canais fluviais internos.
+- **Modo geográfico**: não considera gelo, calado, bloqueios, pirataria nem tráfego (PRD §3.3). A Rota do Mar do
+  Norte e a Passagem do Noroeste valem como ligações geográficas.
+- **Custo** = número de transições entre nós do grafo; não é distância náutica.
+- **Plausibilidade dos desafios**: cada ligação tem pontos de divisa aproximados. O gerador só publica um
+  desafio se todos os caminhos de custo mínimo (com e sem as restrições) ficarem no máximo 30% acima do menor
+  comprimento aproximado possível — assim nunca publica um “ótimo” que contorna a África para ir da Europa à
+  China. Passagens obrigatórias não podem alongar o percurso em mais de 40%. Esses comprimentos servem só ao
+  filtro e não aparecem no jogo.

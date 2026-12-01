@@ -28,6 +28,16 @@ export function About() {
           <p className="small muted">Grafo {g.version}: {g.data.jurisdictions.length} jurisdições, {g.data.clusters.length} componentes territoriais e {g.data.edges.length} fronteiras.</p>
         </section>
         <section className="card" style={{ padding: '1rem' }}>
+          <h2 className="eyebrow">Mapa marítimo {data.sea.version}</h2>
+          <p>
+            {data.sea.nodes.filter((n) => n.kind === 'zone').length} zonas (oceanos por bacia, mares e golfos) e {data.sea.nodes.filter((n) => n.kind === 'connector').length} passagens
+            (estreitos e canais), com {data.sea.data.edges.length} ligações. Taxonomia da Organização Hidrográfica Internacional (S-23, 1953): o Atlântico e o Pacífico se dividem no
+            equador e não há Oceano Austral. Estreitos e canais atravessados são etapas obrigatórias; mares menores dentro de outro valem como detalhe, sem custo.
+          </p>
+          <p>O jogo conta transições entre corpos d’água, não milhas náuticas, e ignora gelo, calado e bloqueios. Desafios cujo caminho mínimo seria um contorno absurdo (por exemplo, dar a volta na África para ir da Europa à China) são descartados antes de aparecer.</p>
+          <ul className="small">{data.sea.data.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noreferrer">{s.title}</a> — {s.organization}</li>)}</ul>
+        </section>
+        <section className="card" style={{ padding: '1rem' }}>
           <h2 className="eyebrow">Banco de conteúdo</h2>
           <p>Perguntas publicadas e verificadas: {published.length} (geografia física {byMode('physical_geography')}, geopolítica {byMode('geopolitics')}, história {byMode('history')}). Cada pergunta tem ao menos uma fonte consultada, com data de acesso. Itens voláteis saem da seleção quando a revisão vence (30 dias para fatos voláteis e 365 para os de revisão periódica).</p>
           <p>Rotas costeiras: {data.routes.length}, extraídas do litoral dos polígonos do Natural Earth. Fozes e bocas de laguna de até 6 km são fechadas por linha reta, e ilhas não contam.</p>

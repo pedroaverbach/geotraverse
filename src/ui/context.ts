@@ -7,6 +7,8 @@ import type { QuestionMode } from '../engine/types';
 export type Screen =
   | { name: 'home' }
   | { name: 'land'; resume?: boolean; replaySignature?: string }
+  | { name: 'sea'; resume?: boolean }
+  | { name: 'expedition'; resume?: boolean }
   | { name: 'linear'; routeId?: string; resume?: boolean }
   | { name: 'quiz'; mode: QuestionMode | 'review'; resume?: boolean }
   | { name: 'review' }
@@ -31,8 +33,10 @@ export function useApp(): AppCtx {
 
 export const MODE_LABEL: Record<ModeKey, string> = {
   land: 'Travessia terrestre',
+  sea: 'Travessia marítima',
   linear: 'Rota costeira',
   physical_geography: 'Geografia física',
   geopolitics: 'Geopolítica',
   history: 'História contemporânea',
+  expedition: 'Expedição integrada',
 };

@@ -74,8 +74,14 @@ export function splitAntimeridian(coords: [number, number][]): [number, number][
 
 const BORDER_OPACITY: Record<Assistance, number> = { assisted: 0.85, semi: 0.32, hard: 0 };
 
-/** Cor das feições físicas pelo estado: resposta do jogador/acerto (magenta), contexto ou faltou (azul), errado (laranja). */
-const physColor = (p: { route: string; blue: string; warn: string }) => ['match', ['get', 's'], 'ctx', p.blue, 'miss', p.blue, 'bad', p.warn, p.route];
+/**
+ * Estado das feições físicas (propriedade `s`): sel/cur = escolha do jogador ou acerto (magenta); ctx = contexto do
+ * enunciado; org/dst = origem e destino; miss/opt = faltou ou solução ótima (azul tracejado); bad = errado; forb = proibido.
+ */
+export type PhysState = 'sel' | 'cur' | 'ctx' | 'org' | 'dst' | 'miss' | 'opt' | 'bad' | 'forb';
+const DASHED: PhysState[] = ['miss', 'opt', 'dst', 'forb'];
+const physColor = (p: { route: string; blue: string; warn: string }) => ['match', ['get', 's'], ['ctx', 'miss', 'org', 'dst', 'opt'], p.blue, ['bad', 'forb'], p.warn, p.route];
+const PHYS_OPACITY = ['match', ['get', 's'], 'ctx', 0.2, 'org', 0.4, 'dst', 0.22, 'forb', 0.1, 'cur', 0.55, 'opt', 0.3, 0.35];
 
 export class GameMap {
   map: MLMap;
@@ -125,9 +131,10 @@ export class GameMap {
         { id: 'sel-line', type: 'line', source: 'countries', filter: NONE, paint: { 'line-color': p.route, 'line-width': 1.1 } },
         { id: 'cur-line', type: 'line', source: 'countries', filter: NONE, paint: { 'line-color': p.route, 'line-width': 2 } },
         { id: 'invalid-line', type: 'line', source: 'countries', filter: NONE, paint: { 'line-color': p.warn, 'line-width': 2, 'line-dasharray': [1, 1] } },
-        { id: 'phys-fill', type: 'fill', source: 'phys', filter: ['==', ['geometry-type'], 'Polygon'], paint: { 'fill-color': physColor(p) as never, 'fill-opacity': ['match', ['get', 's'], 'ctx', 0.2, 0.35] } },
-        { id: 'phys-line', type: 'line', source: 'phys', filter: ['!=', ['geometry-type'], 'Point'], paint: { 'line-color': physColor(p) as never, 'line-width': ['case', ['==', ['geometry-type'], 'LineString'], 3, 1.4] } },
-        { id: 'phys-pt', type: 'circle', source: 'phys', filter: ['==', ['geometry-type'], 'Point'], paint: { 'circle-radius': 7, 'circle-color': physColor(p) as never, 'circle-stroke-color': p.sheet, 'circle-stroke-width': 2 } },
+        { id: 'phys-fill', type: 'fill', source: 'phys', filter: ['==', ['geometry-type'], 'Polygon'], paint: { 'fill-color': physColor(p) as never, 'fill-opacity': PHYS_OPACITY as never } },
+        { id: 'phys-line', type: 'line', source: 'phys', filter: ['all', ['!=', ['geometry-type'], 'Point'], ['!', ['in', ['get', 's'], ['literal', DASHED]]]] as FilterSpecification, paint: { 'line-color': physColor(p) as never, 'line-width': ['case', ['==', ['geometry-type'], 'LineString'], 3, ['==', ['get', 's'], 'cur'], 2.2, 1.4] } },
+        { id: 'phys-line-dash', type: 'line', source: 'phys', filter: ['all', ['!=', ['geometry-type'], 'Point'], ['in', ['get', 's'], ['literal', DASHED]]] as FilterSpecification, paint: { 'line-color': physColor(p) as never, 'line-width': ['case', ['==', ['geometry-type'], 'LineString'], 3, 1.6], 'line-dasharray': [2, 1.5] } },
+        { id: 'phys-pt', type: 'circle', source: 'phys', filter: ['==', ['geometry-type'], 'Point'], paint: { 'circle-radius': ['match', ['get', 's'], 'cur', 8, 'ctx', 5, 7], 'circle-color': physColor(p) as never, 'circle-stroke-color': p.sheet, 'circle-stroke-width': 2 } },
         { id: 'strip-revealed', type: 'line', source: 'strip', filter: ['==', ['get', 's'], 'revealed'], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': p.blue, 'line-width': 4, 'line-dasharray': [1.2, 1.2] } },
         { id: 'strip-casing', type: 'line', source: 'strip', filter: ['!=', ['get', 's'], 'revealed'], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': p.sheet, 'line-width': 8 } },
         { id: 'strip', type: 'line', source: 'strip', filter: ['!=', ['get', 's'], 'revealed'], layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': p.route, 'line-width': 5, 'line-opacity': ['case', ['==', ['get', 's'], 'given'], 0.6, 1] } },
@@ -220,6 +227,7 @@ export class GameMap {
       for (const id of ['sel-line', 'cur-line', 'strip', 'strip-anim']) set(id, 'line-color', p.route);
       set('phys-fill', 'fill-color', physColor(p));
       set('phys-line', 'line-color', physColor(p));
+      set('phys-line-dash', 'line-color', physColor(p));
       set('phys-pt', 'circle-color', physColor(p));
       set('phys-pt', 'circle-stroke-color', p.sheet);
       set('strip-casing', 'line-color', p.sheet);
@@ -329,6 +337,13 @@ export class GameMap {
       const pad = Math.max(8, Math.round(Math.min(padding, Math.min(el.clientWidth, el.clientHeight) * 0.12)));
       this.map.fitBounds(b, { padding: pad, maxZoom: 6, duration: instant || this.opts.reducedMotion ? 0 : 700 });
     });
+  }
+
+  /** Olha para um ponto com zoom fixo (rotas grandes demais para caber num enquadramento). */
+  lookAt(center: [number, number], zoom = 0.8) {
+    this.lastFit = null;
+    this.userMoved = false;
+    this.whenReady(() => this.map.easeTo({ center: [((center[0] + 540) % 360) - 180, center[1]], zoom, duration: this.opts.reducedMotion ? 0 : 700 }));
   }
 
   /** Move a câmera suavemente só se o alvo estiver fora da área visível (não tira o controle do jogador). */

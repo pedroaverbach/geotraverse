@@ -4,7 +4,7 @@ import type { ConceptState } from '../engine/srs';
 import type { DifficultyTrack } from '../engine/difficulty';
 
 export type Assistance = 'assisted' | 'semi' | 'hard';
-export type ModeKey = 'land' | 'linear' | 'physical_geography' | 'geopolitics' | 'history';
+export type ModeKey = 'land' | 'sea' | 'linear' | 'physical_geography' | 'geopolitics' | 'history' | 'expedition';
 
 export interface AttemptRecord {
   id?: number;
