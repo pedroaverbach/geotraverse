@@ -221,6 +221,9 @@ function proposeConstraint(
       return { type: 'forbid', jurisdictions: [choice] };
     }
     case 'require': {
+      // no máximo 2 passagens obrigatórias (3 no nível especialista): é quebra-cabeça, não lista de tarefas
+      const existing = p.constraints.find((c) => c.type === 'require');
+      if (existing && existing.type === 'require' && existing.jurisdictions.length >= (cfg.orderedRequire ? 3 : 2)) return null;
       // jurisdição fora dos caminhos ótimos, com desvio de 1 a 3 fronteiras
       const cands = g.landJurisdictions().filter((j) => {
         if (j === o || j === d || forb.has(j) || req.has(j)) return false;
