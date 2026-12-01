@@ -1,19 +1,10 @@
 #!/usr/bin/env bash
-# Publica o build em GitHub Pages (ramo gh-pages). Uso: npm run deploy
+# Confere o projeto localmente e envia a main ao GitHub. Uso: npm run deploy
+# A publicação em si é feita pelo GitHub Actions (.github/workflows/deploy.yml) a cada push na main.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 npm test
 npm run validate:content
-PAGES_BASE=/geotraverse/ npm run build
-touch dist/.nojekyll
-REMOTE=$(git remote get-url origin)
-EMAIL=$(git config user.email)
-TMP=$(mktemp -d)
-cp -R dist/. "$TMP"
-cd "$TMP"
-git init -q -b gh-pages
-git add -A
-git -c user.name="pedroaverbach" -c user.email="$EMAIL" commit -q -m "Publicação $(date -u +%Y-%m-%dT%H:%MZ)"
-git push -q -f "$REMOTE" gh-pages
-rm -rf "$TMP"
-echo "Publicado: https://pedroaverbach.github.io/geotraverse/"
+# usa o login do GitHub CLI (que tem a permissão "workflow") só neste envio
+git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin main
+echo "Enviado. O GitHub publica em ~2 min em https://pedroaverbach.github.io/geotraverse/ (acompanhe com: gh run watch)"
