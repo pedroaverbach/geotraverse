@@ -30,7 +30,12 @@ npm run build          # build de produção em dist/
 npm run data           # regenera os dados de public/data a partir do Natural Earth (ver docs/DADOS.md)
 npm run validate:content   # valida perguntas, entidades curadas e conjuntos
 node scripts/build-content.mjs   # empacota o conteúdo publicado em public/data/content.json
+npm run deploy         # testa, compila e publica em https://pedroaverbach.github.io/geotraverse/ (ramo gh-pages)
 ```
+
+Publicação automática por GitHub Actions: o arquivo pronto está em `docs/ci/deploy-workflow.yml`. Para ativá-lo,
+é preciso dar ao GitHub CLI a permissão `workflow` (`gh auth refresh -s workflow`), mover o arquivo para
+`.github/workflows/` e trocar a fonte do Pages para “GitHub Actions”.
 
 ## Estrutura
 
