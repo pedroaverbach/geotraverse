@@ -80,6 +80,12 @@ export class GameMap {
   private opts: MapOptions;
   private anim: number | null = null;
   private strip: StripSeg[] = [];
+  /** Último enquadramento pedido pelo jogo; refeito quando a tela muda muito (dobrar, desdobrar, girar). */
+  private lastFit: { bboxes: [number, number, number, number][]; padding: number } | null = null;
+  private userMoved = false;
+  private resizeObs: ResizeObserver | null = null;
+  private lastSize = { w: 0, h: 0 };
+  private refitTimer: number | undefined;
 
   constructor(container: HTMLElement, base: BaseGeo, opts: MapOptions) {
     this.opts = opts;
@@ -141,10 +147,41 @@ export class GameMap {
     this.ready = new Promise((res) => this.map.once('load', () => res()));
     if (import.meta.env.DEV) (window as unknown as { __gm: GameMap }).__gm = this;
     this.applyAssistance(opts.assistance);
+    // em mapas estreitos o crédito começa recolhido no botão ⓘ (continua acessível com um toque)
+    void this.ready.then(() => {
+      if (container.clientWidth < 560) container.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show');
+    });
+    // o jogador mexeu no mapa? então não reenquadramos por conta própria
+    this.map.on('movestart', (e) => {
+      if ((e as { originalEvent?: unknown }).originalEvent) this.userMoved = true;
+    });
+    if (typeof ResizeObserver !== 'undefined') {
+      this.lastSize = { w: container.clientWidth, h: container.clientHeight };
+      this.resizeObs = new ResizeObserver(() => this.onResize(container));
+      this.resizeObs.observe(container);
+    }
+  }
+
+  /** Mudança grande de tamanho (ex.: abrir o dobrável): ajusta o desenho e, se o jogador não mexeu, reenquadra o desafio. */
+  private onResize(el: HTMLElement) {
+    const w = el.clientWidth;
+    const h = el.clientHeight;
+    if (!w || !h) return;
+    const { w: pw, h: ph } = this.lastSize;
+    const big = !pw || !ph || Math.abs(w - pw) / pw > 0.15 || Math.abs(h - ph) / ph > 0.15;
+    if (!big) return;
+    this.lastSize = { w, h };
+    window.clearTimeout(this.refitTimer);
+    this.refitTimer = window.setTimeout(() => {
+      this.map.resize();
+      if (this.lastFit && !this.userMoved) this.fit(this.lastFit.bboxes, this.lastFit.padding, true);
+    }, 180);
   }
 
   destroy() {
     if (this.anim) cancelAnimationFrame(this.anim);
+    window.clearTimeout(this.refitTimer);
+    this.resizeObs?.disconnect();
     this.map.remove();
   }
 
@@ -266,8 +303,10 @@ export class GameMap {
   }
 
   /** Enquadra uma lista de retângulos [O, S, L, N]; retângulos que cruzam o antimeridiano viram o centro ± 25°. */
-  fit(bboxes: [number, number, number, number][], padding = 40) {
+  fit(bboxes: [number, number, number, number][], padding = 40, instant = false) {
     if (!bboxes.length) return;
+    this.lastFit = { bboxes, padding };
+    this.userMoved = false;
     const b = new LngLatBounds();
     for (const bb of bboxes) {
       let [w, s, e, n] = bb;
@@ -279,9 +318,12 @@ export class GameMap {
       b.extend([w, s]);
       b.extend([e, n]);
     }
-    this.whenReady(() =>
-      this.map.fitBounds(b, { padding, maxZoom: 6, duration: this.opts.reducedMotion ? 0 : 700 }),
-    );
+    this.whenReady(() => {
+      // margem proporcional ao mapa: num mapa pequeno de celular, 40 px de cada lado sobraria pouco
+      const el = this.map.getContainer();
+      const pad = Math.max(8, Math.round(Math.min(padding, Math.min(el.clientWidth, el.clientHeight) * 0.12)));
+      this.map.fitBounds(b, { padding: pad, maxZoom: 6, duration: instant || this.opts.reducedMotion ? 0 : 700 });
+    });
   }
 
   /** Move a câmera suavemente só se o alvo estiver fora da área visível (não tira o controle do jogador). */

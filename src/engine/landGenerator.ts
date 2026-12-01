@@ -270,6 +270,6 @@ export function describeConstraint(g: LandGraph, c: LandConstraint): string {
         ? `Passando obrigatoriamente por ${list(c.jurisdictions)}.`
         : `Passando obrigatoriamente por ${list(c.jurisdictions)}${c.ordered ? ', nesta ordem' : ', em qualquer ordem'}.`;
     case 'requireRegion':
-      return `Passando por algum país da sub-região ${c.label} (classificação M49 da ONU; só o território principal conta).`;
+      return `Passando por algum país da sub-região ${c.label} (M49/ONU; só o território principal conta).`;
   }
 }

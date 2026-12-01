@@ -31,6 +31,8 @@ npm run data           # regenera os dados de public/data a partir do Natural Ea
 npm run validate:content   # valida perguntas, entidades curadas e conjuntos
 node scripts/build-content.mjs   # empacota o conteúdo publicado em public/data/content.json
 npm run deploy         # testa localmente e envia a main ao GitHub (que publica sozinho)
+node scripts/responsive.mjs <url> <pasta>   # fotografa todas as telas em 10 tamanhos (celular, dobrável, desktop) e acusa transbordamento
+DOBRA=1 node scripts/responsive.mjs <url> <pasta>   # inclui a simulação de dobrar/desdobrar e do modo meio dobrado
 ```
 
 Publicação automática: a cada push na `main`, o GitHub Actions (`.github/workflows/deploy.yml`) roda os testes,

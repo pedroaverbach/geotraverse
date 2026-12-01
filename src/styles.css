@@ -75,10 +75,12 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--font-ui);
-  font-size: 16px;
+  font-size: 1rem; /* respeita o tamanho de letra escolhido no aparelho */
   line-height: 1.45;
   -webkit-font-smoothing: antialiased;
   -webkit-tap-highlight-color: transparent;
+  overflow-wrap: break-word;
+  overflow-x: clip; /* rede de segurança: nada empurra a página para o lado */
 }
 button, input, select { font: inherit; color: inherit; }
 a { color: var(--chart-blue); }
@@ -131,6 +133,7 @@ h1, h2, h3 { margin: 0; font-weight: 650; }
 .btn-route { background: var(--route); color: #fff; border-color: var(--route); }
 .btn-ghost { background: transparent; border-color: transparent; }
 .btn-small { min-height: 34px; padding: 0.3rem 0.7rem; font-size: 0.86rem; }
+.btn-wrap { white-space: normal; text-align: left; min-width: 0; max-width: 100%; }
 .icon-btn {
   appearance: none; border: 0; background: transparent; cursor: pointer;
   min-width: 36px; min-height: 36px; border-radius: 8px; display: inline-grid; place-items: center; color: var(--ink-2);
@@ -163,11 +166,12 @@ h1, h2, h3 { margin: 0; font-weight: 650; }
 .banner.warn { border-color: var(--warn); background: var(--warn-soft); }
 
 /* ---------- início ---------- */
-.home-head { padding: 1.5rem 0 1rem; display: grid; gap: 0.35rem; }
-.wordmark { font-size: clamp(2rem, 7vw, 3.4rem); line-height: 1; }
+.home-head { padding: 1.5rem 0 1rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.35rem; }
+/* cabe numa linha até ~300 px de largura; abaixo disso quebra depois do ponto (GEO· / TRAVERSE) */
+.wordmark { font-size: clamp(1.5rem, calc((100vw - 2rem) / 11.8), 3.4rem); line-height: 1.05; }
 .wordmark .tick { color: var(--route); }
 .home-meta { display: flex; gap: 1rem; flex-wrap: wrap; color: var(--ink-2); font-size: 0.9rem; }
-.modes { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); margin-top: 0.5rem; }
+.modes { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); margin-top: 0.5rem; }
 .mode {
   text-align: left; padding: 1rem 1rem 0.9rem; cursor: pointer; display: grid; gap: 0.35rem;
   position: relative; overflow: hidden; border: 1px solid var(--rule); background: var(--sheet); border-radius: var(--radius);
@@ -179,7 +183,7 @@ h1, h2, h3 { margin: 0; font-weight: 650; }
 .mode h3 { font-size: 1.05rem; }
 .mode .mode-glyph { position: absolute; right: 0.8rem; top: 0.8rem; color: var(--route); opacity: 0.85; }
 .mode .badge { justify-self: start; }
-.filters { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); padding: 1rem; }
+.filters { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); padding: 1rem; }
 label.field { display: grid; gap: 0.25rem; font-size: 0.86rem; color: var(--ink-2); }
 select, input[type='number'], input[type='text'], input[type='search'] {
   border: 1px solid var(--rule); background: var(--sheet); border-radius: 8px; padding: 0.55rem 0.7rem; min-height: 44px; width: 100%;
@@ -188,23 +192,108 @@ select, input[type='number'], input[type='text'], input[type='search'] {
 .segmented button { border: 0; background: transparent; padding: 0.4rem 0.8rem; min-height: 36px; cursor: pointer; color: var(--ink-2); font-size: 0.86rem; }
 .segmented button[aria-pressed='true'] { background: var(--ink); color: var(--sheet); }
 
-/* ---------- tela de jogo ---------- */
-.game { flex: 1; display: grid; grid-template-rows: auto minmax(260px, 1fr) auto; min-height: 0; height: calc(100dvh - 58px); }
-.brief { padding: 0.75rem 1rem 0.6rem; border-bottom: 1px solid var(--rule); background: var(--paper); }
+/* ---------- tela de jogo ----------
+   Uma grade só, com três áreas (enunciado, mapa, painel de resposta) que se rearranjam conforme a tela:
+   - em pé (celular, dobrável fechado ou aberto em retrato): empilhadas; o mapa ocupa o que sobrar;
+   - deitado ou largo: mapa à esquerda, painel à direita;
+   - deitado e baixo (celular na horizontal): mapa à esquerda, enunciado e painel à direita;
+   - dobrável meio dobrado: cada metade da tela fica com uma parte, sem nada atravessar a dobra. */
+:root { --map-min: 180px; --panel-w: clamp(300px, 36vw, 400px); }
+.app-game { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; min-height: 100dvh; }
+.game {
+  display: grid; min-height: 0; min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(var(--map-min), 1fr) auto;
+  grid-template-areas: 'brief' 'map' 'panel';
+}
+.game .brief { grid-area: brief; }
+.game > .map-wrap { grid-area: map; }
+.game .panel { grid-area: panel; }
+/* .side agrupa enunciado e painel; normalmente não existe visualmente (os dois entram direto na grade),
+   mas vira uma coluna única com rolagem quando o mapa fica com a altura toda ao lado */
+.side { display: contents; }
+.brief { padding: 0.75rem 1rem 0.6rem; border-bottom: 1px solid var(--rule); background: var(--paper); min-width: 0; }
 .brief .route-title { font-size: clamp(1rem, 4.2vw, 1.35rem); line-height: 1.2; display: flex; flex-wrap: wrap; gap: 0.35rem 0.6rem; align-items: baseline; }
 .brief .arrow { color: var(--route); font-family: var(--font-ui); letter-spacing: 0; }
 .rules { list-style: none; padding: 0; margin: 0.35rem 0 0; display: grid; gap: 0.15rem; font-size: 0.92rem; }
 .rules li::before { content: '— '; color: var(--route); }
-.map-wrap { position: relative; min-height: 0; background: var(--water); }
+.map-wrap { position: relative; min-height: 0; min-width: 0; background: var(--water); container: map / inline-size; }
 .map-wrap .map { position: absolute; inset: 0; }
 .map-controls { position: absolute; top: 0.6rem; right: 0.6rem; display: grid; gap: 0.4rem; justify-items: end; z-index: 5; }
+.map-options { display: grid; gap: 0.4rem; justify-items: end; }
 .map-controls .segmented { box-shadow: var(--shadow); }
+.map-menu-btn {
+  display: none; place-items: center; width: 42px; height: 42px; border-radius: 50%; cursor: pointer;
+  border: 1px solid var(--rule); background: var(--sheet); color: var(--ink); box-shadow: var(--shadow);
+}
+.map-controls.open .map-menu-btn { background: var(--ink); color: var(--sheet); border-color: var(--ink); }
 .map-note { max-width: calc(100% - 200px); position: absolute; left: 0.6rem; bottom: 0.6rem; z-index: 5; font-size: 0.75rem; color: var(--ink-2); background: color-mix(in srgb, var(--sheet) 85%, transparent); padding: 0.15rem 0.5rem; border-radius: 6px; }
-.panel { background: var(--paper); border-top: 1px solid var(--rule); padding: 0.75rem 1rem max(0.75rem, env(safe-area-inset-bottom)); display: grid; gap: 0.6rem; }
-@media (min-width: 900px) {
-  .game { grid-template-columns: minmax(0, 1fr) 400px; grid-template-rows: auto 1fr; }
-  .game .brief { grid-column: 1 / -1; }
-  .game .panel { border-top: 0; border-left: 1px solid var(--rule); overflow: auto; align-content: start; }
+/* mapa estreito: os controles viram um botão que abre as opções, para não cobrir o mapa */
+@container map (max-width: 560px) {
+  .map-menu-btn { display: grid; }
+  .map-options { display: none; }
+  .map-controls.open .map-options { display: grid; }
+  .map-note { display: none; }
+}
+.panel { background: var(--paper); border-top: 1px solid var(--rule); padding: 0.75rem 1rem max(0.75rem, env(safe-area-inset-bottom)); display: grid; gap: 0.6rem; align-content: start; min-width: 0; }
+
+/* celular em pé e dobrável fechado: tudo mais compacto para sobrar mapa */
+@media (max-width: 599px) {
+  .brief { padding: 0.55rem 0.9rem 0.5rem; }
+  .brief .route-title { font-size: clamp(0.95rem, 4.6vw, 1.2rem); }
+  .rules { font-size: 0.84rem; margin-top: 0.25rem; }
+  .panel { padding: 0.6rem 0.9rem max(0.6rem, env(safe-area-inset-bottom)); gap: 0.5rem; }
+  .panel .combo-list { max-height: min(38vh, 340px); } /* cabe acima do campo mesmo com o teclado aberto */
+}
+
+/* lado a lado: telas largas, dobrável aberto deitado, celular deitado */
+@media (min-width: 900px), (min-width: 600px) and (orientation: landscape) {
+  .app-game { height: 100dvh; min-height: 0; grid-template-rows: auto minmax(0, 1fr); }
+  .game {
+    grid-template-columns: minmax(0, 1fr) var(--panel-w);
+    grid-template-rows: auto minmax(0, 1fr);
+    grid-template-areas: 'brief brief' 'map panel';
+  }
+  .game .panel { border-top: 0; border-left: 1px solid var(--rule); overflow: auto; }
+}
+/* deitado e baixo: o enunciado sobe para a coluna da direita e o mapa fica com a altura toda */
+@media (min-width: 600px) and (orientation: landscape) and (max-height: 560px) {
+  .game { grid-template-rows: minmax(0, 1fr); grid-template-areas: 'map side'; }
+  .side { display: flex; flex-direction: column; grid-area: side; min-height: 0; overflow: auto; border-left: 1px solid var(--rule); background: var(--paper); }
+  .side .panel { overflow: visible; border-left: 0; }
+  .brief .route-title { font-size: 1.1rem; }
+  .rules { font-size: 0.84rem; }
+}
+
+/* dobrável meio dobrado na horizontal (como um notebook): mapa na metade de cima,
+   enunciado e respostas juntos na metade de baixo, sem nada atravessar a dobra */
+@media (vertical-viewport-segments: 2) {
+  .app-game { height: 100dvh; min-height: 0; grid-template-rows: auto minmax(0, 1fr); }
+  .game {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) calc(100dvh - env(viewport-segment-bottom 0 0, 50dvh));
+    grid-template-areas: 'map' 'side';
+  }
+  .side {
+    display: flex; flex-direction: column; grid-area: side; min-height: 0; overflow: auto; background: var(--paper);
+    padding-top: calc(env(viewport-segment-top 0 1, 50dvh) - env(viewport-segment-bottom 0 0, 50dvh));
+  }
+  .side .panel { overflow: visible; border-left: 0; }
+  .side .brief { border-left: 0; }
+}
+/* dobrável meio dobrado na vertical (como um livro): mapa na metade esquerda, enunciado e respostas na direita */
+@media (horizontal-viewport-segments: 2) {
+  .app-game { height: 100dvh; min-height: 0; grid-template-rows: auto minmax(0, 1fr); }
+  .game {
+    grid-template-columns: env(viewport-segment-right 0 0, 50vw) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    grid-template-areas: 'map side';
+  }
+  .side {
+    display: flex; flex-direction: column; grid-area: side; min-height: 0; overflow: auto; background: var(--paper);
+    margin-left: calc(env(viewport-segment-left 1 0, 50vw) - env(viewport-segment-right 0 0, 50vw));
+  }
+  .side .panel { overflow: visible; border-left: 0; }
 }
 
 /* ---------- itinerário (assinatura) ---------- */
@@ -260,16 +349,10 @@ details.sources ul { padding-left: 1.1rem; font-size: 0.88rem; }
 .tag.extra { border-color: var(--warn); text-decoration: line-through; }
 
 /* ---------- pergunta ---------- */
-.quiz { flex: 1; display: grid; grid-template-rows: auto minmax(220px, 1fr) auto; height: calc(100dvh - 58px); }
-.quiz.textual { grid-template-rows: auto auto; height: auto; flex: 0 0 auto; align-content: start; max-width: 880px; margin: 0 auto; width: 100%; }
+/* perguntas com mapa usam a mesma grade da .game; as só de texto são uma coluna de leitura */
+.quiz.textual { display: grid; grid-template-rows: auto auto; align-content: start; max-width: 880px; margin: 0 auto; width: 100%; }
 .quiz.textual .panel { border-top: 0; }
 .question-text { font-family: var(--font-text); font-size: clamp(1.08rem, 3.6vw, 1.3rem); line-height: 1.45; }
-@media (min-width: 900px) {
-  .quiz { grid-template-columns: minmax(0, 1fr) 420px; grid-template-rows: auto 1fr; }
-  .quiz .brief { grid-column: 1 / -1; }
-  .quiz .panel { border-top: 0; border-left: 1px solid var(--rule); overflow: auto; align-content: start; }
-  .quiz.textual { grid-template-columns: 1fr; }
-}
 
 /* ---------- progresso ---------- */
 .stat-grid { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
@@ -287,7 +370,9 @@ table.matrix td.num { text-align: right; }
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
 }
 
-@media (max-width: 600px) { .map-note { display: none; } }
-
 /* MapLibre: atribuição discreta */
 .maplibregl-ctrl-attrib { font-size: 10px; }
+
+/* regras recolhíveis do enunciado (rota costeira) */
+.brief-more summary { cursor: pointer; padding: 0.15rem 0; list-style-position: inside; }
+.brief-more[open] summary { margin-bottom: 0.1rem; }

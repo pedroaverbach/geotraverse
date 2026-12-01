@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import type { Source } from '../engine/types';
 import { useApp } from './context';
 
@@ -52,4 +52,18 @@ export function Glyph({ kind }: { kind: 'land' | 'sea' | 'mountain' | 'flag' | '
     case 'coast':
       return <svg {...common}><path d="M4 6 C8 8, 6 13, 10 15 S 14 22, 22 23" /><path d="M4 6 C8 8, 6 13, 10 15" stroke="var(--route)" strokeWidth="3" /></svg>;
   }
+}
+
+/** Acompanha uma media query (ex.: tela estreita) e atualiza quando o aparelho dobra, desdobra ou gira. */
+export function useMedia(query: string): boolean {
+  const [match, setMatch] = useState(() => window.matchMedia?.(query).matches ?? false);
+  useEffect(() => {
+    const mq = window.matchMedia?.(query);
+    if (!mq) return;
+    const fn = () => setMatch(mq.matches);
+    fn();
+    mq.addEventListener('change', fn);
+    return () => mq.removeEventListener('change', fn);
+  }, [query]);
+  return match;
 }

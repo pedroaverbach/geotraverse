@@ -146,21 +146,112 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
   const correctIds = q.correct_entity_ids ?? [];
 
   return (
-    <div className="app">
+    <div className={hasMap ? 'app app-game' : 'app'}>
       <TopBar
         title={<>{title} · {round.length + (grade ? 0 : 1)}/{settings.questionsPerRound}</>}
         right={<span className="chip">{kind === 'review' ? 'revisão' : kind === 'cycle' ? 'novo ciclo' : `nível ${q.difficulty}`}</span>}
       />
-      <div className={`quiz${hasMap ? '' : ' textual'}`}>
-        <section className="brief">
-          {cycleNotice && kind === 'cycle' && (
-            <p className="banner small">Você já respondeu todas as {poolSize} perguntas disponíveis neste filtro. Começando um novo ciclo de revisão; o banco não é infinito.</p>
-          )}
-          <div className="eyebrow">{MODE_LABEL[q.mode]}</div>
-          <p className="question-text" style={{ margin: '0.3rem 0 0' }}>{q.prompt}</p>
-          {q.answer_type === 'ordered_sequence' && <p className="small muted" style={{ margin: '0.3rem 0 0' }}>Sequência de {correctIds.length} itens, em ordem.</p>}
-          {q.answer_type === 'entity_set' && <p className="small muted" style={{ margin: '0.3rem 0 0' }}>Selecione todos os itens corretos, e só eles. A ordem não importa.</p>}
-        </section>
+      <div className={hasMap ? 'game quiz' : 'quiz textual'}>
+        <div className="side">
+          <section className="brief">
+            {cycleNotice && kind === 'cycle' && (
+              <p className="banner small">Você já respondeu todas as {poolSize} perguntas disponíveis neste filtro. Começando um novo ciclo de revisão; o banco não é infinito.</p>
+            )}
+            <div className="eyebrow">{MODE_LABEL[q.mode]}</div>
+            <p className="question-text" style={{ margin: '0.3rem 0 0' }}>{q.prompt}</p>
+            {q.answer_type === 'ordered_sequence' && <p className="small muted" style={{ margin: '0.3rem 0 0' }}>Sequência de {correctIds.length} itens, em ordem.</p>}
+            {q.answer_type === 'entity_set' && <p className="small muted" style={{ margin: '0.3rem 0 0' }}>Selecione todos os itens corretos, e só eles. A ordem não importa.</p>}
+          </section>
+          <section className="panel">
+            {!grade ? (
+              <>
+                {q.answer_type === 'year' ? (
+                  <label className="field">Ano
+                    <input type="number" inputMode="numeric" value={num} onChange={(e) => setNum(e.target.value)} placeholder="AAAA" />
+                  </label>
+                ) : (
+                  <>
+                    {ids.length > 0 && (
+                      <div className="answer-list" aria-label="Sua resposta">
+                        {ids.map((id, i) => (
+                          <span className="tag" key={id}>
+                            {q.answer_type === 'ordered_sequence' && <span className="num muted">{i + 1}.</span>}
+                            {name(id)}
+                            {q.answer_type === 'ordered_sequence' && (
+                              <>
+                                <button type="button" className="icon-btn" style={{ minWidth: 24, minHeight: 24 }} aria-label={`Mover ${name(id)} para cima`} onClick={() => moveId(i, -1)}>‹</button>
+                                <button type="button" className="icon-btn" style={{ minWidth: 24, minHeight: 24 }} aria-label={`Mover ${name(id)} para baixo`} onClick={() => moveId(i, 1)}>›</button>
+                              </>
+                            )}
+                            <button type="button" className="icon-btn" style={{ minWidth: 24, minHeight: 24 }} aria-label={`Remover ${name(id)}`} onClick={() => setIds(ids.filter((x) => x !== id))}>×</button>
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                    <Combobox
+                      index={data.index}
+                      types={cats}
+                      onSelect={addId}
+                      label="Resposta"
+                      placeholder={q.answer_type === 'single_entity' ? 'Digite para buscar a resposta…' : 'Adicionar item…'}
+                      below={!hasMap}
+                    />
+                  </>
+                )}
+                {hints > 0 && <div className="banner small">{q.hints.slice(0, hints).map((h, i) => <div key={i}>Dica {i + 1}: {h}</div>)}</div>}
+                <div className="row">
+                  <button type="button" className="btn btn-small" disabled={hints >= 2} onClick={() => setHints(hints + 1)}>
+                    Dica {hints < 2 ? `(${hints + 1}/2, −15)` : '(esgotadas)'}
+                  </button>
+                  <button type="button" className="btn btn-small btn-ghost" onClick={() => void confirm(true)}>Pular</button>
+                  <span className="spacer" />
+                  <button type="button" className="btn btn-primary" disabled={q.answer_type === 'year' ? !num : !ids.length} onClick={() => void confirm(false)}>Confirmar</button>
+                </div>
+              </>
+            ) : (
+              <div className="stack" aria-live="polite">
+                <div className={`verdict ${grade.outcome === 'correct' ? 'good' : grade.outcome === 'partial' ? 'mid' : 'bad'}`}>
+                  <div className="eyebrow">{{ correct: 'Correto', partial: 'Parcialmente correto', wrong: 'Incorreto', skipped: 'Pulada' }[grade.outcome]}</div>
+                  <div className="row" style={{ alignItems: 'baseline' }}>
+                    <span className="score num">{grade.score}</span>
+                    <span className="muted small">pontos{hints ? ` · ${hints} dica(s)` : ''}</span>
+                  </div>
+                  {q.answer_type === 'year' ? (
+                    <div className="small">Resposta: <b>{q.correct_number}</b>{q.number_tolerance ? ` (tolerância ±${q.number_tolerance})` : ''}{grade.outcome !== 'skipped' ? ` · você: ${num}` : ''}</div>
+                  ) : (
+                    <>
+                      <div className="small">Resposta{correctIds.length > 1 ? 's' : ''}:</div>
+                      <div className="answer-list">
+                        {correctIds.map((id, i) => (
+                          <span key={id} className={`tag ${grade.hits.includes(id) ? 'hit' : 'miss'}`}>
+                            {q.answer_type === 'ordered_sequence' ? `${i + 1}. ` : ''}{name(id)} {grade.hits.includes(id) ? '✓' : ''}
+                          </span>
+                        ))}
+                        {grade.extras.map((id) => <span key={id} className="tag extra" title="Não faz parte da resposta">{name(id)}</span>)}
+                      </div>
+                    </>
+                  )}
+                </div>
+                <p className="prose" style={{ margin: 0 }}>{q.explanation}</p>
+                {q.context && <p className="prose muted" style={{ margin: 0 }}>{q.context}</p>}
+                {q.reference_date && q.volatility !== 'stable' && <p className="small muted">Situação de referência: {q.reference_date}.</p>}
+                <Sources sources={q.sources} />
+                <div className="row">
+                  {!roundDone ? (
+                    <button type="button" className="btn btn-primary" onClick={() => void next()}>Próxima pergunta</button>
+                  ) : (
+                    <>
+                      <span className="small">Rodada concluída · média <b className="num">{Math.round(round.reduce((a, b) => a + b, 0) / round.length)}</b></span>
+                      <button type="button" className="btn btn-primary" onClick={() => { setRound([]); void next(); }}>Nova rodada</button>
+                    </>
+                  )}
+                  <button type="button" className="btn" onClick={() => go({ name: 'review' })}>Revisão</button>
+                  <button type="button" className="btn btn-ghost" onClick={() => go({ name: 'home' })}>Menu</button>
+                </div>
+              </div>
+            )}
+          </section>
+        </div>
         {hasMap && (
           <MapPanel
             base={data.base}
@@ -173,95 +264,6 @@ export function QuizGame({ mode }: { mode: QuestionMode | 'review' }) {
             note={q.format === 'map_locate' ? 'O destaque faz parte do enunciado' : undefined}
           />
         )}
-        <section className="panel">
-          {!grade ? (
-            <>
-              {q.answer_type === 'year' ? (
-                <label className="field">Ano
-                  <input type="number" inputMode="numeric" value={num} onChange={(e) => setNum(e.target.value)} placeholder="AAAA" />
-                </label>
-              ) : (
-                <>
-                  {ids.length > 0 && (
-                    <div className="answer-list" aria-label="Sua resposta">
-                      {ids.map((id, i) => (
-                        <span className="tag" key={id}>
-                          {q.answer_type === 'ordered_sequence' && <span className="num muted">{i + 1}.</span>}
-                          {name(id)}
-                          {q.answer_type === 'ordered_sequence' && (
-                            <>
-                              <button type="button" className="icon-btn" style={{ minWidth: 24, minHeight: 24 }} aria-label={`Mover ${name(id)} para cima`} onClick={() => moveId(i, -1)}>‹</button>
-                              <button type="button" className="icon-btn" style={{ minWidth: 24, minHeight: 24 }} aria-label={`Mover ${name(id)} para baixo`} onClick={() => moveId(i, 1)}>›</button>
-                            </>
-                          )}
-                          <button type="button" className="icon-btn" style={{ minWidth: 24, minHeight: 24 }} aria-label={`Remover ${name(id)}`} onClick={() => setIds(ids.filter((x) => x !== id))}>×</button>
-                        </span>
-                      ))}
-                    </div>
-                  )}
-                  <Combobox
-                    index={data.index}
-                    types={cats}
-                    onSelect={addId}
-                    label="Resposta"
-                    placeholder={q.answer_type === 'single_entity' ? 'Digite para buscar a resposta…' : 'Adicionar item…'}
-                    below={!hasMap}
-                  />
-                </>
-              )}
-              {hints > 0 && <div className="banner small">{q.hints.slice(0, hints).map((h, i) => <div key={i}>Dica {i + 1}: {h}</div>)}</div>}
-              <div className="row">
-                <button type="button" className="btn btn-small" disabled={hints >= 2} onClick={() => setHints(hints + 1)}>
-                  Dica {hints < 2 ? `(${hints + 1}/2, −15)` : '(esgotadas)'}
-                </button>
-                <button type="button" className="btn btn-small btn-ghost" onClick={() => void confirm(true)}>Pular</button>
-                <span className="spacer" />
-                <button type="button" className="btn btn-primary" disabled={q.answer_type === 'year' ? !num : !ids.length} onClick={() => void confirm(false)}>Confirmar</button>
-              </div>
-            </>
-          ) : (
-            <div className="stack" aria-live="polite">
-              <div className={`verdict ${grade.outcome === 'correct' ? 'good' : grade.outcome === 'partial' ? 'mid' : 'bad'}`}>
-                <div className="eyebrow">{{ correct: 'Correto', partial: 'Parcialmente correto', wrong: 'Incorreto', skipped: 'Pulada' }[grade.outcome]}</div>
-                <div className="row" style={{ alignItems: 'baseline' }}>
-                  <span className="score num">{grade.score}</span>
-                  <span className="muted small">pontos{hints ? ` · ${hints} dica(s)` : ''}</span>
-                </div>
-                {q.answer_type === 'year' ? (
-                  <div className="small">Resposta: <b>{q.correct_number}</b>{q.number_tolerance ? ` (tolerância ±${q.number_tolerance})` : ''}{grade.outcome !== 'skipped' ? ` · você: ${num}` : ''}</div>
-                ) : (
-                  <>
-                    <div className="small">Resposta{correctIds.length > 1 ? 's' : ''}:</div>
-                    <div className="answer-list">
-                      {correctIds.map((id, i) => (
-                        <span key={id} className={`tag ${grade.hits.includes(id) ? 'hit' : 'miss'}`}>
-                          {q.answer_type === 'ordered_sequence' ? `${i + 1}. ` : ''}{name(id)} {grade.hits.includes(id) ? '✓' : ''}
-                        </span>
-                      ))}
-                      {grade.extras.map((id) => <span key={id} className="tag extra" title="Não faz parte da resposta">{name(id)}</span>)}
-                    </div>
-                  </>
-                )}
-              </div>
-              <p className="prose" style={{ margin: 0 }}>{q.explanation}</p>
-              {q.context && <p className="prose muted" style={{ margin: 0 }}>{q.context}</p>}
-              {q.reference_date && q.volatility !== 'stable' && <p className="small muted">Situação de referência: {q.reference_date}.</p>}
-              <Sources sources={q.sources} />
-              <div className="row">
-                {!roundDone ? (
-                  <button type="button" className="btn btn-primary" onClick={() => void next()}>Próxima pergunta</button>
-                ) : (
-                  <>
-                    <span className="small">Rodada concluída · média <b className="num">{Math.round(round.reduce((a, b) => a + b, 0) / round.length)}</b></span>
-                    <button type="button" className="btn btn-primary" onClick={() => { setRound([]); void next(); }}>Nova rodada</button>
-                  </>
-                )}
-                <button type="button" className="btn" onClick={() => go({ name: 'review' })}>Revisão</button>
-                <button type="button" className="btn btn-ghost" onClick={() => go({ name: 'home' })}>Menu</button>
-              </div>
-            </div>
-          )}
-        </section>
       </div>
     </div>
   );

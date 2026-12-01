@@ -1,5 +1,5 @@
 // Componente React que hospeda o GameMap e os controles de projeção e assistência visual.
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import type { BaseGeo } from '../data/loader';
 import { GameMap, webglAvailable } from '../map/GameMap';
 import type { Assistance } from '../store/db';
@@ -23,6 +23,8 @@ export function MapPanel({ base, projection, assistance, onProjection, onAssista
   const ref = useRef<HTMLDivElement>(null);
   const mapRef = useRef<GameMap | null>(null);
   const [failed, setFailed] = useState(!webglAvailable());
+  const [menuOpen, setMenuOpen] = useState(false);
+  const optionsId = useId();
 
   useEffect(() => {
     if (!ref.current || failed) return;
@@ -62,8 +64,31 @@ export function MapPanel({ base, projection, assistance, onProjection, onAssista
   }
   return (
     <div className="map-wrap">
-      <div ref={ref} className="map" role="img" aria-label="Globo do desafio: mostra origem, destino e as entidades que você selecionou." />
-      <div className="map-controls">
+      <div
+        ref={ref}
+        className="map"
+        role="img"
+        aria-label="Globo do desafio: mostra origem, destino e as entidades que você selecionou."
+        onPointerDown={() => setMenuOpen(false)}
+      />
+      <div className={`map-controls${menuOpen ? ' open' : ''}`}>
+        {/* em mapas estreitos (celular) só este botão aparece; ele abre as opções abaixo */}
+        <button
+          type="button"
+          className="map-menu-btn"
+          aria-expanded={menuOpen}
+          aria-controls={optionsId}
+          aria-label="Opções do mapa: projeção e fronteiras"
+          title="Opções do mapa"
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" aria-hidden="true">
+            <path d="M12 3 L21 8 L12 13 L3 8 Z" />
+            <path d="M3 12.5 L12 17.5 L21 12.5" />
+            <path d="M3 17 L12 22 L21 17" />
+          </svg>
+        </button>
+        <div className="map-options" id={optionsId}>
         <div className="segmented" role="group" aria-label="Projeção">
           <button type="button" aria-pressed={projection === 'globe'} onClick={() => onProjection('globe')}>Globo</button>
           <button type="button" aria-pressed={projection === 'flat'} onClick={() => onProjection('flat')}>Plano</button>
@@ -77,6 +102,7 @@ export function MapPanel({ base, projection, assistance, onProjection, onAssista
             ))}
           </div>
         )}
+        </div>
       </div>
       {note && <div className="map-note">{note}</div>}
     </div>

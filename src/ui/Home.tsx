@@ -60,7 +60,7 @@ export function Home() {
     <div className="app">
       <main className="page">
         <header className="home-head">
-          <h1 className="wordmark place">Geo<span className="tick">·</span>Traverse</h1>
+          <h1 className="wordmark place" aria-label="GeoTraverse">Geo<span className="tick">·</span><wbr />Traverse</h1>
           <p className="prose muted" style={{ margin: 0 }}>Fronteiras, corredores e litorais: o mundo como ele se conecta de fato.</p>
           <div className="home-meta num">
             <span>{stats.games} partidas</span>
@@ -73,12 +73,12 @@ export function Home() {
           <div className="card row" style={{ padding: '0.8rem 1rem', marginBottom: '0.75rem' }}>
             <span className="eyebrow">Continuar</span>
             {savedLand && (
-              <button type="button" className="btn btn-small" onClick={() => go({ name: 'land', resume: true })}>
+              <button type="button" className="btn btn-small btn-wrap" onClick={() => go({ name: 'land', resume: true })}>
                 <span className="place" style={{ fontSize: '0.72rem' }}>{g.jurName(savedLand.challenge.origin.jur)} → {g.jurName(savedLand.challenge.destination.jur)}</span>
               </button>
             )}
             {savedLinear && (
-              <button type="button" className="btn btn-small" onClick={() => go({ name: 'linear', resume: true })}>
+              <button type="button" className="btn btn-small btn-wrap" onClick={() => go({ name: 'linear', resume: true })}>
                 {data.routes.find((r) => r.id === savedLinear.routeId)?.title ?? 'Rota costeira'}
               </button>
             )}
@@ -94,12 +94,13 @@ export function Home() {
           </label>
           <label className="field">Nível
             <select value={overrideAll ? String(overrideAll) : 'auto'} onChange={(e) => setLevelAll(e.target.value)}>
-              <option value="auto">Automático por tema e região (começa no 3)</option>
+              <option value="auto">Automático (começa no 3)</option>
               <option value="1">1 — Básico</option>
               <option value="2">2 — Intermediário</option>
               <option value="3">3 — Avançado</option>
               <option value="4">4 — Especialista</option>
             </select>
+            {!overrideAll && <span className="small muted">Sobe ou desce sozinho, por tema e região, conforme seus acertos.</span>}
           </label>
         </div>
 

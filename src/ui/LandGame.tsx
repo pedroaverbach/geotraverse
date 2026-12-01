@@ -300,23 +300,118 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
     });
 
   return (
-    <div className="app">
+    <div className="app app-game">
       <TopBar
         title={<>Travessia terrestre · nível {ch.level}{replay ? ' · revisão' : ''}</>}
         right={<span className="chip">{data.regions.label(ch.region)}</span>}
       />
       <div className="game">
-        <section className="brief" aria-label="Enunciado">
-          <h1 className="route-title">
-            <span className="place">{endpointLabel(ch.origin)}</span>
-            <span className="arrow" aria-label="até">⟶</span>
-            <span className="place">{endpointLabel(ch.destination)}</span>
-          </h1>
-          <ul className="rules">
-            {constraints.map((t, i) => <li key={i}>{t}</li>)}
-            <li className="muted">Menor número de mudanças de jurisdição, só por fronteiras terrestres.</li>
-          </ul>
-        </section>
+        <div className="side">
+          <section className="brief" aria-label="Enunciado">
+            <h1 className="route-title">
+              <span className="place">{endpointLabel(ch.origin)}</span>
+              <span className="arrow" aria-label="até">⟶</span>
+              <span className="place">{endpointLabel(ch.destination)}</span>
+            </h1>
+            <ul className="rules">
+              {constraints.map((t, i) => <li key={i}>{t}</li>)}
+              <li className="muted">Menor número de mudanças de jurisdição, só por fronteiras terrestres.</li>
+            </ul>
+          </section>
+          <section className="panel" aria-label="Resposta">
+            {phase === 'play' && (
+              <>
+                <Itinerary
+                  origin={{ key: 'o', label: endpointLabel(ch.origin) }}
+                  destination={{ key: 'd', label: endpointLabel(ch.destination) }}
+                  steps={steps.map((s, i) => ({ key: `${s.entityId}-${i}`, label: selLabel(s) }))}
+                  currentIndex={current}
+                  insertAt={insertAt}
+                  onInsertAt={setInsertAt}
+                  onRemove={remove}
+                  onMove={move}
+                  legStatus={legStatus}
+                />
+                <div className="counters" aria-live="polite">
+                  <span>Fronteiras: <b className="num">{cost}</b></span>
+                  <span>Intermediários: <b className="num">{steps.length}</b></span>
+                  {hints > 0 && <span>Dicas: <b className="num">{hints}</b></span>}
+                </div>
+                <Combobox
+                  index={data.index}
+                  types={LAND_TYPES}
+                  onSelect={addEntity}
+                  label={insertAt !== null ? `Inserir país ou território na posição ${insertAt + 1}` : 'Adicionar país ou território ao percurso'}
+                  placeholder={insertAt !== null ? `Inserir na posição ${insertAt + 1}…` : 'Adicionar país ou território…'}
+                />
+                {hints > 0 && (
+                  <div className="banner small" role="note">
+                    {hintTexts.slice(0, hints).map((h, i) => <div key={i}>Dica {i + 1}: {h}</div>)}
+                  </div>
+                )}
+                <div className="row">
+                  <button type="button" className="btn btn-small" disabled={hints >= 2} onClick={() => setHints(hints + 1)}>
+                    Dica {hints < 2 ? `(${hints + 1}/2, −15)` : '(esgotadas)'}
+                  </button>
+                  <label className="row small muted" style={{ gap: '0.3rem' }}>
+                    <input
+                      type="checkbox"
+                      checked={adjacencyOn}
+                      onChange={(e) => { setAdjacencyOn(e.target.checked); if (e.target.checked) setFeedbackAssist(true); }}
+                    />
+                    Mostrar fronteiras inexistentes (ajuda)
+                  </label>
+                  <span className="spacer" />
+                  <button type="button" className="btn btn-small btn-ghost" onClick={() => void finish(true)}>Desistir</button>
+                  <button type="button" className="btn btn-primary" onClick={() => void finish(false)}>Confirmar percurso</button>
+                </div>
+              </>
+            )}
+            {phase === 'result' && result && (
+              <div className="stack" aria-live="polite">
+                <div className={`verdict ${result.abandoned ? 'mid' : !result.v.valid ? 'bad' : result.v.cost === ch.d1 ? 'good' : 'mid'}`}>
+                  <div className="eyebrow">
+                    {result.abandoned ? 'Partida abandonada' : !result.v.valid ? 'Percurso inválido' : result.v.cost === ch.d1 ? 'Percurso ótimo' : 'Percurso válido, não mínimo'}
+                  </div>
+                  <div className="row" style={{ alignItems: 'baseline' }}>
+                    <span className="score num">{result.score}</span>
+                    <span className="muted small">pontos{hints ? ` · ${hints} dica(s) −${hints * 15}` : ''}{feedbackAssist ? ' · ajuda de adjacência usada' : ''}</span>
+                  </div>
+                  {!result.abandoned && (
+                    <div className="small">
+                      Seu percurso: <b className="num">{result.v.cost}</b> fronteiras · mínimo com as restrições: <b className="num">{ch.d1}</b> · sem restrições: <span className="num">{ch.d0}</span>
+                    </div>
+                  )}
+                  {result.v.issues.length > 0 && (
+                    <ul className="issues small">
+                      {result.v.issues.map((i, k) => <li key={k}>{describeIssue(g, i)}</li>)}
+                    </ul>
+                  )}
+                </div>
+                <div className="segmented" role="group" aria-label="Mostrar no mapa">
+                  <button type="button" aria-pressed={view === 'player'} onClick={() => setView('player')}>Meu percurso</button>
+                  <button type="button" aria-pressed={view === 'optimal'} onClick={() => setView('optimal')}>Solução ótima</button>
+                </div>
+                <div className="small">
+                  <div className="eyebrow">Uma solução ótima ({ch.d1} fronteiras)</div>
+                  <p style={{ margin: '0.2rem 0' }}>{pathNames(ch.optimalPath).join(' → ')}</p>
+                  {unconstrained && (
+                    <>
+                      <div className="eyebrow" style={{ marginTop: '0.5rem' }}>Sem as restrições ({unconstrained.cost} fronteiras)</div>
+                      <p style={{ margin: '0.2rem 0' }} className="muted">{pathNames(unconstrained.path.map((i) => g.clusterIds[i])).join(' → ')}</p>
+                    </>
+                  )}
+                  <p className="muted">Qualquer outro percurso com {ch.d1} fronteiras que respeite as regras teria a mesma pontuação.</p>
+                </div>
+                <div className="row">
+                  <button type="button" className="btn btn-primary" onClick={() => void start()}>Novo desafio</button>
+                  <button type="button" className="btn" onClick={() => go({ name: 'review' })}>Revisão</button>
+                  <button type="button" className="btn btn-ghost" onClick={() => go({ name: 'home' })}>Menu</button>
+                </div>
+              </div>
+            )}
+          </section>
+        </div>
         <MapPanel
           base={data.base}
           projection={settings.projection}
@@ -327,99 +422,6 @@ export function LandGame({ resume, replay }: { resume?: boolean; replay?: LandCh
           theme={theme}
           note={phase === 'play' ? 'Destaque = sua seleção, não confirmação de acerto' : view === 'optimal' ? 'Azul tracejado: uma solução ótima' : 'Magenta: seu percurso · laranja: etapa com problema'}
         />
-        <section className="panel" aria-label="Resposta">
-          {phase === 'play' && (
-            <>
-              <Itinerary
-                origin={{ key: 'o', label: endpointLabel(ch.origin) }}
-                destination={{ key: 'd', label: endpointLabel(ch.destination) }}
-                steps={steps.map((s, i) => ({ key: `${s.entityId}-${i}`, label: selLabel(s) }))}
-                currentIndex={current}
-                insertAt={insertAt}
-                onInsertAt={setInsertAt}
-                onRemove={remove}
-                onMove={move}
-                legStatus={legStatus}
-              />
-              <div className="counters" aria-live="polite">
-                <span>Fronteiras: <b className="num">{cost}</b></span>
-                <span>Intermediários: <b className="num">{steps.length}</b></span>
-                {hints > 0 && <span>Dicas: <b className="num">{hints}</b></span>}
-              </div>
-              <Combobox
-                index={data.index}
-                types={LAND_TYPES}
-                onSelect={addEntity}
-                label={insertAt !== null ? `Inserir país ou território na posição ${insertAt + 1}` : 'Adicionar país ou território ao percurso'}
-                placeholder={insertAt !== null ? `Inserir na posição ${insertAt + 1}…` : 'Adicionar país ou território…'}
-              />
-              {hints > 0 && (
-                <div className="banner small" role="note">
-                  {hintTexts.slice(0, hints).map((h, i) => <div key={i}>Dica {i + 1}: {h}</div>)}
-                </div>
-              )}
-              <div className="row">
-                <button type="button" className="btn btn-small" disabled={hints >= 2} onClick={() => setHints(hints + 1)}>
-                  Dica {hints < 2 ? `(${hints + 1}/2, −15)` : '(esgotadas)'}
-                </button>
-                <label className="row small muted" style={{ gap: '0.3rem' }}>
-                  <input
-                    type="checkbox"
-                    checked={adjacencyOn}
-                    onChange={(e) => { setAdjacencyOn(e.target.checked); if (e.target.checked) setFeedbackAssist(true); }}
-                  />
-                  Mostrar fronteiras inexistentes (ajuda)
-                </label>
-                <span className="spacer" />
-                <button type="button" className="btn btn-small btn-ghost" onClick={() => void finish(true)}>Desistir</button>
-                <button type="button" className="btn btn-primary" onClick={() => void finish(false)}>Confirmar percurso</button>
-              </div>
-            </>
-          )}
-          {phase === 'result' && result && (
-            <div className="stack" aria-live="polite">
-              <div className={`verdict ${result.abandoned ? 'mid' : !result.v.valid ? 'bad' : result.v.cost === ch.d1 ? 'good' : 'mid'}`}>
-                <div className="eyebrow">
-                  {result.abandoned ? 'Partida abandonada' : !result.v.valid ? 'Percurso inválido' : result.v.cost === ch.d1 ? 'Percurso ótimo' : 'Percurso válido, não mínimo'}
-                </div>
-                <div className="row" style={{ alignItems: 'baseline' }}>
-                  <span className="score num">{result.score}</span>
-                  <span className="muted small">pontos{hints ? ` · ${hints} dica(s) −${hints * 15}` : ''}{feedbackAssist ? ' · ajuda de adjacência usada' : ''}</span>
-                </div>
-                {!result.abandoned && (
-                  <div className="small">
-                    Seu percurso: <b className="num">{result.v.cost}</b> fronteiras · mínimo com as restrições: <b className="num">{ch.d1}</b> · sem restrições: <span className="num">{ch.d0}</span>
-                  </div>
-                )}
-                {result.v.issues.length > 0 && (
-                  <ul className="issues small">
-                    {result.v.issues.map((i, k) => <li key={k}>{describeIssue(g, i)}</li>)}
-                  </ul>
-                )}
-              </div>
-              <div className="segmented" role="group" aria-label="Mostrar no mapa">
-                <button type="button" aria-pressed={view === 'player'} onClick={() => setView('player')}>Meu percurso</button>
-                <button type="button" aria-pressed={view === 'optimal'} onClick={() => setView('optimal')}>Solução ótima</button>
-              </div>
-              <div className="small">
-                <div className="eyebrow">Uma solução ótima ({ch.d1} fronteiras)</div>
-                <p style={{ margin: '0.2rem 0' }}>{pathNames(ch.optimalPath).join(' → ')}</p>
-                {unconstrained && (
-                  <>
-                    <div className="eyebrow" style={{ marginTop: '0.5rem' }}>Sem as restrições ({unconstrained.cost} fronteiras)</div>
-                    <p style={{ margin: '0.2rem 0' }} className="muted">{pathNames(unconstrained.path.map((i) => g.clusterIds[i])).join(' → ')}</p>
-                  </>
-                )}
-                <p className="muted">Qualquer outro percurso com {ch.d1} fronteiras que respeite as regras teria a mesma pontuação.</p>
-              </div>
-              <div className="row">
-                <button type="button" className="btn btn-primary" onClick={() => void start()}>Novo desafio</button>
-                <button type="button" className="btn" onClick={() => go({ name: 'review' })}>Revisão</button>
-                <button type="button" className="btn btn-ghost" onClick={() => go({ name: 'home' })}>Menu</button>
-              </div>
-            </div>
-          )}
-        </section>
       </div>
     </div>
   );
